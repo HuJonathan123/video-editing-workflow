@@ -1,0 +1,26 @@
+{
+  "updated_at": "2026-10-18T16:20:18.326835+00:00",
+  "environment_name_requested": "video-editing-base",
+  "repository_url": "https://github.com/HuJonathan123/video-editing-workflow",
+  "repository_visibility": "private",
+  "phase": "draft_saved_blocked_by_cloud_proxy",
+  "local_smoke": "passed: unit checks, Kokoro, Whisper, CPU H.264, bilingual ASS, approved outro, full decode",
+  "cloud_smoke": "failed: Whisper small model missing after CONNECT 403 from huggingface.co",
+  "published_environment": false,
+  "credentials_migrated": false,
+  "schedules_cut_over": false,
+  "local_automations_unchanged": true,
+  "environment_name": "video-editing-base",
+  "environment_access": "owner_only_verified_in_ui",
+  "setup_url": "https://chatgpt.com/local/01a14fc9-69e7-7624-8c85-a02cfebda08b?hostId=local",
+  "source_revision": "dc988ecbe066d3fd23f9bbe4a2f3437f295de919",
+  "cloud_browser_check": "failed: Chromium download denied by proxy, Domain forbidden 403 at cdn.playwright.dev",
+  "cloud_passed": [
+    "19 unit tests",
+    "both virtual environment dependency checks",
+    "Kokoro model SHA-256 validation and actual synthesis",
+    "CPU Whisper compilation",
+    "independent 1920x1080 bilingual H.264 rendering with approved outro and full decode"
+  ],
+  "blocker": "Cloud platform proxy still rejects required downloads after the additional domain settings were saved. Effective network policy must be repaired/applied before rerunning bash cloud/setup.sh and bash cloud/check.sh."
+}
