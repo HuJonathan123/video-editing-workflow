@@ -2,13 +2,13 @@
 
 環境名稱：`video-editing-base`；用途：安裝並驗證剪片工具及現有流程。
 
-在雲端 Linux、Python 3.12 環境執行 `bash cloud/setup.sh`。安裝 FFmpeg、CJK 字型、Whisper.cpp、Kokoro、yt-dlp、social-auto-upload 與 Chromium。上傳器固定至目前本機版本，並套用現有 Bilibili 來源標示／YouTube 上傳完成檢查修改。模型下載後比對本機 SHA-256。渲染器在 Linux 使用 libx264；Mac 維持原預設。
+在雲端 Linux、Python 3.12 環境執行 `bash cloud/setup.sh`。基礎映像需提供 Node.js、FFmpeg/ffprobe、fontconfig、Noto CJK/Liberation 字型、GCC/G++、make、Git 及 Python venv；腳本不使用 sudo 或修改系統目錄。額外安裝 CMake、Whisper.cpp、Kokoro、yt-dlp、social-auto-upload 與 Chromium 到工作區。上傳器固定至目前本機版本，並套用現有 Bilibili 來源標示／YouTube 上傳完成檢查修改。模型下載後比對本機 SHA-256。渲染器在 Linux 使用 libx264；Mac 維持原預設。
 
 讀取順序：`automation/config.json`、`automation/workflow.md`、`automation/layout-style.md`、`automation/audio-style.md`、`automation/world-forgotten-workflow.md`、兩項最新狀態及 `automation/publication-history.json`。文件內較新的明確規則優先。YouTube/TikTok 執行直播精華；Bilibili 已停止韓綜及直播精華，執行《世界遺忘角落》，原音16:9、人聲簡中在上英文在下、中央35%水印、中文化原封面＋EP、［中文字幕］標題及既有貓咪片尾。不要因為搬遷重投任何歷史影片。
 
 ## 雲端設定交接
 
-環境安裝指令：`bash cloud/setup.sh`。完成後執行 `automation/.venv/bin/python cloud/smoke.py`，保存實際結果。需要 Node.js（yt-dlp JS runtime）。依安裝錯誤補齊依賴後重試；未通過不能宣稱就緒。
+環境安裝指令：`bash cloud/setup.sh`。每個新 shell 先 `source cloud/env.sh`，再執行 `bash cloud/check.sh`；此入口保留完整 `automation/.venv/bin/python cloud/smoke.py`，並額外檢查 Chromium 真正啟動、DOM 操作及關閉，任一失敗即回傳非零。工具 PATH、fontconfig、XDG cache 與 Chromium 路徑均在工作區，不依賴可寫的 HOME。沒有登入資料也可執行瀏覽器離線檢查。保存實際結果。需要 Node.js（yt-dlp JS runtime）。依安裝錯誤補齊依賴後重試；未通過不能宣稱就緒。
 
 網路需存取：套件管理器、github.com、api.github.com、raw.githubusercontent.com、release-assets.githubusercontent.com、huggingface.co 及實際模型重定向主機；正式來源查詢需 youtube.com、www.youtube.com、youtu.be、i.ytimg.com、*.googlevideo.com；發布需 Bilibili／YouTube／Metricool 實際 API 及上傳主機。依雲端介面支援的網域格式設定及實測，不能僅靠這份清單宣稱下載／發布正常。
 
@@ -27,3 +27,7 @@
 未完成切換前，保持本機排程原狀，環境設定過程只做安裝和測試，不發布新片、不重試舊稿、不自動建立第二套排程。
 
 官方環境行為：https://learn.chatgpt.com/docs/environments/cloud-environments
+
+## 本次雲端實測（2026-10-19，香港時間）
+
+無 sudo 工作區安裝已實際執行，Python 依賴與 CPU Whisper 編譯完成。19 項既有單元測試、Kokoro 合成與獨立雙語／片尾渲染曾通過；內容、品質、去重測試及模型雜湊未修改。介面儲存網域後重新測試，huggingface.co 仍回 CONNECT 403，cdn.playwright.dev 仍回 Domain forbidden 403，未改換來源。完整 smoke 因缺 ggml-small.bin 在 ASR 階段失敗；Chromium 啟動檢查因瀏覽器尚未下載而失敗。因此環境仍未就緒，需要平台網路設定實際套用／修復後重新安裝及執行兩項完整檢查。名稱與僅限本人存取由使用者在介面核實。
