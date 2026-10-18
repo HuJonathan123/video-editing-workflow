@@ -1,0 +1,25 @@
+{
+  "speed": {
+    "id": "UCWsDFcIhY2DBi3GB5uykGXA",
+    "handle": "@IShowSpeed",
+    "verified": true,
+    "checked_on": "2026-10-17",
+    "evidence": "Refreshed official channel extraction: canonical handle, verified badge and saved channel ID agree."
+  },
+  "kai": {
+    "id": "UCvCfpQXRXdJdL07pzTIA6Cw",
+    "handle": "@KaiCenatLive",
+    "verified": true,
+    "checked_on": "2026-10-17",
+    "evidence": "Refreshed official channel extraction: canonical handle, verified badge and saved channel ID agree."
+  },
+  "jynxzi": {
+    "id": "UCjiXtODGCCulmhwypZAWSag",
+    "handle": "@Jynxzi",
+    "verified": true,
+    "checked_on": "2026-10-17",
+    "evidence": "Refreshed official channel extraction: canonical handle, verified badge and saved channel ID agree."
+  },
+  "last_verified_at": "2026-10-18T01:14:01.978809+00:00",
+  "latest_scan": "automation/research/run-20261018-0900/"
+}

@@ -1,0 +1,57 @@
+{
+  "date_hong_kong": "2026-10-14",
+  "vidiq_credits_used": 0,
+  "paid_api_calls": 0,
+  "paid_software_hkd": 0,
+  "monthly_budget_hkd": 500,
+  "notes": "Free local processing and free media hosting; no paid calls or subscriptions added. Existing account/model usage excluded.",
+  "events": [
+    {
+      "date": "2026-10-15",
+      "run": "0900",
+      "tool": "vidiq_video_upload",
+      "upload_id": "8691cad0-fd11-4181-b487-a7c28b747a8c",
+      "credits_used": 0,
+      "basis": "Returned _credits.used = 0."
+    },
+    {
+      "date": "2026-10-15",
+      "run": "1600",
+      "tool": "vidiq_video_upload",
+      "upload_id": "88824e71-f902-4309-be52-a16bfd450b71",
+      "credits_used": 0,
+      "basis": "Returned _credits.used = 0."
+    },
+    {
+      "date": "2026-10-16",
+      "run": "1600",
+      "tool": "vidiq_video_upload",
+      "upload_id": "ec3c1e61-56a3-443f-b8a5-d6f1e82e75a2",
+      "credits_used": 0,
+      "basis": "Returned _credits.used = 0."
+    },
+    {
+      "date": "2026-10-17",
+      "run": "0900",
+      "tool": "vidiq_video_upload",
+      "upload_id": "fe4697a8-96f4-41f6-bbc7-fd096208970a",
+      "credits_used": 0,
+      "basis": "Returned _credits.used = 0."
+    },
+    {
+      "date": "2026-10-17",
+      "run": "1600-resume",
+      "tool": "vidiq_video_upload",
+      "upload_id": "f79e497f-dcfa-4c8a-9b70-b9f7cd716d17",
+      "credits_used": 0,
+      "basis": "Tool returned _credits.used=0."
+    },
+    {
+      "date": "2026-10-17",
+      "run": "1600-black-revision",
+      "tool": "vidiq_video_upload",
+      "upload_id": "f96aca5c-eae3-4170-ad96-c1b617c62650",
+      "credits_used": 0
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: EN,Arial Black,84,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,1,0,0,0,100,100,-1,0,1,7,3,5,0,0,0,1
+Style: ZH,Heiti TC,64,&H0000EAFF,&H00FFFFFF,&H00000000,&H80000000,1,0,0,0,100,100,1,0,1,5,2,5,0,0,0,1
+Style: Watermark,Arial,46,&HA6FFFFFF,&HA6FFFFFF,&HD0000000,&HE0000000,1,0,0,0,100,100,1,0,1,1,0,5,0,0,0,1
+Style: Credit,Arial,25,&H50FFFFFF,&H00FFFFFF,&H80000000,&HA0000000,0,0,0,0,100,100,1,0,1,1,0,5,0,0,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 3,0:00:00.00,0:00:01.26,EN,,0,0,0,,{\pos(540,735)\frz-2\fscx122\fscy122\t(0,100,\fscx100\fscy100\frz0)}NO MORE\N{\c&H005C4CFF&}F***ING CLIPS!
+Dialogue: 3,0:00:00.00,0:00:01.26,ZH,,0,0,0,,{\pos(540,860)\frz2\fscx122\fscy122\t(0,100,\fscx100\fscy100\frz0)}別再想剪我的精華！
+Dialogue: 3,0:00:01.26,0:00:02.11,EN,,0,0,0,,{\pos(540,780)\frz-2\fscx122\fscy122\t(0,100,\fscx100\fscy100\frz0)}OUT OF ME, BRO!
+Dialogue: 3,0:00:01.26,0:00:02.11,ZH,,0,0,0,,{\pos(540,905)\frz2\fscx122\fscy122\t(0,100,\fscx100\fscy100\frz0)}兄弟！
+Dialogue: 3,0:00:02.11,0:00:04.96,EN,,0,0,0,,{\pos(540,780)\frz-2\fscx122\fscy122\t(0,100,\fscx100\fscy100\frz0)}GG'S, BRO.
+Dialogue: 3,0:00:02.11,0:00:04.96,ZH,,0,0,0,,{\pos(540,905)\frz2\fscx122\fscy122\t(0,100,\fscx100\fscy100\frz0)}打得好，兄弟。
+Dialogue: 3,0:00:04.96,0:00:06.89,EN,,0,0,0,,{\pos(540,780)\frz-2\fscx122\fscy122\t(0,100,\fscx100\fscy100\frz0)}COLE, I SWEAR…
+Dialogue: 3,0:00:04.96,0:00:06.89,ZH,,0,0,0,,{\pos(540,905)\frz2\fscx122\fscy122\t(0,100,\fscx100\fscy100\frz0)}Cole，我發誓…
+Dialogue: 3,0:00:06.89,0:00:08.21,EN,,0,0,0,,{\pos(540,735)\frz-2\fscx122\fscy122\t(0,100,\fscx100\fscy100\frz0)}MAKE ME DO\NSOME S***
+Dialogue: 3,0:00:06.89,0:00:08.21,ZH,,0,0,0,,{\pos(540,860)\frz2\fscx122\fscy122\t(0,100,\fscx100\fscy100\frz0)}你快要逼我做些事
+Dialogue: 3,0:00:08.21,0:00:09.57,EN,,0,0,0,,{\pos(540,735)\frz-2\fscx122\fscy122\t(0,100,\fscx100\fscy100\frz0)}I DIDN'T DO\NIN YEARS
+Dialogue: 3,0:00:08.21,0:00:09.57,ZH,,0,0,0,,{\pos(540,860)\frz2\fscx122\fscy122\t(0,100,\fscx100\fscy100\frz0)}好多年沒做過了
+Dialogue: 3,0:00:09.57,0:00:10.81,EN,,0,0,0,,{\pos(540,780)\frz-2\fscx122\fscy122\t(0,100,\fscx100\fscy100\frz0)}BUT I GOTTA DO IT.
+Dialogue: 3,0:00:09.57,0:00:10.81,ZH,,0,0,0,,{\pos(540,905)\frz2\fscx122\fscy122\t(0,100,\fscx100\fscy100\frz0)}但我得做了。
+Dialogue: 3,0:00:11.55,0:00:14.40,EN,,0,0,0,,{\pos(540,780)\frz-2\fscx122\fscy122\t(0,100,\fscx100\fscy100\frz0)}{\c&H005C4CFF&}*CONTROLLER CRISIS*
+Dialogue: 3,0:00:11.55,0:00:14.40,ZH,,0,0,0,,{\pos(540,905)\frz2\fscx122\fscy122\t(0,100,\fscx100\fscy100\frz0)}＊手掣危機＊
+Dialogue: 3,0:00:15.00,0:00:17.11,EN,,0,0,0,,{\pos(540,780)\frz-2\fscx122\fscy122\t(0,100,\fscx100\fscy100\frz0)}[SHOUTING]
+Dialogue: 3,0:00:15.00,0:00:17.11,ZH,,0,0,0,,{\pos(540,905)\frz2\fscx122\fscy122\t(0,100,\fscx100\fscy100\frz0)}［叫喊］
+Dialogue: 3,0:00:17.11,0:00:18.65,EN,,0,0,0,,{\pos(540,735)\frz-2\fscx122\fscy122\t(0,100,\fscx100\fscy100\frz0)}I CAN'T DO\NTHIS S***
+Dialogue: 3,0:00:17.11,0:00:18.65,ZH,,0,0,0,,{\pos(540,860)\frz2\fscx122\fscy122\t(0,100,\fscx100\fscy100\frz0)}我受不了了
+Dialogue: 3,0:00:18.65,0:00:19.81,EN,,0,0,0,,{\pos(540,780)\frz-2\fscx122\fscy122\t(0,100,\fscx100\fscy100\frz0)}NO MORE, BRO.
+Dialogue: 3,0:00:18.65,0:00:19.81,ZH,,0,0,0,,{\pos(540,905)\frz2\fscx122\fscy122\t(0,100,\fscx100\fscy100\frz0)}真的不行了，兄弟。
+Dialogue: 4,0:00:17.11,0:00:19.81,Credit,,0,0,0,,{\pos(540,180)\fs38}SPEED SPEAKING / Speed 原音
+Dialogue: 3,0:00:19.81,0:00:22.26,EN,,0,0,0,,{\pos(540,780)\frz-2\fscx122\fscy122\t(0,100,\fscx100\fscy100\frz0)}{\c&H005C4CFF&}3–9.
+Dialogue: 3,0:00:19.81,0:00:22.26,ZH,,0,0,0,,{\pos(540,905)\frz2\fscx122\fscy122\t(0,100,\fscx100\fscy100\frz0)}＊最終比數＊
+Dialogue: 4,0:00:19.81,0:00:22.26,Credit,,0,0,0,,{\pos(540,1670)\fs38}FINAL SCORE / 最終比數
+Dialogue: 5,0:00:00.00,0:00:22.26,Watermark,,0,0,0,,{\pos(540,990)}hujohnclip_
+Dialogue: 4,0:00:00.00,0:00:22.26,Credit,,0,0,0,,{\pos(540,1820)}SOURCE: ISHOWSPEED · SPEED vs COLE PALMER

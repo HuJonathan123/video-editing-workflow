@@ -1,0 +1,21 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Bilingual,Heiti SC,48,&H00FFFFFF,&H00FFFFFF,&H00101010,&H80000000,0,0,0,0,100,100,0,0,1,2.8,0.6,2,90,90,66,1
+Style: Watermark,Arial,30,&HA6FFFFFF,&HA6FFFFFF,&HA6000000,&HFF000000,0,0,0,0,100,100,0,0,1,0.6,0,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 3,0:00:00.00,0:00:06.97,Bilingual,,0,0,0,,{\fnHeiti SC\fs48}俄勒冈州的太平洋海岸，景观丰富多样：\N从林木覆盖的悬崖，到奇特的岩石，\N{\fnArial\fs34}Oregon's Pacific coast is home to many things. From tree-topped cliffs to striking\Nrock formations,
+Dialogue: 3,0:00:06.97,0:00:10.40,Bilingual,,0,0,0,,{\fnHeiti SC\fs48}这片风景如画的地方，总有适合每个人的景色。\N{\fnArial\fs34}this scenic wonderland has something for everyone.
+Dialogue: 3,0:00:10.40,0:00:14.27,Bilingual,,0,0,0,,{\fnHeiti SC\fs48}不过曾经，这里还藏着另一番天地。\N{\fnArial\fs34}But once upon a time, it was home to something more.
+Dialogue: 3,0:00:14.27,0:00:19.00,Bilingual,,0,0,0,,{\fnHeiti SC\fs48}那是一个充满欢乐与笑声，留下终生回忆的地方。\N{\fnArial\fs34}A place of fun and laughter, where lifelong memories were formed.
+Dialogue: 3,0:00:19.00,0:00:21.93,Bilingual,,0,0,0,,{\fnHeiti SC\fs48}如今，已经找不到它曾存在过的痕迹。\N{\fnArial\fs34}There's no evidence of it left today.
+Dialogue: 3,0:00:21.93,0:00:27.10,Bilingual,,0,0,0,,{\fnHeiti SC\fs48}但有人说，只要知道该去哪里找，仍能寻到精灵尘埃的踪迹。\N{\fnArial\fs34}But some say you can still find traces of pixie dust if you know where to look.
+Dialogue: 0,0:00:00.00,0:00:27.10,Watermark,,0,0,0,,{\pos(960,540)}hujohnclip_

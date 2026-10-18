@@ -1,0 +1,33 @@
+{
+  "episode": 2,
+  "series_name": "世界遗忘角落",
+  "title": "［中文字幕］Pixieland：俄勒冈海岸游乐园被遗忘的故事｜世界遗忘角落 EP2",
+  "source_id": "MuqdoGzksTk",
+  "source_url": "https://www.youtube.com/watch?v=MuqdoGzksTk",
+  "source_title": "The Forgotten Story of Pixieland: The Oregon Coast Amusement Park",
+  "source_channel": "Peter Dibble",
+  "source_upload_date": "2022-08-12",
+  "source_duration_seconds": 3422,
+  "description": "Peter Dibble于2022年发布的历史调查，讲述俄勒冈海岸Pixieland游乐园从兴起到衰落的故事。原片的“如今”等时态按原作者拍摄调查语境理解，不代表2026年现状。\n原作者：Peter Dibble\n原片：https://www.youtube.com/watch?v=MuqdoGzksTk\n原声保留；人声配简体中文字幕与英文字幕，画面文字保留原样。\n目前仅为短样片、封面与标题核查稿，尚未制作整片或上传。",
+  "cover_file": "automation/world-forgotten/MuqdoGzksTk/review/cover-original-zh-EP2.png",
+  "subtitle_languages": [
+    "zh-Hans",
+    "en"
+  ],
+  "subtitle_order_top_to_bottom": [
+    "zh-Hans",
+    "en"
+  ],
+  "translation_scope": "spoken_dialogue_only",
+  "screen_translation_count": 0,
+  "rights_status": "not_verified",
+  "creator_authorization_asserted": false,
+  "user_approval": {
+    "sample": false,
+    "cover": false,
+    "title": false,
+    "record": null
+  },
+  "publication_status": "awaiting_user_review",
+  "bvid": null
+}

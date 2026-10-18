@@ -1,0 +1,5595 @@
+[
+  {
+    "id": 0,
+    "start": 8.466,
+    "end": 12.4,
+    "zh-Hans": "俄勒冈州的太平洋海岸，有着丰富多样的景观。",
+    "en": "Oregon's Pacific coast is home to many things."
+  },
+  {
+    "id": 1,
+    "start": 12.4,
+    "end": 15.433,
+    "zh-Hans": "从林木覆盖的悬崖，到奇特的岩石，",
+    "en": "From tree-topped cliffs to striking rock formations,"
+  },
+  {
+    "id": 2,
+    "start": 15.433,
+    "end": 18.866,
+    "zh-Hans": "这片风景如画的地方，总有适合每个人的景色。",
+    "en": "this scenic wonderland has something for everyone."
+  },
+  {
+    "id": 3,
+    "start": 18.866,
+    "end": 22.733,
+    "zh-Hans": "不过曾经，这里还藏着另一番天地。",
+    "en": "But once upon a time, it was home to something more."
+  },
+  {
+    "id": 4,
+    "start": 22.733,
+    "end": 27.466,
+    "zh-Hans": "那是一个充满欢乐与笑声，留下终生回忆的地方。",
+    "en": "A place of fun and laughter, where lifelong memories were formed."
+  },
+  {
+    "id": 5,
+    "start": 27.466,
+    "end": 30.4,
+    "zh-Hans": "如今，已经找不到它曾存在过的痕迹。",
+    "en": "There's no evidence of it left today."
+  },
+  {
+    "id": 6,
+    "start": 30.4,
+    "end": 35.566,
+    "zh-Hans": "但有人说，只要知道该去哪里找，仍能寻到精灵尘埃的踪迹。",
+    "en": "But some say you can still find traces of pixie dust if you know where to look."
+  },
+  {
+    "id": 7,
+    "start": 63.9,
+    "end": 66.7,
+    "zh-Hans": "故事要从杰里和露·帕克斯夫妇说起。",
+    "en": "Our story begins with Jerry and Lu Parks,"
+  },
+  {
+    "id": 8,
+    "start": 66.7,
+    "end": 70.8,
+    "zh-Hans": "这对青梅竹马于1935年结婚。",
+    "en": "two childhood sweethearts who were wed in 1935."
+  },
+  {
+    "id": 9,
+    "start": 70.8,
+    "end": 73.766,
+    "zh-Hans": "两人都很有创业精神，",
+    "en": "Both of them had a strong entrepreneurial spirit,"
+  },
+  {
+    "id": 10,
+    "start": 73.766,
+    "end": 76.6,
+    "zh-Hans": "之后几年，他们做过各式各样的工作，",
+    "en": "and in the coming years they worked a variety of jobs"
+  },
+  {
+    "id": 11,
+    "start": 76.6,
+    "end": 80.133,
+    "zh-Hans": "也创办过不少小生意。",
+    "en": "and started up numerous small businesses."
+  },
+  {
+    "id": 12,
+    "start": 80.133,
+    "end": 83.933,
+    "zh-Hans": "二战爆发后，杰里成为一名造船工人，",
+    "en": "With the onset of World War II, Jerry joined the shipyard workers"
+  },
+  {
+    "id": 13,
+    "start": 83.933,
+    "end": 86.5,
+    "zh-Hans": "在波特兰的威拉米特钢铁厂工作。",
+    "en": "at Willamette Iron and Steel Works in Portland,"
+  },
+  {
+    "id": 14,
+    "start": 86.5,
+    "end": 91.466,
+    "zh-Hans": "这家船厂为美国和英国海军建造了数十艘舰船。",
+    "en": "which constructed dozens of naval ships for the US and British navies."
+  },
+  {
+    "id": 15,
+    "start": 91.466,
+    "end": 94.433,
+    "zh-Hans": "战后不久的1946年，",
+    "en": "Shortly after the war in 1946,"
+  },
+  {
+    "id": 16,
+    "start": 94.433,
+    "end": 98.266,
+    "zh-Hans": "杰里和露离开大城市，搬到了海边。",
+    "en": "Jerry and Lu moved from the big city out to the coast."
+  },
+  {
+    "id": 17,
+    "start": 98.266,
+    "end": 101.166,
+    "zh-Hans": "他们买下一家叫“烤蟹馆”的海鲜餐厅，",
+    "en": "They purchased a seafood restaurant called the Crab Broiler,"
+  },
+  {
+    "id": 18,
+    "start": 101.166,
+    "end": 105.633,
+    "zh-Hans": "地点在锡赛德附近的坎农海滩交汇处。",
+    "en": "which was located at Cannon Beach Junction, near Seaside."
+  },
+  {
+    "id": 19,
+    "start": 105.633,
+    "end": 110.233,
+    "zh-Hans": "起初生意不错，可没过多久，餐厅就被一场大火烧毁。",
+    "en": "Things went well here at first. But it wasn't long before the building burned down,"
+  },
+  {
+    "id": 20,
+    "start": 110.233,
+    "end": 113.933,
+    "zh-Hans": "杰里和露只好从头重建。",
+    "en": "and Jerry and Lu had to rebuild it from the ground up."
+  },
+  {
+    "id": 21,
+    "start": 113.933,
+    "end": 117.7,
+    "zh-Hans": "他们很快卖掉餐厅，之后几年，",
+    "en": "They sold the restaurant soon after, and over the next couple of years"
+  },
+  {
+    "id": 22,
+    "start": 117.7,
+    "end": 121.233,
+    "zh-Hans": "先搬到加州阿灵顿，再搬到科罗拉多州丹佛，",
+    "en": "they moved to Arlington, California, then Denver, Colorado,"
+  },
+  {
+    "id": 23,
+    "start": 121.233,
+    "end": 124.7,
+    "zh-Hans": "最后又回到了俄勒冈海岸。",
+    "en": "and then eventually back up to the Oregon coast."
+  },
+  {
+    "id": 24,
+    "start": 124.7,
+    "end": 128.9,
+    "zh-Hans": "战后经济繁荣，美国人的可支配收入增加，",
+    "en": "In these thriving postwar years, Americans had more disposable income"
+  },
+  {
+    "id": 25,
+    "start": 128.9,
+    "end": 132.3,
+    "zh-Hans": "汽车数量也迅速增长。",
+    "en": "and a rapidly increasing number of automobiles."
+  },
+  {
+    "id": 26,
+    "start": 132.3,
+    "end": 135.8,
+    "zh-Hans": "美国由此迎来了旅游业的新时代，",
+    "en": "This ushered in a new era of tourism across the US,"
+  },
+  {
+    "id": 27,
+    "start": 135.8,
+    "end": 139.2,
+    "zh-Hans": "风景秀丽的俄勒冈海岸也不例外。",
+    "en": "and the scenic Oregon coast was no exception."
+  },
+  {
+    "id": 28,
+    "start": 139.2,
+    "end": 141.8,
+    "zh-Hans": "其中最受欢迎的区域之一，位于中部海岸的北段，",
+    "en": "One of the most popular areas was the northern section"
+  },
+  {
+    "id": 29,
+    "start": 141.8,
+    "end": 146.166,
+    "zh-Hans": "从奥蒂斯一直延伸到德波湾。",
+    "en": "of the central coast, stretching from Otis to Depoe Bay."
+  },
+  {
+    "id": 30,
+    "start": 146.166,
+    "end": 149.533,
+    "zh-Hans": "内陆人口密集地区的游客很容易抵达这里，",
+    "en": "This was easily accessible from the population centers inland,"
+  },
+  {
+    "id": 31,
+    "start": 149.533,
+    "end": 154.0,
+    "zh-Hans": "这里也以众多度假村和休闲景点而闻名。",
+    "en": "and was well-known for its many resorts and recreational areas."
+  },
+  {
+    "id": 32,
+    "start": 154.0,
+    "end": 159.6,
+    "zh-Hans": "早在1950年，这段海岸就有了“奇迹二十英里”的美称。",
+    "en": "As early as 1950, this stretch became known as the 20 Miracle Miles."
+  },
+  {
+    "id": 33,
+    "start": 159.6,
+    "end": 163.8,
+    "zh-Hans": "靠近这一区域北端的，是韦科马海滩小镇。",
+    "en": "Near the top of this was the small town of Wecoma Beach."
+  },
+  {
+    "id": 34,
+    "start": 163.8,
+    "end": 166.833,
+    "zh-Hans": "1952年4月回到俄勒冈后，",
+    "en": "This is where Jerry, Lu and their two children settled"
+  },
+  {
+    "id": 35,
+    "start": 166.833,
+    "end": 171.366,
+    "zh-Hans": "杰里、露和两个孩子就在这里安了家。",
+    "en": "when they returned to Oregon in April of 1952."
+  },
+  {
+    "id": 36,
+    "start": 171.366,
+    "end": 176.033,
+    "zh-Hans": "他们注意到，当地一家名叫“精灵厨房”的奇特餐厅正在出售。",
+    "en": "They had noticed a peculiar restaurant for sale here called the Pixie Kitchen."
+  },
+  {
+    "id": 37,
+    "start": 176.033,
+    "end": 180.3,
+    "zh-Hans": "建筑造型像卡通画，顾客可以在里面买到",
+    "en": "The building had a cartoonish design. And inside, customers could purchase"
+  },
+  {
+    "id": 38,
+    "start": 180.3,
+    "end": 184.133,
+    "zh-Hans": "各式馅饼、糕点和其他食物。",
+    "en": "a variety of pies, pastries and other food items."
+  },
+  {
+    "id": 39,
+    "start": 184.133,
+    "end": 186.266,
+    "zh-Hans": "原店主经营困难，",
+    "en": "The owners had struggled to keep it open,"
+  },
+  {
+    "id": 40,
+    "start": 186.266,
+    "end": 190.666,
+    "zh-Hans": "最终以1.4万美元的价格，把餐厅卖给了杰里和露。",
+    "en": "and sold it to Jerry and Lu for $14,000."
+  },
+  {
+    "id": 41,
+    "start": 190.666,
+    "end": 192.633,
+    "zh-Hans": "杰里后来承认：",
+    "en": "Jerry later admitted:"
+  },
+  {
+    "id": 42,
+    "start": 192.633,
+    "end": 196.666,
+    "zh-Hans": "“我觉得‘精灵厨房’这个名字不好，本来想改掉。”",
+    "en": "\"I didn't think [Pixie Kitchen] was a good name and I would have changed it.\""
+  },
+  {
+    "id": 43,
+    "start": 196.666,
+    "end": 202.933,
+    "zh-Hans": "“但这栋房子的造型，有棱有角又有曲线，让我只能保留它。”",
+    "en": "\"But the shape of the building, it's built on angles and curves, forced me to stick\nwith it.\""
+  },
+  {
+    "id": 44,
+    "start": 202.933,
+    "end": 206.7,
+    "zh-Hans": "尽管心存疑虑，建筑本身也十分破旧，",
+    "en": "Despite these doubts, and the poor condition of the building itself,"
+  },
+  {
+    "id": 45,
+    "start": 206.7,
+    "end": 210.133,
+    "zh-Hans": "杰里和露还是尽心尽力地把它整修了一番。",
+    "en": "Jerry and Lu worked their hardest to fix things up."
+  },
+  {
+    "id": 46,
+    "start": 210.133,
+    "end": 216.266,
+    "zh-Hans": "他们赶在1952年5月11日母亲节当天，让餐厅重新开张。",
+    "en": "They reopened the restaurant just in time for Mother's Day on May 11, 1952."
+  },
+  {
+    "id": 47,
+    "start": 216.266,
+    "end": 219.0,
+    "zh-Hans": "沿用烤蟹馆留下的菜单，",
+    "en": "Using the menu they had retained from the Crab Broiler,"
+  },
+  {
+    "id": 48,
+    "start": 219.0,
+    "end": 223.766,
+    "zh-Hans": "他们用各式海鲜彻底改造了餐厅的餐饮内容。",
+    "en": "they completely revamped the restaurant's offerings with a variety of seafood."
+  },
+  {
+    "id": 49,
+    "start": 223.766,
+    "end": 227.433,
+    "zh-Hans": "受欢迎的菜肴包括蛤蜊浓汤、炸鱼、",
+    "en": "Popular dishes included clam chowder, deep fried fish,"
+  },
+  {
+    "id": 50,
+    "start": 227.433,
+    "end": 232.4,
+    "zh-Hans": "虾、扇贝、蟹肉路易沙拉，以及龙虾。",
+    "en": "shrimp, scallops, Crab Louie salad, and lobster."
+  },
+  {
+    "id": 51,
+    "start": 232.4,
+    "end": 234.666,
+    "zh-Hans": "所有海鲜都是每天新鲜捕捞，",
+    "en": "All of the seafood was freshly caught daily"
+  },
+  {
+    "id": 52,
+    "start": 234.666,
+    "end": 238.766,
+    "zh-Hans": "由当地渔船和市场供应。",
+    "en": "and supplied by local fishing boats and markets."
+  },
+  {
+    "id": 53,
+    "start": 238.766,
+    "end": 241.166,
+    "zh-Hans": "或许比美食本身更出名的，",
+    "en": "Perhaps even more so than the food itself,"
+  },
+  {
+    "id": 54,
+    "start": 241.166,
+    "end": 245.033,
+    "zh-Hans": "是精灵厨房分量十足的餐点。",
+    "en": "the Pixie Kitchen became renowned for its generous portions."
+  },
+  {
+    "id": 55,
+    "start": 245.033,
+    "end": 250.233,
+    "zh-Hans": "顾客刚坐下，就会获赠一桌开胃小菜。",
+    "en": "Customers were given a spread of complimentary appetizers as soon as they sat down,"
+  },
+  {
+    "id": 56,
+    "start": 250.233,
+    "end": 253.3,
+    "zh-Hans": "如果吃完主菜还没饱，",
+    "en": "and if they were still hungry after finishing their main course,"
+  },
+  {
+    "id": 57,
+    "start": 253.3,
+    "end": 258.433,
+    "zh-Hans": "厨房就会继续添菜，直到他们吃饱为止。",
+    "en": "the kitchen would serve up additional helpings until their stomachs were full."
+  },
+  {
+    "id": 58,
+    "start": 258.433,
+    "end": 260.6,
+    "zh-Hans": "《库斯湾世界报》写道：",
+    "en": "The Coos Bay World wrote:"
+  },
+  {
+    "id": 59,
+    "start": 260.6,
+    "end": 263.233,
+    "zh-Hans": "“你知道吗？如果点的餐还不够吃，",
+    "en": "\"You know, if you don't get enough to eat with your order,"
+  },
+  {
+    "id": 60,
+    "start": 263.233,
+    "end": 267.5,
+    "zh-Hans": "只要告诉女服务员，她们就会免费给你加到饱。”",
+    "en": "you just tell the waitress and they finish filling you up free of charge.\""
+  },
+  {
+    "id": 61,
+    "start": 267.5,
+    "end": 271.933,
+    "zh-Hans": "“说真的，我们认识一些人，足以把这家店吃破产。”",
+    "en": "\"Personally, we know people who could bankrupt this place.\""
+  },
+  {
+    "id": 62,
+    "start": 271.933,
+    "end": 274.6,
+    "zh-Hans": "好在，这种担忧从来没有成真。",
+    "en": "Fortunately that was never a concern."
+  },
+  {
+    "id": 63,
+    "start": 274.6,
+    "end": 277.733,
+    "zh-Hans": "精灵厨房在前任店主手中经营惨淡，",
+    "en": "While the Pixie Kitchen had struggled under its prior owners,"
+  },
+  {
+    "id": 64,
+    "start": 277.733,
+    "end": 281.4,
+    "zh-Hans": "到了杰里和露·帕克斯手里，却变得生意兴隆。",
+    "en": "the business thrived under Jerry and Lu Parks."
+  },
+  {
+    "id": 65,
+    "start": 281.4,
+    "end": 283.1,
+    "zh-Hans": "不过，最让它闻名的，",
+    "en": "More than anything else though,"
+  },
+  {
+    "id": 66,
+    "start": 283.1,
+    "end": 287.666,
+    "zh-Hans": "还是轻松有趣、特别欢迎孩子的氛围。",
+    "en": "the Pixie Kitchen gained fame for its fun, kid-friendly atmosphere."
+  },
+  {
+    "id": 67,
+    "start": 287.666,
+    "end": 290.133,
+    "zh-Hans": "杰里和露不遗余力地布置餐厅，",
+    "en": "Jerry and Lu went all out to decorate the place"
+  },
+  {
+    "id": 68,
+    "start": 290.133,
+    "end": 294.933,
+    "zh-Hans": "卡通招牌和菜单上，到处都是与店名呼应的小精灵。",
+    "en": "with cartoony signage and menus featuring the namesake pixies."
+  },
+  {
+    "id": 69,
+    "start": 294.933,
+    "end": 300.633,
+    "zh-Hans": "这些角色由杰里的朋友、当地知名插画家莫·马丁代尔设计。",
+    "en": "The characters were designed by Jerry's friend and famed local illustrator, Mo\nMartindale."
+  },
+  {
+    "id": 70,
+    "start": 300.633,
+    "end": 304.033,
+    "zh-Hans": "他曾为“奇迹二十英里”制作过许多广告，",
+    "en": "He had worked on many ad campaigns for the 20 Miracle Miles,"
+  },
+  {
+    "id": 71,
+    "start": 304.033,
+    "end": 309.566,
+    "zh-Hans": "不久前还设计了波特兰海狸小联盟棒球队的队徽。",
+    "en": "and had recently designed the logo for the minor league baseball team, the Portland\nBeavers."
+  },
+  {
+    "id": 72,
+    "start": 309.566,
+    "end": 313.033,
+    "zh-Hans": "他的独特画风与精灵厨房十分契合，",
+    "en": "His signature style was a perfect match for the Pixie Kitchen,"
+  },
+  {
+    "id": 73,
+    "start": 313.033,
+    "end": 318.233,
+    "zh-Hans": "也延续到了餐厅的广告、菜单和招牌上。",
+    "en": "and this would carry over into its advertisements, menus and signage."
+  },
+  {
+    "id": 74,
+    "start": 318.233,
+    "end": 321.333,
+    "zh-Hans": "孩子们也很喜欢那些小巧思。",
+    "en": "Children loved the small touches, too."
+  },
+  {
+    "id": 75,
+    "start": 321.333,
+    "end": 324.5,
+    "zh-Hans": "每张餐桌都嵌着一个玻璃展示盒，",
+    "en": "Each dining table had a glass display box built into it,"
+  },
+  {
+    "id": 76,
+    "start": 324.5,
+    "end": 329.2,
+    "zh-Hans": "里面摆着沙子、贝壳和迷你精灵玩偶。",
+    "en": "with sand, seashells and miniature pixie figurines."
+  },
+  {
+    "id": 77,
+    "start": 329.2,
+    "end": 335.433,
+    "zh-Hans": "门口的一对哈哈镜，就是餐厅幽默感的绝佳例子。",
+    "en": "A great example of the restaurant's playful humor was a pair of funhouse mirrors at\nthe front door."
+  },
+  {
+    "id": 78,
+    "start": 335.433,
+    "end": 338.6,
+    "zh-Hans": "客人进门时，会看到自己瘦瘦的倒影，",
+    "en": "When guests entered, they'd be greeted with a skinny reflection"
+  },
+  {
+    "id": 79,
+    "start": 338.6,
+    "end": 342.133,
+    "zh-Hans": "旁边写着：“你看起来饿了。”",
+    "en": "and a sign that said, \"You look hungry.\""
+  },
+  {
+    "id": 80,
+    "start": 342.133,
+    "end": 348.366,
+    "zh-Hans": "离开时，另一面把人照胖的镜子写着：“看来你吃饱啦。”",
+    "en": "On the way out, another mirror with a wide reflection would say, \"Guess you had\nenuff.\""
+  },
+  {
+    "id": 81,
+    "start": 348.366,
+    "end": 350.666,
+    "zh-Hans": "《俄勒冈人报》提到：",
+    "en": "The Oregonian noted that:"
+  },
+  {
+    "id": 82,
+    "start": 350.666,
+    "end": 354.466,
+    "zh-Hans": "“我们很快发现，爸爸妈妈可以在贝壳厅酒吧放松，",
+    "en": "\"One thing we quickly learned was that Mom and Dad can relax in the Shell Room\n[cocktail lounge]"
+  },
+  {
+    "id": 83,
+    "start": 354.466,
+    "end": 358.8,
+    "zh-Hans": "让能干的女服务员照顾孩子们用餐。”",
+    "en": "while a competent waitress serves the kiddies.\""
+  },
+  {
+    "id": 84,
+    "start": 358.8,
+    "end": 364.633,
+    "zh-Hans": "“这家餐厅挑选女服务员时，要求她必须真心喜欢孩子。”",
+    "en": "\"This restaurant, when selecting a waitress, demands that she have a genuine liking\nfor children.\""
+  },
+  {
+    "id": 85,
+    "start": 364.633,
+    "end": 369.2,
+    "zh-Hans": "“这显然是精灵厨房大获成功的重要秘诀，",
+    "en": "\"This is obviously part of the big secret of the Pixie Kitchen's fabulous success,"
+  },
+  {
+    "id": 86,
+    "start": 369.2,
+    "end": 374.2,
+    "zh-Hans": "因为我们看得出，她们对孩子的友善是真诚的。”",
+    "en": "because we noticed the girls' sincerely friendly manner with the children.\""
+  },
+  {
+    "id": 87,
+    "start": 374.2,
+    "end": 378.033,
+    "zh-Hans": "女服务员中，还有杰里和露的女儿莎伦。",
+    "en": "Among these waitresses was Jerry and Lu's daughter, Sharon,"
+  },
+  {
+    "id": 88,
+    "start": 378.033,
+    "end": 383.866,
+    "zh-Hans": "她才11岁，就开始在备餐厨房帮忙、招呼客人。",
+    "en": "who had started working in the prep kitchen and waiting tables at just 11 years old."
+  },
+  {
+    "id": 89,
+    "start": 383.866,
+    "end": 388.2,
+    "zh-Hans": "很好玩，真的特别好玩。",
+    "en": "It was fun. It was just a lot of fun."
+  },
+  {
+    "id": 90,
+    "start": 388.2,
+    "end": 390.766,
+    "zh-Hans": "爸爸一直允许我们做的一件事就是，",
+    "en": "One thing Dad always let us do was,"
+  },
+  {
+    "id": 91,
+    "start": 390.766,
+    "end": 393.466,
+    "zh-Hans": "想喝多少汽水都可以。",
+    "en": "we could have all the soda pop and stuff we wanted."
+  },
+  {
+    "id": 92,
+    "start": 393.466,
+    "end": 399.566,
+    "zh-Hans": "所以我们当然会喝啦。想吃什么也都行，然后……",
+    "en": "So we did that, of course. And we could eat whatever we wanted, and..."
+  },
+  {
+    "id": 93,
+    "start": 399.566,
+    "end": 404.366,
+    "zh-Hans": "当然，我特别爱吃馅饼和冰淇淋，不过总之……",
+    "en": "Of course I liked pie and ice cream a lot, but anyway..."
+  },
+  {
+    "id": 94,
+    "start": 404.366,
+    "end": 409.966,
+    "zh-Hans": "那些孩子，就是，怎么说呢，一切都像一家人。",
+    "en": "The kids were were just, I don't know, everything was family."
+  },
+  {
+    "id": 95,
+    "start": 409.966,
+    "end": 414.266,
+    "zh-Hans": "我们还会抱着小宝宝四处走。",
+    "en": "And we used to take the babies and walk them around."
+  },
+  {
+    "id": 96,
+    "start": 414.266,
+    "end": 418.9,
+    "zh-Hans": "如果宝宝哭了，就问妈妈：“我们能抱着宝宝走走吗？”",
+    "en": "If the baby cried, we just asked the mom if we can, you know, can we just walk the\nbaby?"
+  },
+  {
+    "id": 97,
+    "start": 418.9,
+    "end": 422.133,
+    "zh-Hans": "她们就说：“当然，抱去吧！”就是这样……",
+    "en": "And they'd say, \"Sure, take it!\" You know, so..."
+  },
+  {
+    "id": 98,
+    "start": 422.133,
+    "end": 426.066,
+    "zh-Hans": "而且餐厅里的女服务员，一做就是好多好多年。",
+    "en": "And the waitresses were the same ones for years and years and years."
+  },
+  {
+    "id": 99,
+    "start": 426.066,
+    "end": 430.2,
+    "zh-Hans": "厨师也是。大多数员工从来没离开过。",
+    "en": "So were the cooks. Most of our employees never left."
+  },
+  {
+    "id": 100,
+    "start": 430.2,
+    "end": 432.4,
+    "zh-Hans": "只要冬天还能留住他们，我们都会尽量留。",
+    "en": "You know, if we could keep them all winter, we would."
+  },
+  {
+    "id": 101,
+    "start": 432.4,
+    "end": 436.4,
+    "zh-Hans": "我们会给他们找点活做，所以和员工相处很愉快。",
+    "en": "We'd find jobs for them and things, so the help was fun."
+  },
+  {
+    "id": 102,
+    "start": 436.4,
+    "end": 440.666,
+    "zh-Hans": "她们就像我的……我想，像我的妈妈们吧，",
+    "en": "They were all like my, I don't know, my moms I guess"
+  },
+  {
+    "id": 103,
+    "start": 440.666,
+    "end": 442.533,
+    "zh-Hans": "因为我年纪最小。",
+    "en": "'cause I was the young one."
+  },
+  {
+    "id": 104,
+    "start": 442.533,
+    "end": 448.533,
+    "zh-Hans": "她们都会照顾我。招呼孩子也特别开心，",
+    "en": "And they all looked out for me, and waiting on kids was a thrill"
+  },
+  {
+    "id": 105,
+    "start": 448.533,
+    "end": 450.7,
+    "zh-Hans": "因为他们真的很好玩，对吧？",
+    "en": "because they were fun, you know?"
+  },
+  {
+    "id": 106,
+    "start": 450.7,
+    "end": 455.466,
+    "zh-Hans": "我们做这一切，就是要让孩子们玩得开心。",
+    "en": "Our whole thing was to make it fun for the kids."
+  },
+  {
+    "id": 107,
+    "start": 455.466,
+    "end": 459.9,
+    "zh-Hans": "友善的员工和有趣的主题布置，显然收到了回报。",
+    "en": "The restaurant's friendly staff and fun theming clearly paid off."
+  },
+  {
+    "id": 108,
+    "start": 459.9,
+    "end": 462.7,
+    "zh-Hans": "每天都有长长的队伍排到门外，",
+    "en": "Long lines out the door were a daily occurrence,"
+  },
+  {
+    "id": 109,
+    "start": 462.7,
+    "end": 466.966,
+    "zh-Hans": "餐厅也鼓励顾客提前打电话订位。",
+    "en": "and customers were encouraged to call ahead and make reservations."
+  },
+  {
+    "id": 110,
+    "start": 466.966,
+    "end": 469.833,
+    "zh-Hans": "稳定的收入让杰里能多次扩建餐厅，",
+    "en": "This steady cash flow allowed Jerry to expand the building"
+  },
+  {
+    "id": 111,
+    "start": 469.833,
+    "end": 473.266,
+    "zh-Hans": "容纳更多客人。",
+    "en": "multiple times to accommodate more guests."
+  },
+  {
+    "id": 112,
+    "start": 473.266,
+    "end": 479.6,
+    "zh-Hans": "他后来常说：“让客人开心，收银机自然就有生意。”",
+    "en": "As he later said: \"You make people happy and that register takes care of itself.\""
+  },
+  {
+    "id": 113,
+    "start": 479.6,
+    "end": 483.266,
+    "zh-Hans": "虽然生意很好，季节性却也非常明显。",
+    "en": "While business was good, it was also very seasonal."
+  },
+  {
+    "id": 114,
+    "start": 483.266,
+    "end": 486.366,
+    "zh-Hans": "海岸寒冷多雨，一年中有很长一段时间，",
+    "en": "The cold and rainy coastal weather kept most tourists away"
+  },
+  {
+    "id": 115,
+    "start": 486.366,
+    "end": 492.033,
+    "zh-Hans": "游客都不太愿意来，旺季大概只有五个月。",
+    "en": "for a good portion of the year, leaving a peak season of only about five months."
+  },
+  {
+    "id": 116,
+    "start": 492.033,
+    "end": 495.0,
+    "zh-Hans": "即便如此，餐厅还是全年营业，",
+    "en": "Even still, the restaurant was open year-round,"
+  },
+  {
+    "id": 117,
+    "start": 495.0,
+    "end": 498.366,
+    "zh-Hans": "从来不必担心账单付不出来。",
+    "en": "and there were never any concerns about paying the bills."
+  },
+  {
+    "id": 118,
+    "start": 498.366,
+    "end": 501.8,
+    "zh-Hans": "短短几年间，精灵厨房已经成长为",
+    "en": "In a matter of just a few years, the Pixie Kitchen had grown"
+  },
+  {
+    "id": 119,
+    "start": 501.8,
+    "end": 505.966,
+    "zh-Hans": "俄勒冈海岸最受欢迎的去处之一。",
+    "en": "into one of the most popular destinations on the Oregon coast."
+  },
+  {
+    "id": 120,
+    "start": 519.9,
+    "end": 523.433,
+    "zh-Hans": "精灵厨房的成功，很大程度上要归功于杰里·帕克斯",
+    "en": "Much of the Pixie Kitchen's success was thanks to Jerry Park's skills"
+  },
+  {
+    "id": 121,
+    "start": 523.433,
+    "end": 528.266,
+    "zh-Hans": "出色的宣传能力，但他也是社区里的活跃人物。",
+    "en": "as a business promoter, but he was also an active member of his community."
+  },
+  {
+    "id": 122,
+    "start": 528.266,
+    "end": 531.7,
+    "zh-Hans": "他与许多当地商户建立了深厚友谊，",
+    "en": "He formed countless friendships with other local business owners."
+  },
+  {
+    "id": 123,
+    "start": 531.7,
+    "end": 536.4,
+    "zh-Hans": "大家也乐于把自己的顾客介绍到餐厅。",
+    "en": "And in turn, they happily referred their customers to the restaurant."
+  },
+  {
+    "id": 124,
+    "start": 536.4,
+    "end": 539.766,
+    "zh-Hans": "精灵厨房所在的韦科马小社区，",
+    "en": "The small community of Wecoma, where the Kitchen was located,"
+  },
+  {
+    "id": 125,
+    "start": 539.766,
+    "end": 543.566,
+    "zh-Hans": "紧挨着邻近的奥申莱克镇。",
+    "en": "was right alongside the neighboring town of Oceanlake."
+  },
+  {
+    "id": 126,
+    "start": 543.566,
+    "end": 550.633,
+    "zh-Hans": "到1955年春，当地官员开始讨论由奥申莱克兼并韦科马的计划。",
+    "en": "By the spring of 1955, officials were discussing plans for Oceanlake to absorb Wecoma."
+  },
+  {
+    "id": 127,
+    "start": 550.633,
+    "end": 555.833,
+    "zh-Hans": "许多居民心存疑虑，杰里却公开支持这一想法。",
+    "en": "Many residents were skeptical, but Jerry was an outspoken supporter of the idea."
+  },
+  {
+    "id": 128,
+    "start": 555.833,
+    "end": 559.633,
+    "zh-Hans": "合并可以带来更好的公共服务，比如新的污水管网，",
+    "en": "This would give them access to better services, like a new sewer system,"
+  },
+  {
+    "id": 129,
+    "start": 559.633,
+    "end": 563.733,
+    "zh-Hans": "而这正是精灵厨房和其他商户迫切需要的。",
+    "en": "which the Pixie Kitchen and other businesses desperately needed."
+  },
+  {
+    "id": 130,
+    "start": 563.733,
+    "end": 567.366,
+    "zh-Hans": "1955年6月，选民通过了兼并提案，",
+    "en": "Voters approved the annexation in June of 1955,"
+  },
+  {
+    "id": 131,
+    "start": 567.366,
+    "end": 571.0,
+    "zh-Hans": "奥申莱克市的范围由此扩大。",
+    "en": "creating a newly expanded city of Oceanlake."
+  },
+  {
+    "id": 132,
+    "start": 571.0,
+    "end": 573.566,
+    "zh-Hans": "看见自己能为社区带来的改变后，",
+    "en": "Seeing the impact he could have on his community,"
+  },
+  {
+    "id": 133,
+    "start": 573.566,
+    "end": 578.566,
+    "zh-Hans": "杰里加入了市议会，更积极地参与地方事务。",
+    "en": "Jerry joined the city council and became more involved in local matters."
+  },
+  {
+    "id": 134,
+    "start": 578.566,
+    "end": 584.1,
+    "zh-Hans": "到20世纪60年代初，奥申莱克迅速发展，邻近的",
+    "en": "By the early 1960s, Oceanlake was growing quickly, but so were its neighbors:"
+  },
+  {
+    "id": 135,
+    "start": 584.1,
+    "end": 588.2,
+    "zh-Hans": "德莱克、内尔斯科特、塔夫特和卡特勒城也一样。",
+    "en": "Delake, Nelscott, Taft and Cutler City."
+  },
+  {
+    "id": 136,
+    "start": 588.2,
+    "end": 592.666,
+    "zh-Hans": "与此前韦科马的情况类似，这一次，奥申莱克本身",
+    "en": "Similar to the Wecoma situation, Oceanlake itself was now being considered"
+  },
+  {
+    "id": 137,
+    "start": 592.666,
+    "end": 596.633,
+    "zh-Hans": "也被纳入了五座城镇合并为一座城市的讨论。",
+    "en": "as part of a five-way merger into one combined city."
+  },
+  {
+    "id": 138,
+    "start": 596.633,
+    "end": 600.4,
+    "zh-Hans": "与此同时，沿海101号公路的许多路段，",
+    "en": "While these discussions were going on, numerous improvements were being made"
+  },
+  {
+    "id": 139,
+    "start": 600.4,
+    "end": 603.633,
+    "zh-Hans": "也正陆续进行改造。",
+    "en": "to Highway 101 along the coast."
+  },
+  {
+    "id": 140,
+    "start": 603.633,
+    "end": 607.633,
+    "zh-Hans": "这条公路穿越俄勒冈州的部分，原本在20世纪30年代建成。",
+    "en": "The route had originally been completed through Oregon in the 1930s."
+  },
+  {
+    "id": 141,
+    "start": 607.633,
+    "end": 613.033,
+    "zh-Hans": "但到二战结束时，公路设计标准已经大幅提高。",
+    "en": "But by the end of World War II, standards in highway design had greatly improved."
+  },
+  {
+    "id": 142,
+    "start": 613.033,
+    "end": 615.933,
+    "zh-Hans": "不久之后，多个路段开始重建，",
+    "en": "Work was soon underway to rebuild numerous sections,"
+  },
+  {
+    "id": 143,
+    "start": 615.933,
+    "end": 620.233,
+    "zh-Hans": "让道路更直、更平顺，也更加安全。",
+    "en": "making the road straighter, smoother and safer."
+  },
+  {
+    "id": 144,
+    "start": 620.233,
+    "end": 624.266,
+    "zh-Hans": "最受期待的工程之一，就在精灵厨房以北，",
+    "en": "One of the most anticipated projects was just north of the Pixie Kitchen,"
+  },
+  {
+    "id": 145,
+    "start": 624.266,
+    "end": 627.7,
+    "zh-Hans": "位于奥蒂斯和内斯科温之间。",
+    "en": "between the communities of Otis and Neskowin."
+  },
+  {
+    "id": 146,
+    "start": 627.7,
+    "end": 630.1,
+    "zh-Hans": "这段蜿蜒、行驶缓慢的道路，将由新线取代，",
+    "en": "This slow, windy segment would be replaced"
+  },
+  {
+    "id": 147,
+    "start": 630.1,
+    "end": 634.166,
+    "zh-Hans": "让车程缩短五英里。",
+    "en": "with a new alignment that would cut five miles off the trip."
+  },
+  {
+    "id": 148,
+    "start": 634.166,
+    "end": 636.833,
+    "zh-Hans": "人们越来越多地猜测，类似的工程",
+    "en": "There is growing speculation that a similar project"
+  },
+  {
+    "id": 149,
+    "start": 636.833,
+    "end": 640.666,
+    "zh-Hans": "也会让公路完全绕开这五座城镇。",
+    "en": "would detour the highway around the five cities completely."
+  },
+  {
+    "id": 150,
+    "start": 640.666,
+    "end": 644.2,
+    "zh-Hans": "这一段的交通拥堵问题，向来十分严重。",
+    "en": "Traffic congestion was notoriously bad through this stretch,"
+  },
+  {
+    "id": 151,
+    "start": 644.2,
+    "end": 648.0,
+    "zh-Hans": "如果改走魔鬼湖东侧，",
+    "en": "so by rerouting the highway along the east side of Devils Lake,"
+  },
+  {
+    "id": 152,
+    "start": 648.0,
+    "end": 652.966,
+    "zh-Hans": "司机就能绕过这里，不必再缓慢穿过这一连串城镇。",
+    "en": "drivers could bypass the area without needing to crawl through this string of towns."
+  },
+  {
+    "id": 153,
+    "start": 652.966,
+    "end": 655.2,
+    "zh-Hans": "虽然纸面上看来，这或许是个好主意，",
+    "en": "While it may have been a good idea on paper,"
+  },
+  {
+    "id": 154,
+    "start": 655.2,
+    "end": 658.3,
+    "zh-Hans": "却让当地居民十分担忧。",
+    "en": "this was very concerning to local residents."
+  },
+  {
+    "id": 155,
+    "start": 658.3,
+    "end": 662.1,
+    "zh-Hans": "这里的商店、汽车旅馆和餐厅，高度依赖旅游业，",
+    "en": "Their shops, motels and restaurants relied heavily on tourism,"
+  },
+  {
+    "id": 156,
+    "start": 662.1,
+    "end": 666.233,
+    "zh-Hans": "所以公路经过社区，对他们至关重要。",
+    "en": "so having the highway pass through their communities was crucial."
+  },
+  {
+    "id": 157,
+    "start": 666.233,
+    "end": 670.4,
+    "zh-Hans": "精灵厨房就紧邻101号公路，杰里·帕克斯",
+    "en": "The Pixie Kitchen itself was right along Highway 101, and Jerry Parks"
+  },
+  {
+    "id": 158,
+    "start": 670.4,
+    "end": 674.7,
+    "zh-Hans": "很清楚，一旦旁路建成，自己的生意就会受到威胁。",
+    "en": "knew the business would be jeopardized if the bypass was built."
+  },
+  {
+    "id": 159,
+    "start": 674.7,
+    "end": 680.7,
+    "zh-Hans": "随着对地方事务的参与加深，杰里决定竞选奥申莱克市长。",
+    "en": "As his involvement with local matters grew, Jerry decided to run for mayor of\nOceanlake."
+  },
+  {
+    "id": 160,
+    "start": 680.7,
+    "end": 687.3,
+    "zh-Hans": "没有竞争对手的他，于1962年11月6日当选。",
+    "en": "Running unopposed, he was voted mayor on November 6, 1962."
+  },
+  {
+    "id": 161,
+    "start": 687.3,
+    "end": 690.133,
+    "zh-Hans": "他就是这样的人，你知道吧。",
+    "en": "It's just the kind of person he was, you know."
+  },
+  {
+    "id": 162,
+    "start": 690.133,
+    "end": 693.133,
+    "zh-Hans": "主要是因为，他参与政治的出发点，",
+    "en": "Mainly 'cause he was political in the sense"
+  },
+  {
+    "id": 163,
+    "start": 693.133,
+    "end": 696.933,
+    "zh-Hans": "是真心希望这个地方发展起来。",
+    "en": "that he really wanted to see the area grow."
+  },
+  {
+    "id": 164,
+    "start": 696.933,
+    "end": 699.566,
+    "zh-Hans": "所以他才会去做这些事，想出一些办法，",
+    "en": "That's probably why he did that, to come up"
+  },
+  {
+    "id": 165,
+    "start": 699.566,
+    "end": 702.833,
+    "zh-Hans": "给这里做宣传，让大家……",
+    "en": "with some ways to advertise and to get..."
+  },
+  {
+    "id": 166,
+    "start": 702.833,
+    "end": 705.833,
+    "zh-Hans": "我们有……不知道你有没有见过那些招牌，",
+    "en": "We had... I don't know if you know about the signs"
+  },
+  {
+    "id": 167,
+    "start": 705.833,
+    "end": 708.966,
+    "zh-Hans": "从塞勒姆一路过来，从波特兰一路过来的那些？",
+    "en": "coming all the way from Salem and all the way from Portland?"
+  },
+  {
+    "id": 168,
+    "start": 708.966,
+    "end": 713.7,
+    "zh-Hans": "从塞勒姆一路向南，他都设了广告牌。很大的那种。",
+    "en": "He did billboards all the way from Salem, all the way down. Big ones."
+  },
+  {
+    "id": 169,
+    "start": 713.7,
+    "end": 717.566,
+    "zh-Hans": "“你正走在路上”“前方有小精灵”。",
+    "en": "\"You're on your way,\" \"Pixies are ahead.\""
+  },
+  {
+    "id": 170,
+    "start": 717.566,
+    "end": 722.266,
+    "zh-Hans": "那些广告都很生动，特别棒。孩子们——",
+    "en": "You know, and they were all animated and just terrific signs. And children—"
+  },
+  {
+    "id": 171,
+    "start": 722.266,
+    "end": 724.466,
+    "zh-Hans": "——不是动画，也不会动。——我不是说它们会动……",
+    "en": "- They weren't animated, they didn't move. - I don't mean they moved..."
+  },
+  {
+    "id": 172,
+    "start": 724.466,
+    "end": 727.466,
+    "zh-Hans": "我是说，它们色彩鲜艳，而且……",
+    "en": "I just mean they were colorful and..."
+  },
+  {
+    "id": 173,
+    "start": 727.466,
+    "end": 730.966,
+    "zh-Hans": "每块牌子下面都会写，还剩多少英里，",
+    "en": "And at the bottom of each one, it would say, how many miles more"
+  },
+  {
+    "id": 174,
+    "start": 730.966,
+    "end": 732.566,
+    "zh-Hans": "或者还要多少分钟。",
+    "en": "or how many minutes more."
+  },
+  {
+    "id": 175,
+    "start": 732.566,
+    "end": 734.833,
+    "zh-Hans": "孩子们……人们……",
+    "en": "And kids... people..."
+  },
+  {
+    "id": 176,
+    "start": 734.833,
+    "end": 737.3,
+    "zh-Hans": "家长们总是告诉我：",
+    "en": "The parents always told me,"
+  },
+  {
+    "id": 177,
+    "start": 737.3,
+    "end": 742.4,
+    "zh-Hans": "“我们本来不想再来吃了，可孩子们一直嚷嚷！”",
+    "en": "\"We didn't want to eat here again, but our kids kept yelling!\""
+  },
+  {
+    "id": 178,
+    "start": 742.4,
+    "end": 746.233,
+    "zh-Hans": "“所以只好又停下来了。”他们总得来这里吃，",
+    "en": "\"So we had to stop again,\" you know. Because they always had to eat there"
+  },
+  {
+    "id": 179,
+    "start": 746.233,
+    "end": 751.733,
+    "zh-Hans": "因为孩子们一路看着那些招牌，就兴奋得不得了。",
+    "en": "because the kids would get so excited reading all those signs."
+  },
+  {
+    "id": 180,
+    "start": 751.733,
+    "end": 754.0,
+    "zh-Hans": "杰里·帕克斯在宣传自己生意的同时，",
+    "en": "Even as he promoted his own business,"
+  },
+  {
+    "id": 181,
+    "start": 754.0,
+    "end": 758.7,
+    "zh-Hans": "也以市长的身份，为整个奥申莱克做了许多改善。",
+    "en": "Mayor Jerry Parks made several improvements to Oceanlake as a whole."
+  },
+  {
+    "id": 182,
+    "start": 758.7,
+    "end": 764.7,
+    "zh-Hans": "市里将警察部门和其他资源，与邻近的德莱克、塔夫特整合。",
+    "en": "The city combined its police department and other resources with those of nearby\nDelake and Taft."
+  },
+  {
+    "id": 183,
+    "start": 764.7,
+    "end": 769.633,
+    "zh-Hans": "这样既提高了这些机构的效率，也降低了成本。",
+    "en": "This allowed these agencies to run more efficiently while reducing costs."
+  },
+  {
+    "id": 184,
+    "start": 769.633,
+    "end": 774.066,
+    "zh-Hans": "杰里也是相邻城镇合并计划的重要倡导者。",
+    "en": "Jerry was also a major advocate for merging the neighboring cities together."
+  },
+  {
+    "id": 185,
+    "start": 774.066,
+    "end": 776.266,
+    "zh-Hans": "他认为，这能让社区在政治事务中，",
+    "en": "He saw this as a way to give the community"
+  },
+  {
+    "id": 186,
+    "start": 776.266,
+    "end": 780.133,
+    "zh-Hans": "拥有更强的集体话语权。",
+    "en": "a stronger collective voice in political matters."
+  },
+  {
+    "id": 187,
+    "start": 780.133,
+    "end": 782.833,
+    "zh-Hans": "接受媒体采访时，他说：",
+    "en": "In an interview with the press, he said:"
+  },
+  {
+    "id": 188,
+    "start": 782.833,
+    "end": 786.133,
+    "zh-Hans": "“我觉得成功的机会很大，我是真这么想的。”",
+    "en": "\"I think the chances are very good, I truly do.\""
+  },
+  {
+    "id": 189,
+    "start": 786.133,
+    "end": 788.7,
+    "zh-Hans": "“合成一座城市，我们就会形成一股稳固的选票力量，",
+    "en": "\"As one city we'll have a solid block of votes"
+  },
+  {
+    "id": 190,
+    "start": 788.7,
+    "end": 794.0,
+    "zh-Hans": "州政府或联邦政府，就不能轻易把我们绕过去。”",
+    "en": "and we won't be easy to bypass by the state or federal governments.\""
+  },
+  {
+    "id": 191,
+    "start": 794.0,
+    "end": 799.4,
+    "zh-Hans": "忙于政治事务的同时，杰里也没停止扩建精灵厨房。",
+    "en": "But even in the midst of his political work, Jerry continued expanding the Pixie\nKitchen."
+  },
+  {
+    "id": 192,
+    "start": 799.4,
+    "end": 804.6,
+    "zh-Hans": "候位时间越来越长，常常要等45分钟到一小时。",
+    "en": "The wait times for a table were only getting longer, often 45 minutes to an hour."
+  },
+  {
+    "id": 193,
+    "start": 804.6,
+    "end": 807.5,
+    "zh-Hans": "杰里和露觉得，得给孩子和家长找点事情，",
+    "en": "Jerry and Lu felt that kids and their parents needed something"
+  },
+  {
+    "id": 194,
+    "start": 807.5,
+    "end": 810.5,
+    "zh-Hans": "让他们在等待时也能得到乐趣。",
+    "en": "to keep them entertained while they waited."
+  },
+  {
+    "id": 195,
+    "start": 810.5,
+    "end": 814.733,
+    "zh-Hans": "其实在20世纪50年代，杰里就尝试解决过这个问题。",
+    "en": "Jerry had attempted to solve this problem back in the 1950s."
+  },
+  {
+    "id": 196,
+    "start": 814.733,
+    "end": 817.833,
+    "zh-Hans": "他请莫·马丁代尔设计了一套精巧的景观，",
+    "en": "He enlisted Mo Martindale to design an elaborate display"
+  },
+  {
+    "id": 197,
+    "start": 817.833,
+    "end": 822.466,
+    "zh-Hans": "放在餐厅后方，并由老员工吉姆·彼得斯负责制作。",
+    "en": "behind the restaurant, and long-time employee Jim Peters to build it."
+  },
+  {
+    "id": 198,
+    "start": 822.466,
+    "end": 825.766,
+    "zh-Hans": "会动的木制小精灵、美人鱼，",
+    "en": "This featured moving wooden cutouts of pixies, mermaids,"
+  },
+  {
+    "id": 199,
+    "start": 825.766,
+    "end": 830.0,
+    "zh-Hans": "和其他角色，构成了充满童趣与幻想的场景。",
+    "en": "and other characters in a whimsical scene of fun and fantasy."
+  },
+  {
+    "id": 200,
+    "start": 830.0,
+    "end": 833.333,
+    "zh-Hans": "这不仅让候位的家庭有了消遣，",
+    "en": "Not only did this entertain families who were waiting for a table,"
+  },
+  {
+    "id": 201,
+    "start": 833.333,
+    "end": 836.9,
+    "zh-Hans": "用餐的顾客也能隔着窗户，一边吃一边欣赏。",
+    "en": "but diners could watch it through the windows while they ate."
+  },
+  {
+    "id": 202,
+    "start": 836.9,
+    "end": 840.1,
+    "zh-Hans": "不用说，这处后院景观大大提升了",
+    "en": "Needless to say, this backyard display raised the bar"
+  },
+  {
+    "id": 203,
+    "start": 840.1,
+    "end": 844.566,
+    "zh-Hans": "餐厅的主题体验，深受客人喜爱。",
+    "en": "for the restaurant's theming, and it was a huge hit with guests."
+  },
+  {
+    "id": 204,
+    "start": 844.566,
+    "end": 850.633,
+    "zh-Hans": "1963年秋，杰里宣布要进一步扩大这个想法。",
+    "en": "Now in the fall of 1963, Jerry announced that he would expand on the idea."
+  },
+  {
+    "id": 205,
+    "start": 850.633,
+    "end": 854.7,
+    "zh-Hans": "他最近在餐厅后方买了几英亩土地，",
+    "en": "Using a few acres of land he had recently purchased behind the restaurant,"
+  },
+  {
+    "id": 206,
+    "start": 854.7,
+    "end": 859.833,
+    "zh-Hans": "准备在那里打造更大的游乐区，叫作“精灵花园”。",
+    "en": "he would soon build a larger amusement area called the Pixie Garden."
+  },
+  {
+    "id": 207,
+    "start": 859.833,
+    "end": 864.233,
+    "zh-Hans": "与此同时，奥蒂斯至内斯科温的公路终于完工，",
+    "en": "Meanwhile, the stretch of highway between Otis and Neskowin was finally completed,"
+  },
+  {
+    "id": 208,
+    "start": 864.233,
+    "end": 867.8,
+    "zh-Hans": "连同连接18号公路的新立交桥也一并建成。",
+    "en": "along with a new interchange with Highway 18."
+  },
+  {
+    "id": 209,
+    "start": 867.8,
+    "end": 870.933,
+    "zh-Hans": "这一段的通行时间虽然大幅缩短，",
+    "en": "While this improved travel times considerably through this section,"
+  },
+  {
+    "id": 210,
+    "start": 870.933,
+    "end": 874.933,
+    "zh-Hans": "却也让绕城公路的话题再度浮现。",
+    "en": "it also reignited discussions of the city bypass."
+  },
+  {
+    "id": 211,
+    "start": 874.933,
+    "end": 880.066,
+    "zh-Hans": "事实上，这项工程即便真的推进，也还得等上好几年。",
+    "en": "In reality, this project would be several years off, if it ever happened at all."
+  },
+  {
+    "id": 212,
+    "start": 880.066,
+    "end": 883.2,
+    "zh-Hans": "但过去十年，杰里和露为精灵厨房投入了这么多，",
+    "en": "But with everything Jerry and Lu had poured into the Pixie kitchen"
+  },
+  {
+    "id": 213,
+    "start": 883.2,
+    "end": 887.933,
+    "zh-Hans": "他们不愿冒任何风险。",
+    "en": "over the last ten years, they didn't want to take any chances."
+  },
+  {
+    "id": 214,
+    "start": 887.933,
+    "end": 895.6,
+    "zh-Hans": "1964年，杰里花7.5万美元，买下城北57英亩农地。",
+    "en": "In 1964, Jerry purchased 57 acres of farmland north of town for $75,000."
+  },
+  {
+    "id": 215,
+    "start": 895.6,
+    "end": 900.966,
+    "zh-Hans": "这块地，正好夹在101号和18号公路的新交汇处。",
+    "en": "This property was wedged right in the new intersection of Highways 101 and 18."
+  },
+  {
+    "id": 216,
+    "start": 900.966,
+    "end": 904.266,
+    "zh-Hans": "这样，即使公路有一天真的绕开精灵厨房，",
+    "en": "Now if the highway was ever diverted away from the Pixie Kitchen,"
+  },
+  {
+    "id": 217,
+    "start": 904.266,
+    "end": 909.3,
+    "zh-Hans": "他也能把餐厅搬到新址，维持稳定的客流。",
+    "en": "he could move it to this new location and keep a steady stream of customers."
+  },
+  {
+    "id": 218,
+    "start": 909.3,
+    "end": 916.166,
+    "zh-Hans": "到1964年春，五座城镇合并的协商，已经取得不错进展。",
+    "en": "By the spring of 1964, good progress had been made on negotiating the merger of the\nfive towns."
+  },
+  {
+    "id": 219,
+    "start": 916.166,
+    "end": 921.066,
+    "zh-Hans": "不过，新城市的名字仍是一个悬而未决的争议。",
+    "en": "One unresolved point of contention though was the name of the new city itself."
+  },
+  {
+    "id": 220,
+    "start": 921.066,
+    "end": 923.733,
+    "zh-Hans": "没有哪座城镇愿意冠上另一座城镇的名字，",
+    "en": "None of the towns wanted to be named after the others,"
+  },
+  {
+    "id": 221,
+    "start": 923.733,
+    "end": 927.4,
+    "zh-Hans": "因此，沿用现有名称的方案被排除了。",
+    "en": "so using an existing name was off the table."
+  },
+  {
+    "id": 222,
+    "start": 927.4,
+    "end": 932.633,
+    "zh-Hans": "为解决这个问题，《北林肯新闻卫报》举办了一场征名比赛。",
+    "en": "To resolve this issue, the North Lincoln News Guard opened up a naming contest."
+  },
+  {
+    "id": 223,
+    "start": 932.633,
+    "end": 935.633,
+    "zh-Hans": "共有三百多个名字被送交评选，",
+    "en": "More than 300 names were submitted for consideration,"
+  },
+  {
+    "id": 224,
+    "start": 935.633,
+    "end": 938.4,
+    "zh-Hans": "委员会从中挑出五个最佳方案：",
+    "en": "and a committee selected the five best options:"
+  },
+  {
+    "id": 225,
+    "start": 938.4,
+    "end": 945.233,
+    "zh-Hans": "奇迹海滩、奇迹城、林肯城、假日海滩，以及冲浪之地。",
+    "en": "Miracle Beach, Miracle City, Lincoln City, Holiday Beach and Surfland."
+  },
+  {
+    "id": 226,
+    "start": 945.233,
+    "end": 949.566,
+    "zh-Hans": "几天后，“林肯城”被宣布为胜出者。",
+    "en": "A few days later, Lincoln City was announced the winner."
+  },
+  {
+    "id": 227,
+    "start": 949.566,
+    "end": 951.533,
+    "zh-Hans": "选民最终通过了合并，",
+    "en": "Voters finally approved the merger,"
+  },
+  {
+    "id": 228,
+    "start": 951.533,
+    "end": 956.966,
+    "zh-Hans": "俄勒冈州林肯城于1965年3月3日正式成立。",
+    "en": "and Lincoln City, Oregon was established on March 3, 1965."
+  },
+  {
+    "id": 229,
+    "start": 956.966,
+    "end": 961.633,
+    "zh-Hans": "随着目标实现，奥申莱克也不再是独立城市，",
+    "en": "With this success finally realized, and with Oceanlake no longer its own city,"
+  },
+  {
+    "id": 230,
+    "start": 961.633,
+    "end": 965.333,
+    "zh-Hans": "杰里·帕克斯愉快地卸下了市长职务。",
+    "en": "Jerry Parks happily retired from his role as mayor."
+  },
+  {
+    "id": 231,
+    "start": 965.333,
+    "end": 968.433,
+    "zh-Hans": "现在，他又有更多时间，专注于自己的事业。",
+    "en": "Now with more time to focus on his own ventures again,"
+  },
+  {
+    "id": 232,
+    "start": 968.433,
+    "end": 973.366,
+    "zh-Hans": "这位52岁的创业者，重新审视城北那片土地。",
+    "en": "the 52-year-old entrepreneur looked back at his acreage north of town."
+  },
+  {
+    "id": 233,
+    "start": 973.366,
+    "end": 976.133,
+    "zh-Hans": "即使有一天要把精灵厨房搬过去，",
+    "en": "Even if he had to move the Pixie Kitchen here someday,"
+  },
+  {
+    "id": 234,
+    "start": 976.133,
+    "end": 980.066,
+    "zh-Hans": "那里仍有足够空间，实现他几乎所有的构想。",
+    "en": "there was enough space to build pretty much anything he could come up with."
+  },
+  {
+    "id": 235,
+    "start": 980.066,
+    "end": 985.0,
+    "zh-Hans": "而他的下一个构想，将成为他人生中最雄心勃勃的项目。",
+    "en": "And what he came up with next would be the most ambitious project of his life."
+  },
+  {
+    "id": 236,
+    "start": 998.9,
+    "end": 1001.7,
+    "zh-Hans": "当杰里宣布要在精灵厨房后方兴建新游乐区时，",
+    "en": "When Jerry announced his plans for the new entertainment area"
+  },
+  {
+    "id": 237,
+    "start": 1001.7,
+    "end": 1006.766,
+    "zh-Hans": "《首府日报》提出了一个有趣的观察。",
+    "en": "behind the Pixie Kitchen, the Capital Journal made an interesting observation."
+  },
+  {
+    "id": 238,
+    "start": 1006.766,
+    "end": 1012.8,
+    "zh-Hans": "报纸写道：“如果公众喜欢这个构想，\n帕克斯或许会把迪士尼式的表演，",
+    "en": "It said: \"If the public likes the idea, Parks may eventually expand the\nDisneyland-type show"
+  },
+  {
+    "id": 239,
+    "start": 1012.8,
+    "end": 1017.033,
+    "zh-Hans": "扩展到餐厅后方三点五英亩土地中的大部分区域。”",
+    "en": "to cover a big chunk of the 3½ acres behind the restaurant.\""
+  },
+  {
+    "id": 240,
+    "start": 1017.033,
+    "end": 1021.166,
+    "zh-Hans": "“著名的诺氏浆果农场，也是这样起步的。”",
+    "en": "\"The famous Knott's Berry Farm had a similar beginning.\""
+  },
+  {
+    "id": 241,
+    "start": 1021.166,
+    "end": 1026.1,
+    "zh-Hans": "诺氏浆果农场，是加州布埃纳帕克一座正在成长的游乐园。",
+    "en": "Knott's Berry Farm was a budding amusement park down in Buena Park, California."
+  },
+  {
+    "id": 242,
+    "start": 1026.1,
+    "end": 1030.9,
+    "zh-Hans": "它在20世纪20年代，最初只是卖浆果和馅饼的路边摊。",
+    "en": "It had started out in the 1920s as a roadside stand selling berries and pies."
+  },
+  {
+    "id": 243,
+    "start": 1030.9,
+    "end": 1035.066,
+    "zh-Hans": "之后几年，才逐渐发展成一家完整的餐厅。",
+    "en": "And in the coming years, it grew into a full blown restaurant."
+  },
+  {
+    "id": 244,
+    "start": 1035.066,
+    "end": 1039.966,
+    "zh-Hans": "为了让候位的客人有事可做，他们建了一座仿西部小镇。",
+    "en": "To keep guests entertained while they waited, a replica wild west town was built."
+  },
+  {
+    "id": 245,
+    "start": 1039.966,
+    "end": 1043.566,
+    "zh-Hans": "到20世纪60年代初，那里又增设了窄轨铁路，",
+    "en": "And by the early 1960s, it also had a narrow gauge railway"
+  },
+  {
+    "id": 246,
+    "start": 1043.566,
+    "end": 1047.0,
+    "zh-Hans": "以及主题布置令人印象深刻的矿山列车。",
+    "en": "and an impressively themed mine train ride."
+  },
+  {
+    "id": 247,
+    "start": 1047.0,
+    "end": 1051.433,
+    "zh-Hans": "与此同时，迪士尼乐园就在几英里外的阿纳海姆。",
+    "en": "Meanwhile, Disneyland was just a few miles down the road in Anaheim."
+  },
+  {
+    "id": 248,
+    "start": 1051.433,
+    "end": 1054.366,
+    "zh-Hans": "虽然它与诺氏浆果农场有许多相似的核心理念，",
+    "en": "While it shared many similar core concepts with Knott's,"
+  },
+  {
+    "id": 249,
+    "start": 1054.366,
+    "end": 1058.433,
+    "zh-Hans": "却从一开始，就是按大型游乐园来规划的。",
+    "en": "it was designed from the ground up to be a major amusement park."
+  },
+  {
+    "id": 250,
+    "start": 1058.433,
+    "end": 1061.966,
+    "zh-Hans": "1955年开园后，它为游乐园利用精细主题布景，",
+    "en": "And when it opened in 1955, it set a new standard"
+  },
+  {
+    "id": 251,
+    "start": 1061.966,
+    "end": 1066.3,
+    "zh-Hans": "让游客沉浸其中，树立了全新标准。",
+    "en": "for how these parks could immerse their guests with elaborate theming."
+  },
+  {
+    "id": 252,
+    "start": 1066.3,
+    "end": 1069.433,
+    "zh-Hans": "沃尔特·诺特与华特·迪士尼，在相近的时间和地点，",
+    "en": "While Walter Knott and Walt Disney had developed similar ideas"
+  },
+  {
+    "id": 253,
+    "start": 1069.433,
+    "end": 1072.9,
+    "zh-Hans": "发展出相似的构想，但两人关系友好，",
+    "en": "at a similar time and place, they had a cordial relationship"
+  },
+  {
+    "id": 254,
+    "start": 1072.9,
+    "end": 1076.1,
+    "zh-Hans": "也会从彼此的作品中汲取灵感。",
+    "en": "and took inspiration from each other's work."
+  },
+  {
+    "id": 255,
+    "start": 1076.1,
+    "end": 1079.533,
+    "zh-Hans": "当时，并没有教人打造这种主题乐园的指南。",
+    "en": "There was no guidebook for how to create these kinds of theme parks."
+  },
+  {
+    "id": 256,
+    "start": 1079.533,
+    "end": 1081.6,
+    "zh-Hans": "所以，他们一边做，一边摸索，",
+    "en": "So they made things up as they went along,"
+  },
+  {
+    "id": 257,
+    "start": 1081.6,
+    "end": 1085.4,
+    "zh-Hans": "也在这个过程中，帮助定义了一个全新的产业。",
+    "en": "and helped define a whole new industry in the process."
+  },
+  {
+    "id": 258,
+    "start": 1085.4,
+    "end": 1088.3,
+    "zh-Hans": "相比之下，精灵厨房的规模虽然很小，",
+    "en": "While the Pixie kitchen was minuscule by comparison,"
+  },
+  {
+    "id": 259,
+    "start": 1088.3,
+    "end": 1092.866,
+    "zh-Hans": "许多人仍看出，它有潜力发展成更大的项目。",
+    "en": "many people saw its potential to be developed into something more."
+  },
+  {
+    "id": 260,
+    "start": 1092.866,
+    "end": 1095.0,
+    "zh-Hans": "杰里·帕克斯后来表示：",
+    "en": "Jerry Parks later said:"
+  },
+  {
+    "id": 261,
+    "start": 1095.0,
+    "end": 1098.666,
+    "zh-Hans": "“我知道，只有大海和精灵厨房，还远远不够。”",
+    "en": "\"I know that the ocean and [the Pixie Kitchen] is not enough.\""
+  },
+  {
+    "id": 262,
+    "start": 1098.666,
+    "end": 1101.733,
+    "zh-Hans": "“人们会问：‘到海边以后，我们能做什么？’”",
+    "en": "\"People ask, 'what will we do at the beach?'\""
+  },
+  {
+    "id": 263,
+    "start": 1101.733,
+    "end": 1106.566,
+    "zh-Hans": "好吧，捡玛瑙、出海钓鱼。然后呢？",
+    "en": "Well, they pick up agates, go deep sea fishing. Then what?"
+  },
+  {
+    "id": 264,
+    "start": 1106.566,
+    "end": 1110.733,
+    "zh-Hans": "现在，我们想为大家创造更多好玩的事情。",
+    "en": "Now we want to create more fun things for people to do."
+  },
+  {
+    "id": 265,
+    "start": 1110.733,
+    "end": 1117.133,
+    "zh-Hans": "1965年卸任市长时，杰里已经开始构思更大的计划。",
+    "en": "By the time he retired from the mayor's office in 1965, Jerry was already dreaming\nbigger."
+  },
+  {
+    "id": 266,
+    "start": 1117.133,
+    "end": 1121.266,
+    "zh-Hans": "他不再只是扩展精灵厨房后院的景观，而是准备",
+    "en": "Rather than expanding the Pixie Kitchen's backyard display, he would develop"
+  },
+  {
+    "id": 267,
+    "start": 1121.266,
+    "end": 1125.6,
+    "zh-Hans": "在城北那片大得多的土地上，兴建一座游乐园。",
+    "en": "an amusement park on his much bigger land plot north of town."
+  },
+  {
+    "id": 268,
+    "start": 1125.6,
+    "end": 1129.9,
+    "zh-Hans": "不久后，他专程南下加州，参观诺氏浆果农场。",
+    "en": "He soon took a trip down to California to visit Knott's Berry Farm."
+  },
+  {
+    "id": 269,
+    "start": 1129.9,
+    "end": 1134.733,
+    "zh-Hans": "在那里，他亲自研究乐园设计，并搜集灵感。",
+    "en": "Here he studied the park's design firsthand and gathered ideas."
+  },
+  {
+    "id": 270,
+    "start": 1134.733,
+    "end": 1137.633,
+    "zh-Hans": "虽然他在奥蒂斯的土地，地理位置优越，",
+    "en": "While his property in Otis was in a prime location,"
+  },
+  {
+    "id": 271,
+    "start": 1137.633,
+    "end": 1141.133,
+    "zh-Hans": "但土地本身并不适合开发。",
+    "en": "the land itself was not well-suited for development."
+  },
+  {
+    "id": 272,
+    "start": 1141.133,
+    "end": 1144.0,
+    "zh-Hans": "那里位于萨蒙河河口湿地的中央，",
+    "en": "It was right in the middle of the Salmon River Estuary,"
+  },
+  {
+    "id": 273,
+    "start": 1144.0,
+    "end": 1149.066,
+    "zh-Hans": "是一片河流与太平洋交汇处的沼泽。",
+    "en": "a marshy wetland at the confluence of the river and the Pacific Ocean."
+  },
+  {
+    "id": 274,
+    "start": 1149.066,
+    "end": 1152.233,
+    "zh-Hans": "每天潮水的涨落，都会影响这里，",
+    "en": "This was susceptible to the daily rise and fall of the tides,"
+  },
+  {
+    "id": 275,
+    "start": 1152.233,
+    "end": 1155.266,
+    "zh-Hans": "河流还会发生季节性洪水。",
+    "en": "as well as seasonal flooding of the river."
+  },
+  {
+    "id": 276,
+    "start": 1155.266,
+    "end": 1160.1,
+    "zh-Hans": "要让土地适合开发，本身就是一项大工程。",
+    "en": "Making the land suitable for development would be a major project in itself."
+  },
+  {
+    "id": 277,
+    "start": 1160.1,
+    "end": 1162.8,
+    "zh-Hans": "他们拆除了一座废弃的旧锯木厂，",
+    "en": "An old abandoned lumber mill was removed,"
+  },
+  {
+    "id": 278,
+    "start": 1162.8,
+    "end": 1167.3,
+    "zh-Hans": "杰里又雇来施工队，沿地块四周修筑大型堤坝。",
+    "en": "and Jerry hired construction crews to build a large dike around the property."
+  },
+  {
+    "id": 279,
+    "start": 1167.3,
+    "end": 1170.733,
+    "zh-Hans": "积水被排干，土地也进行了填筑。",
+    "en": "The water was drained out and the land was filled in."
+  },
+  {
+    "id": 280,
+    "start": 1170.733,
+    "end": 1174.9,
+    "zh-Hans": "为将来的游乐项目，挖好了池塘和水道。",
+    "en": "Ponds and canals were dug out for future attractions."
+  },
+  {
+    "id": 281,
+    "start": 1174.9,
+    "end": 1177.7,
+    "zh-Hans": "1966年秋，杰里前往迪士尼乐园，",
+    "en": "In the fall of 1966, Jerry visited"
+  },
+  {
+    "id": 282,
+    "start": 1177.7,
+    "end": 1182.0,
+    "zh-Hans": "研究其突破性的设计与主题布置。",
+    "en": "Disneyland to study its revolutionary design and theming."
+  },
+  {
+    "id": 283,
+    "start": 1182.0,
+    "end": 1186.4,
+    "zh-Hans": "他也参观了较新的得州六旗乐园。",
+    "en": "He also visited a newer park called Six Flags Over Texas."
+  },
+  {
+    "id": 284,
+    "start": 1186.4,
+    "end": 1190.166,
+    "zh-Hans": "六旗是最早受到迪士尼启发的主题乐园之一，",
+    "en": "Six Flags was one of the first theme parks inspired by Disneyland,"
+  },
+  {
+    "id": 285,
+    "start": 1190.166,
+    "end": 1195.0,
+    "zh-Hans": "却结合了浓厚的地方特色，提供自己独特的体验。",
+    "en": "but it offered its own unique experience with plenty of local flair."
+  },
+  {
+    "id": 286,
+    "start": 1195.0,
+    "end": 1198.4,
+    "zh-Hans": "搜集好灵感之后，杰里终于在",
+    "en": "Having gathered his inspiration, Jerry finally made the announcement"
+  },
+  {
+    "id": 287,
+    "start": 1198.4,
+    "end": 1202.166,
+    "zh-Hans": "1966年11月，向公众宣布了计划。",
+    "en": "to the public in November of 1966."
+  },
+  {
+    "id": 288,
+    "start": 1202.166,
+    "end": 1206.3,
+    "zh-Hans": "林肯城即将拥有一座投资两百万美元的游乐园，",
+    "en": "Lincoln City would soon be getting a $2 million amusement park of its own,"
+  },
+  {
+    "id": 289,
+    "start": 1206.3,
+    "end": 1209.033,
+    "zh-Hans": "名字叫作“拓荒路尽头”。",
+    "en": "and it would be called Trails End."
+  },
+  {
+    "id": 290,
+    "start": 1209.033,
+    "end": 1211.8,
+    "zh-Hans": "与诺氏浆果农场的西部主题类似，",
+    "en": "Similar to the wild west theme of Knott's Berry Farm,"
+  },
+  {
+    "id": 291,
+    "start": 1211.8,
+    "end": 1215.133,
+    "zh-Hans": "这座乐园将从19世纪俄勒冈小径沿途的景象，",
+    "en": "Trails End would take inspiration from 19th century scenes"
+  },
+  {
+    "id": 292,
+    "start": 1215.133,
+    "end": 1220.0,
+    "zh-Hans": "以及太平洋西北地区早期聚落中汲取灵感。",
+    "en": "of the Oregon Trail and early settlements in the Pacific Northwest."
+  },
+  {
+    "id": 293,
+    "start": 1220.0,
+    "end": 1222.7,
+    "zh-Hans": "《首府日报》指出：",
+    "en": "The Capital Journal pointed out that:"
+  },
+  {
+    "id": 294,
+    "start": 1222.7,
+    "end": 1226.433,
+    "zh-Hans": "“与此同时，他也希望把精灵主题融入园区，",
+    "en": "\"At the same time he wants to get the pixie theme into the complex"
+  },
+  {
+    "id": 295,
+    "start": 1226.433,
+    "end": 1231.233,
+    "zh-Hans": "因为宣传精灵厨房，已经投入了数十万美元。”",
+    "en": "'because of the hundreds of thousands of dollars' invested in promoting the Pixie\nKitchen.\""
+  },
+  {
+    "id": 296,
+    "start": 1231.233,
+    "end": 1237.266,
+    "zh-Hans": "“他承认，把精灵与历史主题整合在一起，带来了一些难题。”",
+    "en": "\"He admitted tying both the pixie and history theme into one package presented\nproblems.\""
+  },
+  {
+    "id": 297,
+    "start": 1237.266,
+    "end": 1241.8,
+    "zh-Hans": "因此，接下来几个月，整体构想不断修改。",
+    "en": "As a result, the concept would be revised over the next several months."
+  },
+  {
+    "id": 298,
+    "start": 1241.8,
+    "end": 1247.933,
+    "zh-Hans": "到1967年7月，未来的乐园有了新名字：精灵乐园。",
+    "en": "By July of 1967, the future park was given the new name of Pixieland."
+  },
+  {
+    "id": 299,
+    "start": 1247.933,
+    "end": 1252.033,
+    "zh-Hans": "为了协助主导项目，杰里找来了女婿霍华德·沃尔特斯。",
+    "en": "To help lead the project, Jerry enlisted his son-in-law, Howard Walters,"
+  },
+  {
+    "id": 300,
+    "start": 1252.033,
+    "end": 1256.6,
+    "zh-Hans": "这时，他与莎伦已经结婚几年了。",
+    "en": "who by this time had been married to Sharon for a few years."
+  },
+  {
+    "id": 301,
+    "start": 1256.6,
+    "end": 1259.733,
+    "zh-Hans": "他把我叫到一边，说：",
+    "en": "And he took me aside and said,"
+  },
+  {
+    "id": 302,
+    "start": 1259.733,
+    "end": 1265.366,
+    "zh-Hans": "“嗯，你们结婚也差不多一年了。”",
+    "en": "\"Well, you've been married now for about a year.\""
+  },
+  {
+    "id": 303,
+    "start": 1265.366,
+    "end": 1269.366,
+    "zh-Hans": "“如果你真的想成为这个家的一分子，我觉得，",
+    "en": "\"If you really expect to be part of the family, I think"
+  },
+  {
+    "id": 304,
+    "start": 1269.366,
+    "end": 1277.2,
+    "zh-Hans": "你该加入我们，全心投入进来了。”",
+    "en": "it's time that you joined the situation and got totally involved.\""
+  },
+  {
+    "id": 305,
+    "start": 1277.2,
+    "end": 1283.933,
+    "zh-Hans": "当时，我的收入其实相当不错。",
+    "en": "And at the time I was making quite a bit of money."
+  },
+  {
+    "id": 306,
+    "start": 1283.933,
+    "end": 1289.333,
+    "zh-Hans": "所以，我必须作出决定，是时候参与这件事了。",
+    "en": "And so I had to decide, it was time to do this."
+  },
+  {
+    "id": 307,
+    "start": 1289.333,
+    "end": 1293.633,
+    "zh-Hans": "于是，我辞了职，然后……",
+    "en": "And so I quit my job and..."
+  },
+  {
+    "id": 308,
+    "start": 1293.633,
+    "end": 1299.766,
+    "zh-Hans": "我们就搬到精灵厨房附近……",
+    "en": "and we moved down to an area just near the Pixie Kitchen..."
+  },
+  {
+    "id": 309,
+    "start": 1299.766,
+    "end": 1302.666,
+    "zh-Hans": "——就在它后面。——租了一间小房子。",
+    "en": "-Just behind it. - ...and we rented a little house."
+  },
+  {
+    "id": 310,
+    "start": 1302.666,
+    "end": 1307.8,
+    "zh-Hans": "我去过迪士尼乐园的开幕日。",
+    "en": "I had been at Disneyland opening day."
+  },
+  {
+    "id": 311,
+    "start": 1307.8,
+    "end": 1316.466,
+    "zh-Hans": "所以，我明白他想打造的是怎样的地方。",
+    "en": "So I was familiar with the concept of what he was envisioning."
+  },
+  {
+    "id": 312,
+    "start": 1316.466,
+    "end": 1322.766,
+    "zh-Hans": "而且，你懂的，管它呢，干吧。反正不过是钱嘛。",
+    "en": "And, you know, what the heck. Let's... let's do it. It's only money."
+  },
+  {
+    "id": 313,
+    "start": 1322.766,
+    "end": 1327.333,
+    "zh-Hans": "——而且只是我爸爸的钱。——对。",
+    "en": "- And it's only my dad's money. - Yeah."
+  },
+  {
+    "id": 314,
+    "start": 1327.333,
+    "end": 1329.833,
+    "zh-Hans": "杰里邀来参与项目的另一位人物，",
+    "en": "One of the other people Jerry brought onto the project"
+  },
+  {
+    "id": 315,
+    "start": 1329.833,
+    "end": 1334.366,
+    "zh-Hans": "是他的老朋友、著名作曲家乔治·布伦斯。",
+    "en": "was his long-time friend and famous composer, George Bruns."
+  },
+  {
+    "id": 316,
+    "start": 1334.366,
+    "end": 1338.966,
+    "zh-Hans": "二战期间，两人在波特兰的造船厂工作时相识。",
+    "en": "The two had met while working in the Portland shipyards during World War II."
+  },
+  {
+    "id": 317,
+    "start": 1338.966,
+    "end": 1342.233,
+    "zh-Hans": "之后，布伦斯搬到洛杉矶，",
+    "en": "In the years since, Bruns had moved down to Los Angeles"
+  },
+  {
+    "id": 318,
+    "start": 1342.233,
+    "end": 1345.9,
+    "zh-Hans": "并于1953年受雇于华特·迪士尼。",
+    "en": "and was hired by Walt Disney in 1953."
+  },
+  {
+    "id": 319,
+    "start": 1345.9,
+    "end": 1349.066,
+    "zh-Hans": "他后来在迪士尼，展开了一段漫长而辉煌的职业生涯，",
+    "en": "He would go on to have a long and storied career with Disney,"
+  },
+  {
+    "id": 320,
+    "start": 1349.066,
+    "end": 1351.333,
+    "zh-Hans": "为许多电影谱曲，",
+    "en": "composing the scores to many of his films,"
+  },
+  {
+    "id": 321,
+    "start": 1351.333,
+    "end": 1355.2,
+    "zh-Hans": "也为电视节目，甚至迪士尼乐园的游乐设施配乐。",
+    "en": "television programs, and even rides at Disneyland."
+  },
+  {
+    "id": 322,
+    "start": 1355.2,
+    "end": 1357.666,
+    "zh-Hans": "精灵乐园筹备期间，",
+    "en": "Around the time that Pixieland was in development,"
+  },
+  {
+    "id": 323,
+    "start": 1357.666,
+    "end": 1360.0,
+    "zh-Hans": "乔治·布伦斯正为动画长片",
+    "en": "George Bruns was wrapping up the musical score"
+  },
+  {
+    "id": 324,
+    "start": 1360.0,
+    "end": 1363.466,
+    "zh-Hans": "《森林王子》完成配乐工作。",
+    "en": "for the animated feature film, the Jungle Book."
+  },
+  {
+    "id": 325,
+    "start": 1363.466,
+    "end": 1366.0,
+    "zh-Hans": "他也刚刚为迪士尼乐园的新项目，",
+    "en": "He had also just composed the melody for the song,"
+  },
+  {
+    "id": 326,
+    "start": 1366.0,
+    "end": 1370.133,
+    "zh-Hans": "《加勒比海盗》中的歌曲《哟嗬，海盗人生》，",
+    "en": "\"Yo Ho (A Pirate's Life for Me)\" for Disneyland's brand new attraction,"
+  },
+  {
+    "id": 327,
+    "start": 1370.133,
+    "end": 1372.9,
+    "zh-Hans": "谱写了旋律。",
+    "en": "Pirates of the Caribbean."
+  },
+  {
+    "id": 328,
+    "start": 1372.9,
+    "end": 1375.9,
+    "zh-Hans": "杰里还向朋友汤米·沃克寻求帮助。",
+    "en": "Jerry also sought the help of his friend Tommy Walker,"
+  },
+  {
+    "id": 329,
+    "start": 1375.9,
+    "end": 1380.066,
+    "zh-Hans": "沃克刚结束在迪士尼乐园长达12年的工作。",
+    "en": "who had recently come off a 12-year stint with Disneyland."
+  },
+  {
+    "id": 330,
+    "start": 1380.066,
+    "end": 1383.1,
+    "zh-Hans": "他负责乐园的现场演出和活动制作，",
+    "en": "Walker was the park's producer of live shows and events,"
+  },
+  {
+    "id": 331,
+    "start": 1383.1,
+    "end": 1388.133,
+    "zh-Hans": "包括1955年迪士尼乐园的开幕典礼。",
+    "en": "including Disneyland's grand opening ceremonies in 1955."
+  },
+  {
+    "id": 332,
+    "start": 1388.133,
+    "end": 1390.166,
+    "zh-Hans": "你可能不知道他的名字，",
+    "en": "While you might not know him by name,"
+  },
+  {
+    "id": 333,
+    "start": 1390.166,
+    "end": 1397.766,
+    "zh-Hans": "但多半听过他那段在体育赛事中响起的六音节号角旋律。",
+    "en": "chances are you've heard his famous six-note fanfare at sporting events."
+  },
+  {
+    "id": 334,
+    "start": 1397.766,
+    "end": 1400.566,
+    "zh-Hans": "汤米·沃克协调大型公共活动的经验，",
+    "en": "Tommy Walker's experience in coordinating large-scale"
+  },
+  {
+    "id": 335,
+    "start": 1400.566,
+    "end": 1404.9,
+    "zh-Hans": "将为精灵乐园项目带来很大帮助。",
+    "en": "public events would be a great help to the Pixieland project."
+  },
+  {
+    "id": 336,
+    "start": 1404.9,
+    "end": 1408.733,
+    "zh-Hans": "乐园的董事会，不仅有两位迪士尼老将坐镇，",
+    "en": "Not only did the Park have two Disney alumni on the board of directors,"
+  },
+  {
+    "id": 337,
+    "start": 1408.733,
+    "end": 1411.7,
+    "zh-Hans": "资金问题也已经解决。",
+    "en": "but the funding had been sorted out as well."
+  },
+  {
+    "id": 338,
+    "start": 1411.7,
+    "end": 1416.733,
+    "zh-Hans": "杰里投入了15万美元私人资金，整治园区土地。",
+    "en": "Jerry had spent $150,000 of his own money to landscape the property."
+  },
+  {
+    "id": 339,
+    "start": 1416.733,
+    "end": 1421.133,
+    "zh-Hans": "乐园第一期工程，则由一笔25万美元的贷款支持，",
+    "en": "And the first phase of the park would be funded by a $250,000 loan"
+  },
+  {
+    "id": 340,
+    "start": 1421.133,
+    "end": 1423.733,
+    "zh-Hans": "贷款来自俄勒冈第一国民银行。",
+    "en": "from the First National Bank of Oregon."
+  },
+  {
+    "id": 341,
+    "start": 1423.733,
+    "end": 1429.5,
+    "zh-Hans": "此外，精灵乐园公司还向公众发行了50万美元的股票。",
+    "en": "Likewise, the Pixieland Corporation opened up a half-million-dollar public stock\noffering."
+  },
+  {
+    "id": 342,
+    "start": 1429.5,
+    "end": 1432.1,
+    "zh-Hans": "股票只向俄勒冈州居民发售，",
+    "en": "This was offered exclusively to Oregon residents,"
+  },
+  {
+    "id": 343,
+    "start": 1432.1,
+    "end": 1437.266,
+    "zh-Hans": "热情的投资者，仅用三周便买下了全部股份。",
+    "en": "who excitedly bought up the entire lot of shares in just three weeks."
+  },
+  {
+    "id": 344,
+    "start": 1437.266,
+    "end": 1443.966,
+    "zh-Hans": "一切很快准备就绪，动土仪式于1967年10月10日举行。",
+    "en": "Things were soon ready to get underway, and groundbreaking took place on October 10,\n1967."
+  },
+  {
+    "id": 345,
+    "start": 1443.966,
+    "end": 1446.966,
+    "zh-Hans": "当铁锹插入土地，精灵尘埃飘扬在空中，",
+    "en": "With shovels in the ground and pixie dust in the air,"
+  },
+  {
+    "id": 346,
+    "start": 1446.966,
+    "end": 1450.566,
+    "zh-Hans": "精灵乐园正一步步，从梦想走向现实。",
+    "en": "Pixieland was on its way to becoming a reality."
+  },
+  {
+    "id": 347,
+    "start": 1465.766,
+    "end": 1468.4,
+    "zh-Hans": "随着精灵乐园开始施工，",
+    "en": "As construction for Pixieland got underway,"
+  },
+  {
+    "id": 348,
+    "start": 1468.4,
+    "end": 1471.466,
+    "zh-Hans": "园方计划分成两个阶段开放。",
+    "en": "its opening was planned for two phases."
+  },
+  {
+    "id": 349,
+    "start": 1471.466,
+    "end": 1474.666,
+    "zh-Hans": "第一期预计在1968年春开放，",
+    "en": "Phase One was slated for the spring of 1968,"
+  },
+  {
+    "id": 350,
+    "start": 1474.666,
+    "end": 1478.9,
+    "zh-Hans": "先提供整体规划中的少量游乐设施与景点。",
+    "en": "and would feature only a handful of the planned rides and attractions."
+  },
+  {
+    "id": 351,
+    "start": 1478.9,
+    "end": 1482.033,
+    "zh-Hans": "其中最重要的，是一列轨距两英尺的蒸汽火车，",
+    "en": "Chief amongst these would be a two-foot gauge steam train,"
+  },
+  {
+    "id": 352,
+    "start": 1482.033,
+    "end": 1486.433,
+    "zh-Hans": "由宾夕法尼亚州怀阿诺的皇冠金属制品公司制造。",
+    "en": "manufactured by Crown Metal Products in Wyano, Pennsylvania."
+  },
+  {
+    "id": 353,
+    "start": 1486.433,
+    "end": 1489.533,
+    "zh-Hans": "这是一列按南北战争时期原型缩小制造、",
+    "en": "This featured a coal-burning scale replica of a Civil War-era"
+  },
+  {
+    "id": 354,
+    "start": 1489.533,
+    "end": 1492.966,
+    "zh-Hans": "名为“小嘟嘟”的燃煤蒸汽机车。",
+    "en": "steam locomotive, named Little Toot."
+  },
+  {
+    "id": 355,
+    "start": 1492.966,
+    "end": 1497.966,
+    "zh-Hans": "与迪士尼乐园一样，精灵乐园的火车将沿园区外围行驶。",
+    "en": "Much like Disneyland, the Pixieland train would ride around the perimeter of the park."
+  },
+  {
+    "id": 356,
+    "start": 1497.966,
+    "end": 1501.333,
+    "zh-Hans": "事实上，许多轨道就铺在",
+    "en": "In fact, much of the track was built along the top of the dike"
+  },
+  {
+    "id": 357,
+    "start": 1501.333,
+    "end": 1504.333,
+    "zh-Hans": "保护园区免受洪水侵袭的堤坝顶部。",
+    "en": "that protected the property from flooding."
+  },
+  {
+    "id": 358,
+    "start": 1504.333,
+    "end": 1507.0,
+    "zh-Hans": "其中一段环线将架设在木栈桥上，",
+    "en": "A portion of this loop would be built on a wooden trestle"
+  },
+  {
+    "id": 359,
+    "start": 1507.0,
+    "end": 1510.066,
+    "zh-Hans": "跨过精灵乐园自己的房车营地。",
+    "en": "over Pixieland's own RV park."
+  },
+  {
+    "id": 360,
+    "start": 1510.066,
+    "end": 1512.266,
+    "zh-Hans": "20世纪60年代的旅游热潮，",
+    "en": "The wave of tourism in the 1960s"
+  },
+  {
+    "id": 361,
+    "start": 1512.266,
+    "end": 1516.633,
+    "zh-Hans": "也带动了休闲房车这一新兴潮流。",
+    "en": "had brought the newly popularized trend of recreational vehicles."
+  },
+  {
+    "id": 362,
+    "start": 1516.633,
+    "end": 1520.066,
+    "zh-Hans": "露营车和拖挂房车的营地，在海岸沿线不断出现。",
+    "en": "Sites for campers and trailers were popping up all along the coast,"
+  },
+  {
+    "id": 363,
+    "start": 1520.066,
+    "end": 1525.733,
+    "zh-Hans": "精灵乐园将提供121个营位，让游客就在园区外过夜。",
+    "en": "and Pixieland would offer 121 spots for guests to camp right outside the park."
+  },
+  {
+    "id": 364,
+    "start": 1525.733,
+    "end": 1528.9,
+    "zh-Hans": "营地设施齐全，设有自己的儿童游乐场、活动室、",
+    "en": "This was fully featured with its own playground, rec room,"
+  },
+  {
+    "id": 365,
+    "start": 1528.9,
+    "end": 1532.6,
+    "zh-Hans": "洗衣设施，以及室内泳池。",
+    "en": "laundry facilities, and an indoor swimming pool."
+  },
+  {
+    "id": 366,
+    "start": 1532.6,
+    "end": 1535.7,
+    "zh-Hans": "11英尺高的火车栈桥跨过房车营地，",
+    "en": "The 11-foot-high train trestle passed over the RV park"
+  },
+  {
+    "id": 367,
+    "start": 1535.7,
+    "end": 1539.9,
+    "zh-Hans": "通往主车站大楼二楼的站台。",
+    "en": "and led to the station on the second floor of the main depot building."
+  },
+  {
+    "id": 368,
+    "start": 1539.9,
+    "end": 1545.033,
+    "zh-Hans": "大楼楼上还有餐厅，底层则是礼品店。",
+    "en": "This also housed a restaurant on the upper floor, and a gift shop on the ground floor."
+  },
+  {
+    "id": 369,
+    "start": 1545.033,
+    "end": 1548.8,
+    "zh-Hans": "除了火车，杰里也添加了其他小型游乐项目，",
+    "en": "In addition to the train, Jerry added other small attractions as well,"
+  },
+  {
+    "id": 370,
+    "start": 1548.8,
+    "end": 1553.0,
+    "zh-Hans": "包括旋转木马，以及几种游乐场常见的儿童设施。",
+    "en": "including a carousel and a few carnival-style kiddie rides."
+  },
+  {
+    "id": 371,
+    "start": 1553.0,
+    "end": 1555.366,
+    "zh-Hans": "经过九个月的辛苦施工，",
+    "en": "After nine months of painstaking work,"
+  },
+  {
+    "id": 372,
+    "start": 1555.366,
+    "end": 1561.233,
+    "zh-Hans": "精灵乐园于1968年7月，首次向游客敞开大门。",
+    "en": "Pixieland opened its gates for the first time in July of 1968."
+  },
+  {
+    "id": 373,
+    "start": 1561.233,
+    "end": 1566.9,
+    "zh-Hans": "那次开园的规模，其实很小。",
+    "en": "It was just a pretty meager opening."
+  },
+  {
+    "id": 374,
+    "start": 1566.9,
+    "end": 1571.533,
+    "zh-Hans": "不过……餐厅确实做了一些生意。",
+    "en": "But the... but the restaurant did some business."
+  },
+  {
+    "id": 375,
+    "start": 1571.533,
+    "end": 1577.233,
+    "zh-Hans": "礼品店当然也是，因为它就在楼下，",
+    "en": "And the gift shop of course did, because the gift shop was on the lower floor"
+  },
+  {
+    "id": 376,
+    "start": 1577.233,
+    "end": 1581.833,
+    "zh-Hans": "大家要上楼去餐厅，",
+    "en": "so everybody had to go through the gift shop to get upstairs into the restaurant,"
+  },
+  {
+    "id": 377,
+    "start": 1581.833,
+    "end": 1585.0,
+    "zh-Hans": "或是搭火车，都得先穿过礼品店。",
+    "en": "to get onto the train."
+  },
+  {
+    "id": 378,
+    "start": 1585.0,
+    "end": 1587.633,
+    "zh-Hans": "虽然精灵乐园的试营业十分顺利，",
+    "en": "While Pixieland's soft launch went smoothly,"
+  },
+  {
+    "id": 379,
+    "start": 1587.633,
+    "end": 1591.266,
+    "zh-Hans": "第一个营业季，却格外短暂。",
+    "en": "this first operating season would be exceptionally short."
+  },
+  {
+    "id": 380,
+    "start": 1591.266,
+    "end": 1593.666,
+    "zh-Hans": "7月开园，比原本预计的晚，",
+    "en": "The July opening had been later than expected,"
+  },
+  {
+    "id": 381,
+    "start": 1593.666,
+    "end": 1597.833,
+    "zh-Hans": "而8月破纪录的降雨，又让旅游季提前结束。",
+    "en": "and the tourist season was cut short by record rainfall in August."
+  },
+  {
+    "id": 382,
+    "start": 1597.833,
+    "end": 1601.533,
+    "zh-Hans": "即便如此，乐园仍取得了四万美元收入。",
+    "en": "Even still, it was able to pull in $40,000,"
+  },
+  {
+    "id": 383,
+    "start": 1601.533,
+    "end": 1604.2,
+    "zh-Hans": "考虑到园区只完成一半，",
+    "en": "a modest success considering the park was half finished"
+  },
+  {
+    "id": 384,
+    "start": 1604.2,
+    "end": 1607.333,
+    "zh-Hans": "全面营业也只有几个月，这算是小有成就。",
+    "en": "and only fully open for a couple of months."
+  },
+  {
+    "id": 385,
+    "start": 1607.333,
+    "end": 1609.666,
+    "zh-Hans": "虽然乐园会在淡季关闭，",
+    "en": "While the park would be closed during the off-season,"
+  },
+  {
+    "id": 386,
+    "start": 1609.666,
+    "end": 1613.566,
+    "zh-Hans": "火车游览和餐厅，仍会全年开放。",
+    "en": "the train ride and the restaurant would stay open year-round."
+  },
+  {
+    "id": 387,
+    "start": 1613.566,
+    "end": 1616.5,
+    "zh-Hans": "第二期工程立刻启动，",
+    "en": "Work was immediately underway for Phase Two of the park,"
+  },
+  {
+    "id": 388,
+    "start": 1616.5,
+    "end": 1620.3,
+    "zh-Hans": "必须赶在次年春天完工。",
+    "en": "which would need to be ready by the following spring."
+  },
+  {
+    "id": 389,
+    "start": 1620.3,
+    "end": 1626.266,
+    "zh-Hans": "要在泥地里把那些建筑盖起来……",
+    "en": "Completing the buildings in the mud..."
+  },
+  {
+    "id": 390,
+    "start": 1626.266,
+    "end": 1632.666,
+    "zh-Hans": "我手下有六十个人在施工，雨却一直没停。",
+    "en": "I had 60 guys working for me, and the rain never stopped."
+  },
+  {
+    "id": 391,
+    "start": 1632.666,
+    "end": 1639.9,
+    "zh-Hans": "那八个月施工期间，",
+    "en": "And in the eight months that it took us to put it together,"
+  },
+  {
+    "id": 392,
+    "start": 1639.9,
+    "end": 1646.533,
+    "zh-Hans": "总降雨量达到了148英寸。",
+    "en": "we had 148 inches of rain."
+  },
+  {
+    "id": 393,
+    "start": 1646.533,
+    "end": 1649.533,
+    "zh-Hans": "也就是12英尺4英寸。",
+    "en": "That's 12 feet, four inches."
+  },
+  {
+    "id": 394,
+    "start": 1649.533,
+    "end": 1654.633,
+    "zh-Hans": "有些人实在受不了，只好辞职。",
+    "en": "Some guys just had to quit because of the situation."
+  },
+  {
+    "id": 395,
+    "start": 1654.633,
+    "end": 1660.2,
+    "zh-Hans": "那情形……简直像个战区。",
+    "en": "It was... it was like a war zone."
+  },
+  {
+    "id": 396,
+    "start": 1660.2,
+    "end": 1665.1,
+    "zh-Hans": "尽管工作十分艰辛，令人期待的新设施，还是逐渐成形。",
+    "en": "Despite the grueling work, exciting new additions began to take shape."
+  },
+  {
+    "id": 397,
+    "start": 1665.1,
+    "end": 1669.333,
+    "zh-Hans": "第二期最重要的游乐项目，是一座原木漂流设施。",
+    "en": "The biggest of the Phase Two attractions would be a new log flume ride."
+  },
+  {
+    "id": 398,
+    "start": 1669.333,
+    "end": 1673.033,
+    "zh-Hans": "20世纪60年代末，原木漂流还是非常新的概念，",
+    "en": "In the late 60s, log flumes were still a very new concept,"
+  },
+  {
+    "id": 399,
+    "start": 1673.033,
+    "end": 1677.566,
+    "zh-Hans": "最早的几座，也不过是在此前几年才建成。",
+    "en": "with the very first examples only being built within the last few years."
+  },
+  {
+    "id": 400,
+    "start": 1677.566,
+    "end": 1682.4,
+    "zh-Hans": "这一项目，由业内巨头箭头开发公司推出。",
+    "en": "The concept was introduced by a powerhouse in the industry, Arrow Development."
+  },
+  {
+    "id": 401,
+    "start": 1682.4,
+    "end": 1686.966,
+    "zh-Hans": "他们的首座原木漂流，于1963年在六旗乐园亮相。",
+    "en": "Their first log flume had debuted in Six Flags in 1963."
+  },
+  {
+    "id": 402,
+    "start": 1686.966,
+    "end": 1689.533,
+    "zh-Hans": "三年后，杰里参观了那里，",
+    "en": "When Jerry had visited the park three years later,"
+  },
+  {
+    "id": 403,
+    "start": 1689.533,
+    "end": 1694.233,
+    "zh-Hans": "便立刻委托箭头公司，为精灵乐园也建造一座。",
+    "en": "he immediately contracted Arrow to build a log flume for Pixieland."
+  },
+  {
+    "id": 404,
+    "start": 1694.233,
+    "end": 1698.5,
+    "zh-Hans": "另一项重要工程，是主街上的西部风格建筑群。",
+    "en": "Another major development would be the old west buildings of Main Street."
+  },
+  {
+    "id": 405,
+    "start": 1698.5,
+    "end": 1702.366,
+    "zh-Hans": "它延续了最初“拓荒路尽头”的构想。",
+    "en": "This was a carryover from the original Trails End concept."
+  },
+  {
+    "id": 406,
+    "start": 1702.366,
+    "end": 1705.066,
+    "zh-Hans": "这里的项目包括投币游艺厅、",
+    "en": "Among the attractions here would be a penny arcade,"
+  },
+  {
+    "id": 407,
+    "start": 1705.066,
+    "end": 1709.933,
+    "zh-Hans": "射击游戏、报纸印刷铺，以及蜡烛作坊。",
+    "en": "shooting gallery, newspaper print shop, and candlemaker's shop."
+  },
+  {
+    "id": 408,
+    "start": 1709.933,
+    "end": 1711.933,
+    "zh-Hans": "附近则是规模宽敞的歌剧院，",
+    "en": "Nearby would be the large opera house"
+  },
+  {
+    "id": 409,
+    "start": 1711.933,
+    "end": 1715.7,
+    "zh-Hans": "由波特兰的蓝铃薯片公司赞助。",
+    "en": "sponsored by Blue Bell Potato Chips in Portland."
+  },
+  {
+    "id": 410,
+    "start": 1715.7,
+    "end": 1720.3,
+    "zh-Hans": "当地表演者会在这里，举办各式音乐会和舞台剧。",
+    "en": "Here local performers would put on a variety of concerts and stage plays."
+  },
+  {
+    "id": 411,
+    "start": 1720.3,
+    "end": 1723.333,
+    "zh-Hans": "许多演员，都是来自俄勒冈各地的大学生。",
+    "en": "Many of these actors were college students from around Oregon,"
+  },
+  {
+    "id": 412,
+    "start": 1723.333,
+    "end": 1728.233,
+    "zh-Hans": "这也让当地人才，能以有趣的方式参与乐园运营。",
+    "en": "and this provided a fun way for local talent to get involved in the park."
+  },
+  {
+    "id": 413,
+    "start": 1728.233,
+    "end": 1731.866,
+    "zh-Hans": "这个阶段，还增加了几种儿童游乐设施。",
+    "en": "A few more kiddie rides were also added in this phase."
+  },
+  {
+    "id": 414,
+    "start": 1731.866,
+    "end": 1737.366,
+    "zh-Hans": "但最精巧的新项目，可能是一座叫\n“格鲁尼金乐园”的黑暗乘骑设施。",
+    "en": "But perhaps the most elaborate new attraction would be a new dark ride called\nGrunykinland."
+  },
+  {
+    "id": 415,
+    "start": 1737.366,
+    "end": 1740.866,
+    "zh-Hans": "游客坐上熊造型的大型玻璃钢车厢，",
+    "en": "Guests would sit in large fiberglass vehicles shaped like bears,"
+  },
+  {
+    "id": 416,
+    "start": 1740.866,
+    "end": 1742.533,
+    "zh-Hans": "穿过黑暗的场景，",
+    "en": "and would be taken through dark scenes"
+  },
+  {
+    "id": 417,
+    "start": 1742.533,
+    "end": 1746.2,
+    "zh-Hans": "四周以紫外线灯和荧光颜料照亮。",
+    "en": "illuminated by UV lights and fluorescent paint."
+  },
+  {
+    "id": 418,
+    "start": 1746.2,
+    "end": 1748.333,
+    "zh-Hans": "会动的小精灵和其他生物，",
+    "en": "Animated pixies and other creatures"
+  },
+  {
+    "id": 419,
+    "start": 1748.333,
+    "end": 1752.733,
+    "zh-Hans": "在精灵故乡的瀑布与森林间嬉戏。",
+    "en": "frolicked among the waterfalls and forests of the pixies' homeland."
+  },
+  {
+    "id": 420,
+    "start": 1752.733,
+    "end": 1757.233,
+    "zh-Hans": "整段游程，都播放着乔治·布伦斯原创的歌曲。",
+    "en": "Playing throughout this ride was an original song by George Bruns."
+  },
+  {
+    "id": 421,
+    "start": 1757.233,
+    "end": 1759.833,
+    "zh-Hans": "目前，没有已知的录音留存下来。",
+    "en": "No surviving recordings are known to exist."
+  },
+  {
+    "id": 422,
+    "start": 1759.833,
+    "end": 1764.966,
+    "zh-Hans": "不过，据描述，这首歌与迪士尼的《小小世界》有些相似。",
+    "en": "But the song was described as something similar to Disneyland's \"It's a Small World.\""
+  },
+  {
+    "id": 423,
+    "start": 1764.966,
+    "end": 1769.6,
+    "zh-Hans": "格鲁尼金乐园，也可能受到六旗的洞穴探险项目启发，",
+    "en": "Grunykinland may have also been inspired by Spee-Lunker's Cave at Six Flags,"
+  },
+  {
+    "id": 424,
+    "start": 1769.6,
+    "end": 1774.7,
+    "zh-Hans": "那也是一座充满奇异活动生物的黑暗乘骑设施。",
+    "en": "a similar dark ride full of unusual animated creatures."
+  },
+  {
+    "id": 425,
+    "start": 1774.7,
+    "end": 1778.733,
+    "zh-Hans": "对，我那时怀孕九个月，霍华德却说：",
+    "en": "Yeah I'm pregnant, nine months pregnant, and Howard says,"
+  },
+  {
+    "id": 426,
+    "start": 1778.733,
+    "end": 1782.5,
+    "zh-Hans": "“你要不要来看看……我们要做第一次试运行了，",
+    "en": "\"Would you come check out... We're going to do our first test run"
+  },
+  {
+    "id": 427,
+    "start": 1782.5,
+    "end": 1785.633,
+    "zh-Hans": "就是格鲁尼金乐园，你下来看看吧。”",
+    "en": "in Grunykinland, and come on down.\""
+  },
+  {
+    "id": 428,
+    "start": 1785.633,
+    "end": 1789.3,
+    "zh-Hans": "所以我去了。那是第一胎，你知道，",
+    "en": "So I did. And this is the firstborn so, you know,"
+  },
+  {
+    "id": 429,
+    "start": 1789.3,
+    "end": 1791.866,
+    "zh-Hans": "我根本不知道，几个小时后会发生什么。",
+    "en": "I don't even know what I'm in for in a few hours."
+  },
+  {
+    "id": 430,
+    "start": 1791.866,
+    "end": 1795.966,
+    "zh-Hans": "我坐上那辆车，它一颠一颠，",
+    "en": "And so I get in Grunykinland and that thing's jerking"
+  },
+  {
+    "id": 431,
+    "start": 1795.966,
+    "end": 1800.466,
+    "zh-Hans": "晃来晃去，四周又黑，我心里想：",
+    "en": "and moving around and it's dark, and I'm thinking,"
+  },
+  {
+    "id": 432,
+    "start": 1800.466,
+    "end": 1806.9,
+    "zh-Hans": "“这也太疯狂了。我不该来这里，我该在医院！”",
+    "en": "\"This is crazy. I shouldn't be here. I should be in a hospital!\""
+  },
+  {
+    "id": 433,
+    "start": 1806.9,
+    "end": 1811.033,
+    "zh-Hans": "园区还增加了各式由商家赞助的餐饮摊位。",
+    "en": "Also new to the park would be a variety of sponsored food stands."
+  },
+  {
+    "id": 434,
+    "start": 1811.033,
+    "end": 1814.333,
+    "zh-Hans": "华盛顿州的达瑞高，开了一家冰淇淋店，",
+    "en": "Darigold, based in Washington, featured an ice cream parlor"
+  },
+  {
+    "id": 435,
+    "start": 1814.333,
+    "end": 1819.933,
+    "zh-Hans": "外形像谷仓，旁边则是名字有些吓人的“奶酪洞”。",
+    "en": "made to look like a barn, right alongside the ominously named cheese cave."
+  },
+  {
+    "id": 436,
+    "start": 1819.933,
+    "end": 1822.833,
+    "zh-Hans": "很快，游客特别喜欢上了其中一家司康店，",
+    "en": "Soon to be a favorite among guests was a scone shop,"
+  },
+  {
+    "id": 437,
+    "start": 1822.833,
+    "end": 1826.0,
+    "zh-Hans": "它由西雅图的费雪司康赞助。",
+    "en": "sponsored by Fisher's Scones from Seattle."
+  },
+  {
+    "id": 438,
+    "start": 1826.0,
+    "end": 1829.266,
+    "zh-Hans": "圆形小店的屋顶，是一顶巨大的苏格兰软帽，",
+    "en": "This rotunda was topped with a giant Scottish tam hat"
+  },
+  {
+    "id": 439,
+    "start": 1829.266,
+    "end": 1832.233,
+    "zh-Hans": "里面卖的是抹果酱的热司康。",
+    "en": "and sold hot scones with jam."
+  },
+  {
+    "id": 440,
+    "start": 1832.233,
+    "end": 1835.3,
+    "zh-Hans": "园区最具代表性的建筑之一，外形仿照",
+    "en": "One of the most iconic buildings in the park was made to look like a"
+  },
+  {
+    "id": 441,
+    "start": 1835.3,
+    "end": 1840.066,
+    "zh-Hans": "一根掏空的巨大木头，由俄勒冈本地的弗朗兹面包赞助。",
+    "en": "giant hollowed-out log, sponsored by Oregon's own Franz Bread."
+  },
+  {
+    "id": 442,
+    "start": 1840.066,
+    "end": 1842.766,
+    "zh-Hans": "家庭游客可以在这里坐下休息，",
+    "en": "This served as a place where families could sit and rest"
+  },
+  {
+    "id": 443,
+    "start": 1842.766,
+    "end": 1845.6,
+    "zh-Hans": "一边欣赏旁边的原木漂流。",
+    "en": "with a view of the adjacent log flume."
+  },
+  {
+    "id": 444,
+    "start": 1845.6,
+    "end": 1848.6,
+    "zh-Hans": "另一个热门去处，是菲利普斯糖果厨房，",
+    "en": "Another popular spot would be the Phillips Candy Kitchen,"
+  },
+  {
+    "id": 445,
+    "start": 1848.6,
+    "end": 1853.5,
+    "zh-Hans": "由俄勒冈锡赛德的家族企业菲利普斯糖果店合作经营。",
+    "en": "in partnership with the family-owned Phillips Candies in Seaside, Oregon."
+  },
+  {
+    "id": 446,
+    "start": 1853.5,
+    "end": 1856.966,
+    "zh-Hans": "所有新设施都到位后，精灵乐园终于准备好",
+    "en": "With all these new additions in place, Pixieland was finally ready"
+  },
+  {
+    "id": 447,
+    "start": 1856.966,
+    "end": 1862.133,
+    "zh-Hans": "迎来第二个营业季，也是首次全面运作的一季。",
+    "en": "for its second season of operation, and the first one firing on all cylinders."
+  },
+  {
+    "id": 448,
+    "start": 1862.133,
+    "end": 1867.6,
+    "zh-Hans": "1969年5月的母亲节周末，乐园向公众开放。",
+    "en": "The park opened to the public on Mother's Day weekend in May of 1969."
+  },
+  {
+    "id": 449,
+    "start": 1867.6,
+    "end": 1873.733,
+    "zh-Hans": "其中最特别的，是美国西部首座原木漂流正式启用。",
+    "en": "Among other things, this marked the opening of the very first log flume in the western\nUnited States."
+  },
+  {
+    "id": 450,
+    "start": 1873.733,
+    "end": 1876.6,
+    "zh-Hans": "它甚至比诺氏浆果农场那座著名的设施还早，",
+    "en": "This even beat out the famous one at Knott's Berry Farm,"
+  },
+  {
+    "id": 451,
+    "start": 1876.6,
+    "end": 1878.5,
+    "zh-Hans": "后者同样由箭头开发公司设计，",
+    "en": "also designed by Arrow Development,"
+  },
+  {
+    "id": 452,
+    "start": 1878.5,
+    "end": 1882.2,
+    "zh-Hans": "却晚了两个月，才向公众开放。",
+    "en": "which debuted to the public just two months later."
+  },
+  {
+    "id": 453,
+    "start": 1882.2,
+    "end": 1886.566,
+    "zh-Hans": "1969年6月28日，在倾盆大雨中，",
+    "en": "On June 28th, 1969, amidst a downpour of rain,"
+  },
+  {
+    "id": 454,
+    "start": 1886.566,
+    "end": 1890.0,
+    "zh-Hans": "精灵乐园举行了正式开幕庆典。",
+    "en": "Pixieland celebrated its formal grand opening."
+  },
+  {
+    "id": 455,
+    "start": 1890.0,
+    "end": 1894.2,
+    "zh-Hans": "大约五百名嘉宾出席仪式，州长汤姆·麦考尔",
+    "en": "About 500 guests showed up for the ceremonies, where Governor Tom McCall"
+  },
+  {
+    "id": 456,
+    "start": 1894.2,
+    "end": 1898.133,
+    "zh-Hans": "发表讲话，将这座乐园献给俄勒冈的家庭。",
+    "en": "gave a speech dedicating the park to the families of Oregon."
+  },
+  {
+    "id": 457,
+    "start": 1898.133,
+    "end": 1902.9,
+    "zh-Hans": "仪式上还播放了乔治·布伦斯创作的乐园主题曲。",
+    "en": "Playing at the ceremony was the park's theme song written by George Bruns."
+  },
+  {
+    "id": 458,
+    "start": 1902.9,
+    "end": 1906.5,
+    "zh-Hans": "旋律以南北战争时期的《迪克西之地》为基础，",
+    "en": "The tune was based on the Civil War-era song, \"Dixie's Land,\""
+  },
+  {
+    "id": 459,
+    "start": 1906.5,
+    "end": 1910.3,
+    "zh-Hans": "歌词则顺理成章地改写成精灵乐园的版本。",
+    "en": "with the lyrics being naturally reworked for Pixieland."
+  },
+  {
+    "id": 460,
+    "start": 1910.3,
+    "end": 1912.933,
+    "zh-Hans": "原本打算把这首歌录成唱片，",
+    "en": "The song was planned for a record release to coincide"
+  },
+  {
+    "id": 461,
+    "start": 1912.933,
+    "end": 1918.3,
+    "zh-Hans": "配合1969年开园发行，最终却没有实现。",
+    "en": "with the park's opening in 1969, but this never materialized."
+  },
+  {
+    "id": 462,
+    "start": 1918.3,
+    "end": 1923.8,
+    "zh-Hans": "遗憾的是，这首歌似乎也没有任何录音流传下来。",
+    "en": "Unfortunately, there don't seem to be any surviving recordings of this song either."
+  },
+  {
+    "id": 463,
+    "start": 1923.8,
+    "end": 1927.133,
+    "zh-Hans": "虽然精灵乐园受到其他著名主题乐园启发，",
+    "en": "While Pixieland took inspiration from other famous theme parks,"
+  },
+  {
+    "id": 464,
+    "start": 1927.133,
+    "end": 1931.5,
+    "zh-Hans": "它仍展现出令人赞叹的才华与原创性。",
+    "en": "it displayed an impressive amount of talent and originality."
+  },
+  {
+    "id": 465,
+    "start": 1931.5,
+    "end": 1935.7,
+    "zh-Hans": "《州人日报》写道：“这里拥有许多老式游乐园的元素，",
+    "en": "The Statesman Journal said: \"it has many of the features of [an] old-time"
+  },
+  {
+    "id": 466,
+    "start": 1935.7,
+    "end": 1940.5,
+    "zh-Hans": "也颇有一座小型迪士尼乐园的韵味。”",
+    "en": "amusement park and much of the flavor of a Disneyland on a smaller scale.\""
+  },
+  {
+    "id": 467,
+    "start": 1940.5,
+    "end": 1942.566,
+    "zh-Hans": "“这是露营车和拖挂房车时代的产物，",
+    "en": "\"It is a product of the camper-trailer age"
+  },
+  {
+    "id": 468,
+    "start": 1942.566,
+    "end": 1946.933,
+    "zh-Hans": "许多游客，都将来自它自营的房车营地。”",
+    "en": "and will draw much of its patronage from those staying at its trailer park.\""
+  },
+  {
+    "id": 469,
+    "start": 1946.933,
+    "end": 1949.366,
+    "zh-Hans": "“它再次体现了，开发热潮如何",
+    "en": "\"It is another example of the development boom"
+  },
+  {
+    "id": 470,
+    "start": 1949.366,
+    "end": 1952.866,
+    "zh-Hans": "把这片海岸，从僻静去处变成旅游胜地。”",
+    "en": "which is converting the coast from a hideaway to a resort.\""
+  },
+  {
+    "id": 471,
+    "start": 1952.866,
+    "end": 1958.3,
+    "zh-Hans": "“精灵乐园的影响，远比经营者所意识到的更广。”",
+    "en": "\"The Pixieland influence extends further than its operators probably realize.\""
+  },
+  {
+    "id": 472,
+    "start": 1958.3,
+    "end": 1961.0,
+    "zh-Hans": "从某种意义上说，精灵乐园也是在回馈社区，",
+    "en": "In a way, Pixieland was paying back the community"
+  },
+  {
+    "id": 473,
+    "start": 1961.0,
+    "end": 1965.133,
+    "zh-Hans": "感谢大家多年来，对杰里和露·帕克斯的支持。",
+    "en": "for all the support they had shown Jerry and Lu Parks over the years,"
+  },
+  {
+    "id": 474,
+    "start": 1965.133,
+    "end": 1968.266,
+    "zh-Hans": "俄勒冈中部海岸，有了这座崭新的地标，",
+    "en": "And with this brand new landmark on the central Oregon coast,"
+  },
+  {
+    "id": 475,
+    "start": 1968.266,
+    "end": 1971.9,
+    "zh-Hans": "整个区域的旅游业，想必也会受到带动。",
+    "en": "tourism would surely be boosted all over the region."
+  },
+  {
+    "id": 476,
+    "start": 1986.833,
+    "end": 1990.3,
+    "zh-Hans": "1969年营业季接近尾声时，",
+    "en": "As Pixieland reached the end of its 1969 season,"
+  },
+  {
+    "id": 477,
+    "start": 1990.3,
+    "end": 1993.466,
+    "zh-Hans": "这场大胆的尝试，看起来已经获得回报。",
+    "en": "it seemed like the bold experiment had paid off."
+  },
+  {
+    "id": 478,
+    "start": 1993.466,
+    "end": 1998.266,
+    "zh-Hans": "整个夏天，乐园接待了二十万名游客。",
+    "en": "The park had welcomed 200,000 guests over the course of the summer."
+  },
+  {
+    "id": 479,
+    "start": 1998.266,
+    "end": 2004.7,
+    "zh-Hans": "虽然低于杰里预估的三十万人，仍然是个不错的开端。",
+    "en": "While this was lower than Jerry Parks' projection of 300,000, it certainly wasn't a\nbad start."
+  },
+  {
+    "id": 480,
+    "start": 2004.7,
+    "end": 2007.733,
+    "zh-Hans": "1970年，第三个营业季开幕时，",
+    "en": "For the opening of its third season in 1970,"
+  },
+  {
+    "id": 481,
+    "start": 2007.733,
+    "end": 2010.733,
+    "zh-Hans": "杰里宣布，任何带来一袋公路垃圾的人，",
+    "en": "Jerry announced that anyone who brought a bag of highway litter"
+  },
+  {
+    "id": 482,
+    "start": 2010.733,
+    "end": 2013.733,
+    "zh-Hans": "都可以在精灵乐园，免费游玩十次。",
+    "en": "would get ten free rides at Pixieland."
+  },
+  {
+    "id": 483,
+    "start": 2013.733,
+    "end": 2016.066,
+    "zh-Hans": "这项活动反响极为热烈，",
+    "en": "The response was overwhelmingly positive,"
+  },
+  {
+    "id": 484,
+    "start": 2016.066,
+    "end": 2021.766,
+    "zh-Hans": "游客堆出了数百袋垃圾，总重量超过一万九千磅。",
+    "en": "with guests piling up hundreds of bags that held over 19,000 pounds of trash."
+  },
+  {
+    "id": 485,
+    "start": 2021.766,
+    "end": 2026.733,
+    "zh-Hans": "夏天接近尾声时，杰里又与俄勒冈狮子会视力基金会合作。",
+    "en": "Toward the end of the summer, Jerry partnered with the Oregon Lions Sight Foundation."
+  },
+  {
+    "id": 486,
+    "start": 2026.733,
+    "end": 2030.366,
+    "zh-Hans": "游客可以买一日通票，无限次体验所有游乐设施，",
+    "en": "Guests could enjoy an unlimited day-pass to all of the park's rides,"
+  },
+  {
+    "id": 487,
+    "start": 2030.366,
+    "end": 2034.6,
+    "zh-Hans": "所得收益，则用于帮助需要治疗的当地居民。",
+    "en": "and the proceeds would benefit locals in need of treatment."
+  },
+  {
+    "id": 488,
+    "start": 2034.6,
+    "end": 2040.333,
+    "zh-Hans": "到1971年，美国经济开始出现放缓的早期迹象，",
+    "en": "By 1971, the US economy was showing early signs of an economic slowdown,"
+  },
+  {
+    "id": 489,
+    "start": 2040.333,
+    "end": 2044.266,
+    "zh-Hans": "但沿海旅游业，依然十分强劲。",
+    "en": "but tourism on the coast was still holding strong."
+  },
+  {
+    "id": 490,
+    "start": 2044.266,
+    "end": 2049.033,
+    "zh-Hans": "杰里自豪地表示：“经济问题，一点也没伤到我们。”",
+    "en": "Jerry proudly stated that the \"economy hasn't hurt us a damn bit.\""
+  },
+  {
+    "id": 491,
+    "start": 2049.033,
+    "end": 2053.2,
+    "zh-Hans": "不论他是向媒体夸大其词，还是单纯乐观，",
+    "en": "Whether he was playing things up for the press, or simply just optimistic,"
+  },
+  {
+    "id": 492,
+    "start": 2053.2,
+    "end": 2058.033,
+    "zh-Hans": "事实是，精灵乐园的客流，始终没达到他的期望。",
+    "en": "the fact was that Pixieland was not drawing in the crowds he had hoped."
+  },
+  {
+    "id": 493,
+    "start": 2058.033,
+    "end": 2061.033,
+    "zh-Hans": "此前，进入乐园并不收费，",
+    "en": "Up to this point, admission to the park had been free,"
+  },
+  {
+    "id": 494,
+    "start": 2061.033,
+    "end": 2065.3,
+    "zh-Hans": "游客只需为单项游乐券，支付五美分。",
+    "en": "with guests only paying 5 cents for individual ride tickets."
+  },
+  {
+    "id": 495,
+    "start": 2065.3,
+    "end": 2069.966,
+    "zh-Hans": "为了抵消运营成本，杰里开始收取入园门票：",
+    "en": "To help offset the operating costs, Jerry introduced a new admission charge:"
+  },
+  {
+    "id": 496,
+    "start": 2069.966,
+    "end": 2074.533,
+    "zh-Hans": "儿童35美分，成人50美分。",
+    "en": "35 cents for children, and 50 cents for adults."
+  },
+  {
+    "id": 497,
+    "start": 2074.533,
+    "end": 2076.9,
+    "zh-Hans": "除了日益严重的财务忧虑，",
+    "en": "In addition to growing financial concerns,"
+  },
+  {
+    "id": 498,
+    "start": 2076.9,
+    "end": 2082.3,
+    "zh-Hans": "环保人士对精灵乐园，也开始投以更批判的目光。",
+    "en": "Pixieland was starting to be cast in a more critical light by environmentalists."
+  },
+  {
+    "id": 499,
+    "start": 2082.3,
+    "end": 2084.733,
+    "zh-Hans": "园区旁边，就是喀斯喀特角，",
+    "en": "Adjacent to the park was Cascade Head,"
+  },
+  {
+    "id": 500,
+    "start": 2084.733,
+    "end": 2088.766,
+    "zh-Hans": "一座直接从太平洋海岸拔起的小山。",
+    "en": "a small mountain that rose directly from the Pacific coastline."
+  },
+  {
+    "id": 501,
+    "start": 2088.766,
+    "end": 2091.433,
+    "zh-Hans": "几十年来，这里一直是热门徒步地点，",
+    "en": "This had been a popular hiking spot for decades,"
+  },
+  {
+    "id": 502,
+    "start": 2091.433,
+    "end": 2094.866,
+    "zh-Hans": "但只有部分区域，属于受保护土地。",
+    "en": "but only a portion of it was on protected land."
+  },
+  {
+    "id": 503,
+    "start": 2094.866,
+    "end": 2098.9,
+    "zh-Hans": "周边大片土地是私人所有，而美国林务局",
+    "en": "Much of the surrounding area was privately owned, and the US Forest Service"
+  },
+  {
+    "id": 504,
+    "start": 2098.9,
+    "end": 2105.333,
+    "zh-Hans": "越来越希望将整个区域，纳入锡尤斯劳国家森林保护范围。",
+    "en": "had a growing interest in bringing the entire area into the protection of the Siuslaw\nNational Forest."
+  },
+  {
+    "id": 505,
+    "start": 2105.333,
+    "end": 2108.4,
+    "zh-Hans": "他们尤其关注萨蒙河河口湿地，",
+    "en": "There was a particular concern for the Salmon River Estuary,"
+  },
+  {
+    "id": 506,
+    "start": 2108.4,
+    "end": 2112.4,
+    "zh-Hans": "因为这里已经遭到许多私人开发项目破坏。",
+    "en": "which had been damaged by numerous private developments."
+  },
+  {
+    "id": 507,
+    "start": 2112.4,
+    "end": 2115.666,
+    "zh-Hans": "最新的开发项目，就在精灵乐园的公路对面，",
+    "en": "The newest of these was just across the highway from Pixieland,"
+  },
+  {
+    "id": 508,
+    "start": 2115.666,
+    "end": 2120.2,
+    "zh-Hans": "是一座230英亩的拖挂房车营地，名为塔玛拉码头。",
+    "en": "a 230-acre trailer park called Tamara Quays."
+  },
+  {
+    "id": 509,
+    "start": 2120.2,
+    "end": 2124.533,
+    "zh-Hans": "地主想疏浚萨蒙河，让河道适合船只通行，",
+    "en": "The property owner wanted to dredge the Salmon River to make it suitable for boating,"
+  },
+  {
+    "id": 510,
+    "start": 2124.533,
+    "end": 2129.466,
+    "zh-Hans": "但这会彻底摧毁自然生态系统，最后残存的部分。",
+    "en": "which would completely destroy any last remnants of the natural ecosystem."
+  },
+  {
+    "id": 511,
+    "start": 2129.466,
+    "end": 2135.8,
+    "zh-Hans": "因此，自然保护人士加紧行动，阻止这一切发生。",
+    "en": "As a result, the efforts of conservationists kicked into high gear to prevent this\nfrom happening."
+  },
+  {
+    "id": 512,
+    "start": 2135.8,
+    "end": 2138.3,
+    "zh-Hans": "正如《州人日报》所报道：",
+    "en": "As the Statesman Journal reported:"
+  },
+  {
+    "id": 513,
+    "start": 2138.3,
+    "end": 2141.833,
+    "zh-Hans": "“怀念俄勒冈往日美景的人，应该走一趟",
+    "en": "\"Those who long for the good old days of Oregon the Beautiful should trek"
+  },
+  {
+    "id": 514,
+    "start": 2141.833,
+    "end": 2145.6,
+    "zh-Hans": "喀斯喀特角风景区，并沿萨蒙河向上游探索。”",
+    "en": "through Cascade Head Scenic Area and up the Salmon River.\""
+  },
+  {
+    "id": 515,
+    "start": 2145.6,
+    "end": 2150.866,
+    "zh-Hans": "“那里有什么？几乎有真正的自然保护者所向往的一切……”",
+    "en": "\"What's there? Just about everything that a true conservationist could hope for...\""
+  },
+  {
+    "id": 516,
+    "start": 2150.866,
+    "end": 2154.166,
+    "zh-Hans": "“然而，商业开发的侵入，正给这个地区带来压力，",
+    "en": "\"But the area is feeling the pressure of commercial encroachments"
+  },
+  {
+    "id": 517,
+    "start": 2154.166,
+    "end": 2158.433,
+    "zh-Hans": "甚至可能造成无法估量、永远不能修复的破坏。”",
+    "en": "that might do untold damage that can never be repaired.\""
+  },
+  {
+    "id": 518,
+    "start": 2158.433,
+    "end": 2163.4,
+    "zh-Hans": "当然，精灵乐园本身，对河口湿地的破坏也有很大责任。",
+    "en": "Of course, Pixieland itself had played a major role in damaging the estuary."
+  },
+  {
+    "id": 519,
+    "start": 2163.4,
+    "end": 2167.4,
+    "zh-Hans": "不过，林务局推进保护工作时，",
+    "en": "But as the US Forest Service moved forward with their conservation efforts,"
+  },
+  {
+    "id": 520,
+    "start": 2167.4,
+    "end": 2172.966,
+    "zh-Hans": "曾向地主保证，现有的开发项目不会受到影响。",
+    "en": "they assured property owners that any existing developments would not be affected."
+  },
+  {
+    "id": 521,
+    "start": 2172.966,
+    "end": 2177.2,
+    "zh-Hans": "林务局开始……",
+    "en": "The Forest Service started..."
+  },
+  {
+    "id": 522,
+    "start": 2177.2,
+    "end": 2181.266,
+    "zh-Hans": "——没收土地……——他们来烦我们，还派人",
+    "en": "- Confiscating land... - They were bugging us and they had"
+  },
+  {
+    "id": 523,
+    "start": 2181.266,
+    "end": 2187.966,
+    "zh-Hans": "到现场做评估，然后……",
+    "en": "people on-site doing evaluations, and..."
+  },
+  {
+    "id": 524,
+    "start": 2187.966,
+    "end": 2195.2,
+    "zh-Hans": "这些人很擅长，让你觉得他们是在帮你，",
+    "en": "These guys were genius at making you think that they were good for you"
+  },
+  {
+    "id": 525,
+    "start": 2195.2,
+    "end": 2200.1,
+    "zh-Hans": "可他们的全部计划，就是抢走你的地产。",
+    "en": "and their whole plan was to steal your property."
+  },
+  {
+    "id": 526,
+    "start": 2200.1,
+    "end": 2203.7,
+    "zh-Hans": "如果这些还不够让人担心，俄勒冈海岸此时也开始",
+    "en": "If this wasn't concerning enough, the Oregon coast was now starting"
+  },
+  {
+    "id": 527,
+    "start": 2203.7,
+    "end": 2207.7,
+    "zh-Hans": "更明显地感受到经济衰退的影响。",
+    "en": "to feel the effects of the economic downturn more strongly."
+  },
+  {
+    "id": 528,
+    "start": 2207.7,
+    "end": 2210.733,
+    "zh-Hans": "旅游业放缓，精灵乐园的房车营地，",
+    "en": "Tourism was slowing, but the Pixieland RV park"
+  },
+  {
+    "id": 529,
+    "start": 2210.733,
+    "end": 2214.3,
+    "zh-Hans": "便推出新的经营模式来应对。",
+    "en": "introduced a new business model to combat this."
+  },
+  {
+    "id": 530,
+    "start": 2214.3,
+    "end": 2217.366,
+    "zh-Hans": "除了短期过夜营位，他们开始提供",
+    "en": "In addition to the overnight campsites, they would now offer"
+  },
+  {
+    "id": 531,
+    "start": 2217.366,
+    "end": 2221.333,
+    "zh-Hans": "更长期的营位，以可负担的价格签订三十年租约。",
+    "en": "more permanent spots with affordable 30-year leases."
+  },
+  {
+    "id": 532,
+    "start": 2221.333,
+    "end": 2224.1,
+    "zh-Hans": "不少人接受了这个方案，但仍不足以",
+    "en": "Many people took up the offer, but it wasn't enough"
+  },
+  {
+    "id": 533,
+    "start": 2224.1,
+    "end": 2228.033,
+    "zh-Hans": "扭转乐园的财务状况。",
+    "en": "to change the course of the park's financial situation."
+  },
+  {
+    "id": 534,
+    "start": 2228.033,
+    "end": 2230.433,
+    "zh-Hans": "到1973年春，",
+    "en": "By the spring of 1973,"
+  },
+  {
+    "id": 535,
+    "start": 2230.433,
+    "end": 2235.0,
+    "zh-Hans": "杰里正与一家外州农业公司，洽谈收购事宜。",
+    "en": "Jerry was negotiating a buyout from an out-of-state agricultural firm."
+  },
+  {
+    "id": 536,
+    "start": 2235.0,
+    "end": 2238.2,
+    "zh-Hans": "这将为精灵乐园，带来急需的财务稳定，",
+    "en": "This would give Pixieland some much needed financial stability,"
+  },
+  {
+    "id": 537,
+    "start": 2238.2,
+    "end": 2241.866,
+    "zh-Hans": "但几个星期后，交易就告吹了。",
+    "en": "but the deal fell through just a few weeks later."
+  },
+  {
+    "id": 538,
+    "start": 2241.866,
+    "end": 2245.666,
+    "zh-Hans": "此时，公众已经知道，乐园不但经营困难，",
+    "en": "At this point, it was public knowledge that the park was not only struggling,"
+  },
+  {
+    "id": 539,
+    "start": 2245.666,
+    "end": 2249.9,
+    "zh-Hans": "甚至在过去五年的营业中，从未实现盈利。",
+    "en": "but it had never made a profit in the last five years of operation."
+  },
+  {
+    "id": 540,
+    "start": 2249.9,
+    "end": 2253.766,
+    "zh-Hans": "遗憾的是，情况还会继续恶化。",
+    "en": "Unfortunately, the situation would only get worse."
+  },
+  {
+    "id": 541,
+    "start": 2253.766,
+    "end": 2257.166,
+    "zh-Hans": "1973年底的国际石油禁运，",
+    "en": "An international oil embargo in late 1973"
+  },
+  {
+    "id": 542,
+    "start": 2257.166,
+    "end": 2261.0,
+    "zh-Hans": "在美国引发了历史性的汽油短缺。",
+    "en": "sparked a historic gasoline shortage in the United States."
+  },
+  {
+    "id": 543,
+    "start": 2261.0,
+    "end": 2263.733,
+    "zh-Hans": "许多人不再长途开车前往海边，",
+    "en": "Many people stopped making the long drive to the coast,"
+  },
+  {
+    "id": 544,
+    "start": 2263.733,
+    "end": 2266.4,
+    "zh-Hans": "当地商户因此陷入困境。",
+    "en": "and local businesses struggled."
+  },
+  {
+    "id": 545,
+    "start": 2266.4,
+    "end": 2271.133,
+    "zh-Hans": "精灵乐园从开业第一天起，就在园区内经营加油站，",
+    "en": "Pixieland itself had actually operated a gas station on the property since day one,"
+  },
+  {
+    "id": 546,
+    "start": 2271.133,
+    "end": 2276.866,
+    "zh-Hans": "与当地其他加油站一样，他们也只能限制营业。",
+    "en": "and like other local stations, they continued to operate on a limited basis."
+  },
+  {
+    "id": 547,
+    "start": 2276.866,
+    "end": 2281.466,
+    "zh-Hans": "我们当时有一座加油站，就在停车场里。",
+    "en": "One of the things we had was a gas station out in the parking lot."
+  },
+  {
+    "id": 548,
+    "start": 2281.466,
+    "end": 2287.066,
+    "zh-Hans": "我们运来了一节列车守车，",
+    "en": "We we had a railroad caboose delivered to us,"
+  },
+  {
+    "id": 549,
+    "start": 2287.066,
+    "end": 2293.266,
+    "zh-Hans": "把它当成加油站的站房。",
+    "en": "and that was the house for the gas station."
+  },
+  {
+    "id": 550,
+    "start": 2293.266,
+    "end": 2301.8,
+    "zh-Hans": "我让姑娘们穿蓝色短裤，配红白条纹上衣。",
+    "en": "And I had my girls dressed up in blue shorts and red-and-white striped tops."
+  },
+  {
+    "id": 551,
+    "start": 2301.8,
+    "end": 2307.3,
+    "zh-Hans": "大家都很乐意来加油。姑娘们也很漂亮。",
+    "en": "And everybody enjoyed buying gas. And these were pretty girls."
+  },
+  {
+    "id": 552,
+    "start": 2307.3,
+    "end": 2309.866,
+    "zh-Hans": "原本一切都很好。",
+    "en": "And that was fine."
+  },
+  {
+    "id": 553,
+    "start": 2309.866,
+    "end": 2315.233,
+    "zh-Hans": "接着，汽油危机来了，然后……",
+    "en": "And then the gas thing hit, and..."
+  },
+  {
+    "id": 554,
+    "start": 2315.233,
+    "end": 2322.2,
+    "zh-Hans": "我们能看到，装满汽油的船就停泊在海上，",
+    "en": "we could see the ships that anchored offshore loaded with gas,"
+  },
+  {
+    "id": 555,
+    "start": 2322.2,
+    "end": 2325.766,
+    "zh-Hans": "整件事，都是政治问题。",
+    "en": "and the whole thing was political."
+  },
+  {
+    "id": 556,
+    "start": 2325.766,
+    "end": 2328.133,
+    "zh-Hans": "在这些政治挑战持续的同时，",
+    "en": "As these political challenges carried on,"
+  },
+  {
+    "id": 557,
+    "start": 2328.133,
+    "end": 2334.3,
+    "zh-Hans": "1974年9月2日，精灵乐园结束了最后一个完整营业季。",
+    "en": "Pixieland reached the end of its last full season on September 2, 1974."
+  },
+  {
+    "id": 558,
+    "start": 2334.3,
+    "end": 2338.533,
+    "zh-Hans": "紧接着，工人开始拆卸原木漂流和火车设施，",
+    "en": "Immediately after this, crews began taking apart the log flume and train ride,"
+  },
+  {
+    "id": 559,
+    "start": 2338.533,
+    "end": 2342.466,
+    "zh-Hans": "两者都被卖给了犹他州的一座游乐园。",
+    "en": "which were both being sold to an amusement park in Utah."
+  },
+  {
+    "id": 560,
+    "start": 2342.466,
+    "end": 2345.566,
+    "zh-Hans": "这笔交易，可以消除精灵乐园相当一部分债务，",
+    "en": "This sale would eliminate a good portion of Pixieland's debt"
+  },
+  {
+    "id": 561,
+    "start": 2345.566,
+    "end": 2348.9,
+    "zh-Hans": "让它再维持一段时间。",
+    "en": "and allow it to keep operating for a little while longer."
+  },
+  {
+    "id": 562,
+    "start": 2348.9,
+    "end": 2353.5,
+    "zh-Hans": "但也意味着，乐园失去了两项标志性设施。",
+    "en": "But this would also leave the park without two of its signature attractions."
+  },
+  {
+    "id": 563,
+    "start": 2353.5,
+    "end": 2356.5,
+    "zh-Hans": "与此同时，俄勒冈的政治人物推动立法，",
+    "en": "Meanwhile, Oregon politicians pushed for legislation"
+  },
+  {
+    "id": 564,
+    "start": 2356.5,
+    "end": 2360.0,
+    "zh-Hans": "保护乐园周围的自然栖息地。",
+    "en": "to preserve the natural habitat surrounding the park."
+  },
+  {
+    "id": 565,
+    "start": 2360.0,
+    "end": 2364.4,
+    "zh-Hans": "1974年12月，总统杰拉尔德·福特签署法案，",
+    "en": "In December of 1974, President Gerald Ford signed into law"
+  },
+  {
+    "id": 566,
+    "start": 2364.4,
+    "end": 2367.566,
+    "zh-Hans": "设立喀斯喀特角风景研究区。",
+    "en": "the Cascade Head Scenic Research Area."
+  },
+  {
+    "id": 567,
+    "start": 2367.566,
+    "end": 2371.733,
+    "zh-Hans": "包括精灵乐园在内，超过九千六百英亩的土地，",
+    "en": "Over 9,600 acres of land, including the Pixieland property,"
+  },
+  {
+    "id": 568,
+    "start": 2371.733,
+    "end": 2376.433,
+    "zh-Hans": "从此纳入美国林务局的管理范围。",
+    "en": "were now under the purview of the US Forest Service."
+  },
+  {
+    "id": 569,
+    "start": 2376.433,
+    "end": 2382.733,
+    "zh-Hans": "他们当时在看这一带的地形图。",
+    "en": "They were looking at a topographical map of the region."
+  },
+  {
+    "id": 570,
+    "start": 2382.733,
+    "end": 2387.3,
+    "zh-Hans": "一群人看着地图，最后有人",
+    "en": "And they were looking at the map, and somebody"
+  },
+  {
+    "id": 571,
+    "start": 2387.3,
+    "end": 2390.166,
+    "zh-Hans": "终于开口说了一句话。",
+    "en": "finally made some kind of a comment."
+  },
+  {
+    "id": 572,
+    "start": 2390.166,
+    "end": 2394.966,
+    "zh-Hans": "“那里那块方形的区域，是什么？”",
+    "en": "\"What is that square area there?\""
+  },
+  {
+    "id": 573,
+    "start": 2394.966,
+    "end": 2399.7,
+    "zh-Hans": "有个人说：“我想，是个游乐场吧。”",
+    "en": "And some guy said, \"I think it's a carnival.\""
+  },
+  {
+    "id": 574,
+    "start": 2399.7,
+    "end": 2404.6,
+    "zh-Hans": "听说，负责人回应说：",
+    "en": "The head guy apparently responded and said,"
+  },
+  {
+    "id": 575,
+    "start": 2404.6,
+    "end": 2410.9,
+    "zh-Hans": "“嗯，我们的喀斯喀特角地区，不能有游乐场。”",
+    "en": "\"Well we can't have a carnival in our Cascade Head Area.\""
+  },
+  {
+    "id": 576,
+    "start": 2410.9,
+    "end": 2414.133,
+    "zh-Hans": "接着，他拿起铅笔，在那里打了个叉，",
+    "en": "And he took a pencil and put an X there,"
+  },
+  {
+    "id": 577,
+    "start": 2414.133,
+    "end": 2419.166,
+    "zh-Hans": "我们就是这样……被划掉的。",
+    "en": "and that's where we got... taken out."
+  },
+  {
+    "id": 578,
+    "start": 2419.166,
+    "end": 2423.0,
+    "zh-Hans": "土地管理方式的改变，意味着乐园的日子已经不多了。",
+    "en": "This change in land management now meant the park's days were numbered."
+  },
+  {
+    "id": 579,
+    "start": 2423.0,
+    "end": 2426.766,
+    "zh-Hans": "但在此之前，它其实就已经奄奄一息。",
+    "en": "But by this point, it was already on its last legs."
+  },
+  {
+    "id": 580,
+    "start": 2426.766,
+    "end": 2431.833,
+    "zh-Hans": "即使卖掉了游乐设施，负债仍超过一百万美元。",
+    "en": "Even with rides being sold off, it was still over a million dollars in debt."
+  },
+  {
+    "id": 581,
+    "start": 2431.833,
+    "end": 2437.1,
+    "zh-Hans": "到1975年，精灵乐园的梦想，正式画上句号。",
+    "en": "By 1975, the dream of Pixieland officially came to an end."
+  },
+  {
+    "id": 582,
+    "start": 2437.1,
+    "end": 2441.2,
+    "zh-Hans": "这座原本雄心勃勃、想成为西北地区迪士尼的乐园，",
+    "en": "What had started as an ambitious goal to build a Disneyland of the northwest"
+  },
+  {
+    "id": 583,
+    "start": 2441.2,
+    "end": 2444.4,
+    "zh-Hans": "只勉强撑过了七个夏季。",
+    "en": "had barely limped through seven summer seasons."
+  },
+  {
+    "id": 584,
+    "start": 2459.966,
+    "end": 2461.866,
+    "zh-Hans": "随着乐园永久关闭，",
+    "en": "With the park now closed for good,"
+  },
+  {
+    "id": 585,
+    "start": 2461.866,
+    "end": 2466.3,
+    "zh-Hans": "杰里·帕克斯辞去了精灵乐园公司总裁的职务。",
+    "en": "Jerry Parks stepped down as the president of the Pixieland Corporation."
+  },
+  {
+    "id": 586,
+    "start": 2466.3,
+    "end": 2469.033,
+    "zh-Hans": "在新管理层领导下，公司提出计划，",
+    "en": "Under its new management, the company set out plans"
+  },
+  {
+    "id": 587,
+    "start": 2469.033,
+    "end": 2473.7,
+    "zh-Hans": "准备把这块地重新开发，变成真正能赚钱的项目。",
+    "en": "to redevelop the property into something that could actually turn a profit."
+  },
+  {
+    "id": 588,
+    "start": 2473.7,
+    "end": 2477.133,
+    "zh-Hans": "美国林务局的一份报告指出：",
+    "en": "A US Forest Service report stated that:"
+  },
+  {
+    "id": 589,
+    "start": 2477.133,
+    "end": 2481.6,
+    "zh-Hans": "“整体方案将拆除游乐园，并增建下列设施：",
+    "en": "\"The total plan calls for removing the amusement park and adding the following:"
+  },
+  {
+    "id": 590,
+    "start": 2481.6,
+    "end": 2487.6,
+    "zh-Hans": "一家38间客房的汽车旅馆、一家餐厅、商业中心、18套新公寓，",
+    "en": "a 38-unit motel, a restaurant, a commercial center, 18 new apartment units,"
+  },
+  {
+    "id": 591,
+    "start": 2487.6,
+    "end": 2491.233,
+    "zh-Hans": "利用现有建筑改建的22套公寓，",
+    "en": "22 apartment units that would utilize the existing buildings,"
+  },
+  {
+    "id": 592,
+    "start": 2491.233,
+    "end": 2497.033,
+    "zh-Hans": "35个移动房屋营位，以及一处78套联排住宅的社区。”",
+    "en": "35 mobile home spaces, and a 78-unit townhouse complex."
+  },
+  {
+    "id": 593,
+    "start": 2497.033,
+    "end": 2501.266,
+    "zh-Hans": "由于联邦法律，基本上禁止了当地一切新开发，",
+    "en": "Given that all new development in the area was essentially banned by federal law,"
+  },
+  {
+    "id": 594,
+    "start": 2501.266,
+    "end": 2504.6,
+    "zh-Hans": "很难说，公司究竟打算如何实现这些计划。",
+    "en": "It's unclear how they planned to pull this off."
+  },
+  {
+    "id": 595,
+    "start": 2504.6,
+    "end": 2508.8,
+    "zh-Hans": "林务局通知公司，如果继续推进这些项目，",
+    "en": "The Forest Service informed the company that if they moved forward with these plans,"
+  },
+  {
+    "id": 596,
+    "start": 2508.8,
+    "end": 2513.133,
+    "zh-Hans": "政府就会征收土地，取得其全部所有权。",
+    "en": "the government would condemn the land and take ownership of it completely."
+  },
+  {
+    "id": 597,
+    "start": 2513.133,
+    "end": 2518.133,
+    "zh-Hans": "尽管接到警告，公司还是打算照常推进。",
+    "en": "Despite this warning, the company planned to move forward anyway."
+  },
+  {
+    "id": 598,
+    "start": 2518.133,
+    "end": 2522.366,
+    "zh-Hans": "与此同时，精灵厨房的生意，仍相当稳定。",
+    "en": "Meanwhile, business had remained fairly steady at the Pixie Kitchen."
+  },
+  {
+    "id": 599,
+    "start": 2522.366,
+    "end": 2526.366,
+    "zh-Hans": "它与精灵乐园是独立经营，因此没有被财务困境直接拖累，",
+    "en": "As a separate business from Pixieland, It was shielded from the financial woes"
+  },
+  {
+    "id": 600,
+    "start": 2526.366,
+    "end": 2529.6,
+    "zh-Hans": "尽管那些问题，就发生在沿路几英里外的地方。",
+    "en": "that were happening just a few miles up the road."
+  },
+  {
+    "id": 601,
+    "start": 2529.6,
+    "end": 2532.333,
+    "zh-Hans": "过去几年，餐厅一直由",
+    "en": "For the last couple of years, the restaurant had been managed"
+  },
+  {
+    "id": 602,
+    "start": 2532.333,
+    "end": 2535.533,
+    "zh-Hans": "杰里和露的朋友哈里·史密斯管理。",
+    "en": "by Jerry and Lu's friend, Harry Smith."
+  },
+  {
+    "id": 603,
+    "start": 2535.533,
+    "end": 2540.0,
+    "zh-Hans": "既然餐厅有人妥善照料，他们便在1977年卖给了史密斯，",
+    "en": "with the restaurant in good hands, they sold it to Smith in 1977"
+  },
+  {
+    "id": 604,
+    "start": 2540.0,
+    "end": 2542.633,
+    "zh-Hans": "安心过起退休生活。",
+    "en": "and settled into their retirement."
+  },
+  {
+    "id": 605,
+    "start": 2542.633,
+    "end": 2546.6,
+    "zh-Hans": "此时，精灵乐园公司已无力缴税，",
+    "en": "By this point, the Pixieland Corporation could no longer pay its taxes"
+  },
+  {
+    "id": 606,
+    "start": 2546.6,
+    "end": 2549.766,
+    "zh-Hans": "并受到州政府调查。",
+    "en": "and was under investigation by the state."
+  },
+  {
+    "id": 607,
+    "start": 2549.766,
+    "end": 2553.533,
+    "zh-Hans": "美国林务局出价50万美元购买土地，",
+    "en": "The US Forest Service offered $500,000 for the property,"
+  },
+  {
+    "id": 608,
+    "start": 2553.533,
+    "end": 2558.133,
+    "zh-Hans": "公司却坚持，低于150万美元绝不出售。",
+    "en": "but the company wouldn't give it up for any less than $1.5 million."
+  },
+  {
+    "id": 609,
+    "start": 2558.133,
+    "end": 2563.7,
+    "zh-Hans": "到1978年底，精灵乐园公司已经彻底解散。",
+    "en": "By the end of 1978, the Pixieland Corporation had dissolved entirely."
+  },
+  {
+    "id": 610,
+    "start": 2563.7,
+    "end": 2568.2,
+    "zh-Hans": "林务局于1980年夏，取得了这片土地。",
+    "en": "The Forest Service acquired the land in the summer of 1980."
+  },
+  {
+    "id": 611,
+    "start": 2568.2,
+    "end": 2570.833,
+    "zh-Hans": "周边土地所有者，也面临农场和住宅",
+    "en": "Neighboring property owners were having their farms and homes"
+  },
+  {
+    "id": 612,
+    "start": 2570.833,
+    "end": 2572.733,
+    "zh-Hans": "被征收的处境，",
+    "en": "taken out from under them as well,"
+  },
+  {
+    "id": 613,
+    "start": 2572.733,
+    "end": 2576.766,
+    "zh-Hans": "而这些财产，往往已经在家族中传承了好几代。",
+    "en": "which in many cases had been in their families for generations."
+  },
+  {
+    "id": 614,
+    "start": 2576.766,
+    "end": 2582.6,
+    "zh-Hans": "从某种意义上，这反映了俄勒冈更广泛的认同危机。",
+    "en": "In a way, this reflected an identity crisis that Oregon was facing on a broader scale."
+  },
+  {
+    "id": 615,
+    "start": 2582.6,
+    "end": 2586.3,
+    "zh-Hans": "20世纪70年代，不仅见证了环保主义的兴起，",
+    "en": "The 1970s had not only seen the rise of environmentalism,"
+  },
+  {
+    "id": 616,
+    "start": 2586.3,
+    "end": 2590.633,
+    "zh-Hans": "也迎来了大批迁入本州的新居民和企业。",
+    "en": "but also a surge of new residents and businesses moving to the state."
+  },
+  {
+    "id": 617,
+    "start": 2590.633,
+    "end": 2594.0,
+    "zh-Hans": "保护俄勒冈的自然资源，是首要任务，",
+    "en": "Protecting Oregon's natural resources was a top priority,"
+  },
+  {
+    "id": 618,
+    "start": 2594.0,
+    "end": 2597.766,
+    "zh-Hans": "代价却往往是经济增长。",
+    "en": "but this often came at the cost of economic growth."
+  },
+  {
+    "id": 619,
+    "start": 2597.766,
+    "end": 2601.733,
+    "zh-Hans": "没有谁比州长汤姆·麦考尔，更明白这项挑战。",
+    "en": "No one understood this challenge more than Governor Tom McCall."
+  },
+  {
+    "id": 620,
+    "start": 2601.733,
+    "end": 2605.966,
+    "zh-Hans": "他执政八年，涵盖了精灵乐园从诞生到消失的整个时期。",
+    "en": "His eight years of leadership encompassed the entire lifespan of Pixieland,"
+  },
+  {
+    "id": 621,
+    "start": 2605.966,
+    "end": 2611.533,
+    "zh-Hans": "其间，俄勒冈通过了一些极具前瞻性的新环保法律。",
+    "en": "and during this time, Oregon saw some of its most progressive new environmental laws."
+  },
+  {
+    "id": 622,
+    "start": 2611.533,
+    "end": 2614.1,
+    "zh-Hans": "这些努力，让麦考尔广受赞誉，",
+    "en": "While McCall was widely praised for these efforts,"
+  },
+  {
+    "id": 623,
+    "start": 2614.1,
+    "end": 2618.866,
+    "zh-Hans": "批评者却指责，他阻碍了商业与工业的发展。",
+    "en": "his critics accused him of stifling commercial and industrial development."
+  },
+  {
+    "id": 624,
+    "start": 2618.866,
+    "end": 2622.2,
+    "zh-Hans": "麦考尔始终表明，他支持俄勒冈发展，",
+    "en": "McCall always made it clear that he supported Oregon's growth,"
+  },
+  {
+    "id": 625,
+    "start": 2622.2,
+    "end": 2626.166,
+    "zh-Hans": "只是希望发展能更审慎、更有规划。",
+    "en": "he just wanted it to be done carefully and strategically."
+  },
+  {
+    "id": 626,
+    "start": 2626.166,
+    "end": 2629.366,
+    "zh-Hans": "喀斯喀特角项目，虽然并非由他亲自推动，",
+    "en": "While the Cascade Head project wasn't his work personally,"
+  },
+  {
+    "id": 627,
+    "start": 2629.366,
+    "end": 2633.7,
+    "zh-Hans": "却让奥蒂斯社区，面临许多相同的疑问。",
+    "en": "it did leave the community of Otis asking many of the same questions."
+  },
+  {
+    "id": 628,
+    "start": 2633.7,
+    "end": 2636.833,
+    "zh-Hans": "是否应该允许私人地产开发，破坏",
+    "en": "Should private properties be allowed to damage the natural ecosystem"
+  },
+  {
+    "id": 629,
+    "start": 2636.833,
+    "end": 2639.233,
+    "zh-Hans": "让当地如此美丽的自然生态系统？",
+    "en": "that made the area so beautiful?"
+  },
+  {
+    "id": 630,
+    "start": 2639.233,
+    "end": 2644.966,
+    "zh-Hans": "为了保护自然，值得把世居于此的居民赶出家园吗？",
+    "en": "Was protecting a natural area worth evicting long-time residents from their homes?"
+  },
+  {
+    "id": 631,
+    "start": 2644.966,
+    "end": 2649.633,
+    "zh-Hans": "不只是我们。他们拿走了农民的土地，还拿走……",
+    "en": "It wasn't just us. They took all the farmers' land, they took..."
+  },
+  {
+    "id": 632,
+    "start": 2649.633,
+    "end": 2652.8,
+    "zh-Hans": "他们拿走住宅，拿走了各种开发项目。",
+    "en": "They took homes. They took all kinds of developments."
+  },
+  {
+    "id": 633,
+    "start": 2652.8,
+    "end": 2656.8,
+    "zh-Hans": "喀斯喀特角上有一大片社区，都是漂亮的新房子，",
+    "en": "There was a big development up on Cascade Head with beautiful new homes"
+  },
+  {
+    "id": 634,
+    "start": 2656.8,
+    "end": 2659.166,
+    "zh-Hans": "可以俯瞰大海，结果全都……",
+    "en": "overlooking the ocean, that all got..."
+  },
+  {
+    "id": 635,
+    "start": 2659.166,
+    "end": 2662.1,
+    "zh-Hans": "我甚至不知道，他们最后有没有保住房子。",
+    "en": "I don't know if they ever got to keep their homes."
+  },
+  {
+    "id": 636,
+    "start": 2662.1,
+    "end": 2666.266,
+    "zh-Hans": "我们不能砍树，不能做任何……",
+    "en": "We were not allowed to cut a tree. We weren't allowed to make any..."
+  },
+  {
+    "id": 637,
+    "start": 2666.266,
+    "end": 2668.866,
+    "zh-Hans": "我想，可能连给房子刷漆都不行。",
+    "en": "I don't even think we could paint our house."
+  },
+  {
+    "id": 638,
+    "start": 2668.866,
+    "end": 2671.266,
+    "zh-Hans": "我们什么都不能改，",
+    "en": "We weren't allowed to do anything to our home,"
+  },
+  {
+    "id": 639,
+    "start": 2671.266,
+    "end": 2675.7,
+    "zh-Hans": "家也在山坡上，只是没有喀斯喀特角那么高。",
+    "en": "which was on the hill as well, but not that high up like Cascade Head."
+  },
+  {
+    "id": 640,
+    "start": 2675.7,
+    "end": 2676.933,
+    "zh-Hans": "我们就在喀斯喀特角。",
+    "en": "We were on Cascade Head."
+  },
+  {
+    "id": 641,
+    "start": 2676.933,
+    "end": 2680.6,
+    "zh-Hans": "对，是在那里，可我们的位置没有那么高，你知道……",
+    "en": "Yeah, well, we were, but we weren't up very high, you know..."
+  },
+  {
+    "id": 642,
+    "start": 2680.6,
+    "end": 2685.366,
+    "zh-Hans": "其他人的房子都在山顶。我们只是……",
+    "en": "and the rest of 'em were up on the top. We just..."
+  },
+  {
+    "id": 643,
+    "start": 2685.366,
+    "end": 2687.0,
+    "zh-Hans": "他们把一切都拿走了。",
+    "en": "They just took everything."
+  },
+  {
+    "id": 644,
+    "start": 2687.0,
+    "end": 2691.066,
+    "zh-Hans": "他们拿走我们的家，让我们悬着……不知道多少年。",
+    "en": "They took our home and left us in limbo for... I don't know how many years."
+  },
+  {
+    "id": 645,
+    "start": 2691.066,
+    "end": 2694.933,
+    "zh-Hans": "——我们在阿斯托里亚住了八年……——我们花了十六年才卖掉房子。",
+    "en": "- We were eight years in Astoria... - It took us 16 years to sell our house."
+  },
+  {
+    "id": 646,
+    "start": 2694.933,
+    "end": 2699.933,
+    "zh-Hans": "……才卖掉房子。因为没人想跟林务局扯上关系。",
+    "en": "...to sell our house. Because nobody wanted to get involved with the Forest Service."
+  },
+  {
+    "id": 647,
+    "start": 2699.933,
+    "end": 2703.1,
+    "zh-Hans": "大家都不敢买，不知道买了会有什么后果。",
+    "en": "They were afraid to buy it. They didn't know what that would mean."
+  },
+  {
+    "id": 648,
+    "start": 2703.1,
+    "end": 2707.766,
+    "zh-Hans": "所以，我们好多年，都得同时负担两套房子的付款。",
+    "en": "So there we were with double house payments for years."
+  },
+  {
+    "id": 649,
+    "start": 2707.766,
+    "end": 2711.366,
+    "zh-Hans": "美国林务局四处收购土地时，",
+    "en": "While the US Forest Service was snatching up properties left and right,"
+  },
+  {
+    "id": 650,
+    "start": 2711.366,
+    "end": 2715.3,
+    "zh-Hans": "却选择不去动原来的精灵乐园房车营地。",
+    "en": "they chose not to bother with the former Pixieland RV park."
+  },
+  {
+    "id": 651,
+    "start": 2715.3,
+    "end": 2719.133,
+    "zh-Hans": "那里仍有大约四十名持长期租约的居民，",
+    "en": "There were still about 40 residents living there with long-term leases,"
+  },
+  {
+    "id": 652,
+    "start": 2719.133,
+    "end": 2722.466,
+    "zh-Hans": "因此，这部分土地被保留了下来。",
+    "en": "so this portion of the property was left alone."
+  },
+  {
+    "id": 653,
+    "start": 2722.466,
+    "end": 2725.5,
+    "zh-Hans": "然而，当时拥有这片地产的投资公司，",
+    "en": "However, the investment firm that now owned the property"
+  },
+  {
+    "id": 654,
+    "start": 2725.5,
+    "end": 2730.1,
+    "zh-Hans": "切断了水电等设施，基本上把居民弃置在那里。",
+    "en": "shut off the utilities and essentially abandoned the residents on-site."
+  },
+  {
+    "id": 655,
+    "start": 2730.1,
+    "end": 2735.9,
+    "zh-Hans": "这个小社区团结起来，自行恢复水电、修整土地。",
+    "en": "The small community banded together to restore the utilities and fix up the property\nthemselves."
+  },
+  {
+    "id": 656,
+    "start": 2735.9,
+    "end": 2742.966,
+    "zh-Hans": "1982年8月，他们成功取得了房车营地的集体所有权。",
+    "en": "In August of 1982, they were successful in taking collective ownership of the RV park."
+  },
+  {
+    "id": 657,
+    "start": 2742.966,
+    "end": 2747.566,
+    "zh-Hans": "我把大家召集起来，说：“你们想拥有这里吗？”",
+    "en": "I got 'em all together and I said, \"You guys wanna own this?\""
+  },
+  {
+    "id": 658,
+    "start": 2747.566,
+    "end": 2751.633,
+    "zh-Hans": "“每个人只要付一美元，我就给你们一份三十年的租约。”",
+    "en": "\"I'll give you each a 30-year lease for a buck.\""
+  },
+  {
+    "id": 659,
+    "start": 2751.633,
+    "end": 2757.366,
+    "zh-Hans": "他们马上就答应了。因为我知道，林务局",
+    "en": "And they just jumped on that. Because I knew that the Forest Service"
+  },
+  {
+    "id": 660,
+    "start": 2757.366,
+    "end": 2763.533,
+    "zh-Hans": "不会想跟121个人分别打交道。",
+    "en": "would not want to deal with 121 different people."
+  },
+  {
+    "id": 661,
+    "start": 2763.533,
+    "end": 2771.1,
+    "zh-Hans": "我只是尽力给林务局添乱，因为他们也在折腾我们。",
+    "en": "I just did whatever I could to foul up the Forest Service 'cause they were fouling us\nup."
+  },
+  {
+    "id": 662,
+    "start": 2771.1,
+    "end": 2774.966,
+    "zh-Hans": "与此同时，就在隔壁，精灵乐园的旧建筑和游乐设施，",
+    "en": "Meanwhile, right next door, the old buildings and rides of Pixieland"
+  },
+  {
+    "id": 663,
+    "start": 2774.966,
+    "end": 2778.166,
+    "zh-Hans": "在恶劣的海岸气候中，慢慢腐朽。",
+    "en": "were rotting away in the harsh coastal climate."
+  },
+  {
+    "id": 664,
+    "start": 2778.166,
+    "end": 2781.066,
+    "zh-Hans": "有人偷偷溜进园区，破坏建筑，",
+    "en": "People snuck onto the property to vandalize the buildings"
+  },
+  {
+    "id": 665,
+    "start": 2781.066,
+    "end": 2784.366,
+    "zh-Hans": "偷走遗留下来的商品。",
+    "en": "and steal merchandise that had been left behind."
+  },
+  {
+    "id": 666,
+    "start": 2784.366,
+    "end": 2786.2,
+    "zh-Hans": "废弃乐园的景象，",
+    "en": "The scenes of the abandoned park,"
+  },
+  {
+    "id": 667,
+    "start": 2786.2,
+    "end": 2790.8,
+    "zh-Hans": "有时既令人伤感，也让人不安，激起了复杂的情绪。",
+    "en": "at times equally sad and disturbing, stirred a mix of emotions."
+  },
+  {
+    "id": 668,
+    "start": 2790.8,
+    "end": 2795.866,
+    "zh-Hans": "几年后，到了1984年，这些建筑终于被拆除。",
+    "en": "The buildings were finally torn down a couple years later in 1984."
+  },
+  {
+    "id": 669,
+    "start": 2795.866,
+    "end": 2798.133,
+    "zh-Hans": "正如《俄勒冈人报》所报道：",
+    "en": "As the Oregonian reported:"
+  },
+  {
+    "id": 670,
+    "start": 2798.133,
+    "end": 2801.9,
+    "zh-Hans": "“林务局正在征求投标，清除那些破败建筑，",
+    "en": "\"The Forest Service is seeking bids to clear away the dilapidated buildings"
+  },
+  {
+    "id": 671,
+    "start": 2801.9,
+    "end": 2805.3,
+    "zh-Hans": "它们早已被纠缠的黑莓丛覆盖。”",
+    "en": "which are overgrown with a tangle of blackberry bushes.\""
+  },
+  {
+    "id": 672,
+    "start": 2805.3,
+    "end": 2809.1,
+    "zh-Hans": "“这个由投币游戏、游乐设施、巨型拐杖糖，",
+    "en": "\"A make-believe world of arcade games, rides, giant candy canes"
+  },
+  {
+    "id": 673,
+    "start": 2809.1,
+    "end": 2814.266,
+    "zh-Hans": "和通俗舞台剧构成、于1969年诞生的幻想世界，即将消失。”",
+    "en": "and melodrama created in 1969 is about to vanish.\""
+  },
+  {
+    "id": 674,
+    "start": 2814.266,
+    "end": 2819.566,
+    "zh-Hans": "之后几年，萨蒙河河口湿地，逐步得到改善。",
+    "en": "Improvements were gradually made to the Salmon River Estuary over the next several\nyears."
+  },
+  {
+    "id": 675,
+    "start": 2819.566,
+    "end": 2824.466,
+    "zh-Hans": "1991年，房车营地也被卖给林务局，至此，",
+    "en": "In 1991, the RV park was sold to the US Forest Service, bringing the entire"
+  },
+  {
+    "id": 676,
+    "start": 2824.466,
+    "end": 2828.6,
+    "zh-Hans": "原来的整块园区土地，都纳入了修复计划。",
+    "en": "original property into the scope of the restoration efforts."
+  },
+  {
+    "id": 677,
+    "start": 2828.6,
+    "end": 2833.966,
+    "zh-Hans": "生态学家们十分振奋，这可是难得的河口湿地修复机会。",
+    "en": "Ecologists were excited about this rare opportunity to restore the estuary wetlands."
+  },
+  {
+    "id": 678,
+    "start": 2833.966,
+    "end": 2838.166,
+    "zh-Hans": "西北地区许多类似栖息地，都已经消失，",
+    "en": "Many of these habitats in the northwest had already been lost, so being able"
+  },
+  {
+    "id": 679,
+    "start": 2838.166,
+    "end": 2842.6,
+    "zh-Hans": "因此，能逆转萨蒙河受到的破坏，被视为一大胜利。",
+    "en": "to reverse the damage to the Salmon River was seen as a major victory."
+  },
+  {
+    "id": 680,
+    "start": 2842.6,
+    "end": 2848.433,
+    "zh-Hans": "不过，精灵乐园这块地本身，此后十六年几乎没有变化。",
+    "en": "However, the Pixieland property itself would sit virtually untouched for another 16\nyears."
+  },
+  {
+    "id": 681,
+    "start": 2848.433,
+    "end": 2854.033,
+    "zh-Hans": "直到2007年，实质性的工程才终于启动。",
+    "en": "It wouldn't be until 2007 that substantial work would finally get underway."
+  },
+  {
+    "id": 682,
+    "start": 2854.033,
+    "end": 2856.866,
+    "zh-Hans": "第一阶段，重点是清除入侵植物，",
+    "en": "The first phase would focus on clearing invasive plants"
+  },
+  {
+    "id": 683,
+    "start": 2856.866,
+    "end": 2859.733,
+    "zh-Hans": "并拆除一切残余的基础设施。",
+    "en": "and tearing out any remaining infrastructure."
+  },
+  {
+    "id": 684,
+    "start": 2859.733,
+    "end": 2861.933,
+    "zh-Hans": "建筑和游乐设施，虽然早已不在，",
+    "en": "The buildings and rides were long gone,"
+  },
+  {
+    "id": 685,
+    "start": 2861.933,
+    "end": 2866.0,
+    "zh-Hans": "灌木丛中却还埋着许多遗迹。",
+    "en": "but there were still plenty of remnants buried in the brush."
+  },
+  {
+    "id": 686,
+    "start": 2866.0,
+    "end": 2867.9,
+    "zh-Hans": "《俄勒冈人报》写道：",
+    "en": "The Oregonian wrote:"
+  },
+  {
+    "id": 687,
+    "start": 2867.9,
+    "end": 2871.466,
+    "zh-Hans": "“最终，工人清除了近四十英亩黑莓丛，",
+    "en": "\"Eventually, workers cleared close to 40 acres of blackberries,"
+  },
+  {
+    "id": 688,
+    "start": 2871.466,
+    "end": 2873.733,
+    "zh-Hans": "秘密也开始浮现。”",
+    "en": "and secrets began to emerge.\""
+  },
+  {
+    "id": 689,
+    "start": 2873.733,
+    "end": 2877.033,
+    "zh-Hans": "“曾支撑原木漂流设施、如今覆满苔藓的桩柱。”",
+    "en": "\"The moss-covered pilings that supported the log flume.\""
+  },
+  {
+    "id": 690,
+    "start": 2877.033,
+    "end": 2882.1,
+    "zh-Hans": "“原房车营地中央，一座泳池留下的轮廓。”",
+    "en": "\"The outline of a swimming pool in the middle of what was the RV park.\""
+  },
+  {
+    "id": 691,
+    "start": 2882.1,
+    "end": 2887.5,
+    "zh-Hans": "工程量如此庞大，最后足足花了两年，才全部清理干净。",
+    "en": "This work was so extensive that it would ultimately take two years to clear everything\nout."
+  },
+  {
+    "id": 692,
+    "start": 2887.5,
+    "end": 2890.766,
+    "zh-Hans": "接下来的阶段，持续到2010和2011年，",
+    "en": "The next phases took place through 2010 and 2011,"
+  },
+  {
+    "id": 693,
+    "start": 2890.766,
+    "end": 2894.9,
+    "zh-Hans": "工人移除了当年填入的土方，也拆除了堤坝。",
+    "en": "where the filled dirt was removed and the dikes were broken down."
+  },
+  {
+    "id": 694,
+    "start": 2894.9,
+    "end": 2897.833,
+    "zh-Hans": "在遭受破坏四十多年后，",
+    "en": "After more than 40 years in its damaged state,"
+  },
+  {
+    "id": 695,
+    "start": 2897.833,
+    "end": 2902.266,
+    "zh-Hans": "潮汐湿地终于能开始自我修复。",
+    "en": "the tidal marshland could finally begin the process of healing itself."
+  },
+  {
+    "id": 696,
+    "start": 2920.9,
+    "end": 2924.566,
+    "zh-Hans": "那么，精灵乐园的梦想，到底是从哪里出了问题？",
+    "en": "So where exactly did the Pixieland dream go wrong?"
+  },
+  {
+    "id": 697,
+    "start": 2924.566,
+    "end": 2928.566,
+    "zh-Hans": "它原本承诺，成为西北地区自己的迪士尼，",
+    "en": "While it had originally promised to be the Northwest's answer to Disneyland,"
+  },
+  {
+    "id": 698,
+    "start": 2928.566,
+    "end": 2933.133,
+    "zh-Hans": "可西北地区的天气，却成了它失败的重要因素。",
+    "en": "the weather of the Northwest itself became a key factor in its downfall."
+  },
+  {
+    "id": 699,
+    "start": 2933.133,
+    "end": 2936.666,
+    "zh-Hans": "一年中的游客旺季，只有短短几个月，",
+    "en": "With peak visitor traffic only lasting a few months out of the year,"
+  },
+  {
+    "id": 700,
+    "start": 2936.666,
+    "end": 2941.8,
+    "zh-Hans": "精灵乐园不可能像全年营业的主题乐园那样成功。",
+    "en": "Pixieland could never be as successful as theme parks that operated year-round."
+  },
+  {
+    "id": 701,
+    "start": 2941.8,
+    "end": 2946.566,
+    "zh-Hans": "另一个问题，是它距离俄勒冈主要人口中心太远。",
+    "en": "Another problem was its distance from Oregon's major population centers."
+  },
+  {
+    "id": 702,
+    "start": 2946.566,
+    "end": 2950.8,
+    "zh-Hans": "它离塞勒姆六十英里，离波特兰八十英里，",
+    "en": "Pixieland was 60 miles from Salem, 80 miles from Portland,"
+  },
+  {
+    "id": 703,
+    "start": 2950.8,
+    "end": 2953.533,
+    "zh-Hans": "离尤金则有一百一十英里。",
+    "en": "and 110 miles from Eugene."
+  },
+  {
+    "id": 704,
+    "start": 2953.533,
+    "end": 2957.766,
+    "zh-Hans": "再加上20世纪70年代，汽油越来越贵，也越来越难买，",
+    "en": "Combined with the rising costs and scarcity of gasoline in the 1970s,"
+  },
+  {
+    "id": 705,
+    "start": 2957.766,
+    "end": 2962.2,
+    "zh-Hans": "人们自然不太愿意，花大钱跑这么远。",
+    "en": "people were less inclined to make these long, expensive trips."
+  },
+  {
+    "id": 706,
+    "start": 2962.2,
+    "end": 2965.366,
+    "zh-Hans": "不过，还有其他一些较小的因素。",
+    "en": "But there were other smaller factors, too."
+  },
+  {
+    "id": 707,
+    "start": 2965.366,
+    "end": 2967.566,
+    "zh-Hans": "有人认为，园区始终没有增添",
+    "en": "Some people felt that the park stagnated"
+  },
+  {
+    "id": 708,
+    "start": 2967.566,
+    "end": 2971.1,
+    "zh-Hans": "重要的新设施，因此失去了新鲜感。",
+    "en": "without the addition of any major new attractions."
+  },
+  {
+    "id": 709,
+    "start": 2971.1,
+    "end": 2975.633,
+    "zh-Hans": "也有人单纯更喜欢，把时间花在海滩上。",
+    "en": "Others simply preferred to spend their time at the beach instead."
+  },
+  {
+    "id": 710,
+    "start": 2975.633,
+    "end": 2978.966,
+    "zh-Hans": "如今，精灵乐园旧址，已经没有任何遗迹留存，",
+    "en": "The former site of Pixieland today has no surviving remnants,"
+  },
+  {
+    "id": 711,
+    "start": 2978.966,
+    "end": 2981.833,
+    "zh-Hans": "当然，这正是整项修复计划的目的。",
+    "en": "which of course is completely by design."
+  },
+  {
+    "id": 712,
+    "start": 2981.833,
+    "end": 2984.833,
+    "zh-Hans": "每天都有数千名司机经过这片湿地，",
+    "en": "Thousands of drivers pass by this wetland every day,"
+  },
+  {
+    "id": 713,
+    "start": 2984.833,
+    "end": 2988.3,
+    "zh-Hans": "却完全不知道，它曾经拥有如此精彩的过去。",
+    "en": "completely unaware of its fascinating past."
+  },
+  {
+    "id": 714,
+    "start": 2988.3,
+    "end": 2993.0,
+    "zh-Hans": "不过，精灵乐园最重要的两项设施，至今仍在运作。",
+    "en": "But two of Pixieland's top attractions are still in operation today."
+  },
+  {
+    "id": 715,
+    "start": 2993.0,
+    "end": 2997.133,
+    "zh-Hans": "犹他州法明顿的泻湖游乐园，自1975年从俄勒冈接收它们后，",
+    "en": "The Lagoon Amusement Park in Farmington, Utah, has kept the log flume and train"
+  },
+  {
+    "id": 716,
+    "start": 2997.133,
+    "end": 3001.8,
+    "zh-Hans": "一直让这条原木漂流和小火车继续运营。",
+    "en": "in operation since they were brought over from Oregon in 1975."
+  },
+  {
+    "id": 717,
+    "start": 3001.8,
+    "end": 3005.2,
+    "zh-Hans": "“小嘟嘟”如今改名为“野生王国列车”，",
+    "en": "Little Toot is now rebranded as the Wild Kingdom Train,"
+  },
+  {
+    "id": 718,
+    "start": 3005.2,
+    "end": 3009.733,
+    "zh-Hans": "而原木漂流，则叫作……嗯，还是原木漂流。",
+    "en": "and the log flume is known as... well, the log flume."
+  },
+  {
+    "id": 719,
+    "start": 3009.733,
+    "end": 3013.7,
+    "zh-Hans": "20世纪70年代，精灵厨房的处境，虽然比主题乐园好得多，",
+    "en": "While the Pixie kitchen fared much better than the theme park in the 1970s,"
+  },
+  {
+    "id": 720,
+    "start": 3013.7,
+    "end": 3017.6,
+    "zh-Hans": "却也在20世纪80年代初，走向衰落。",
+    "en": "Its downfall came shortly after in the early 1980s."
+  },
+  {
+    "id": 721,
+    "start": 3017.6,
+    "end": 3020.333,
+    "zh-Hans": "时代正在改变，曾经让游客欢喜的",
+    "en": "Times were changing, and the playful pixie theming"
+  },
+  {
+    "id": 722,
+    "start": 3020.333,
+    "end": 3025.033,
+    "zh-Hans": "俏皮精灵主题，开始显得老旧、缺乏新意。",
+    "en": "that once delighted visitors was starting to feel tired and outdated."
+  },
+  {
+    "id": 723,
+    "start": 3025.033,
+    "end": 3028.366,
+    "zh-Hans": "全国性的连锁餐厅，也进驻了俄勒冈海岸，",
+    "en": "National restaurant chains had found their way to the Oregon coast,"
+  },
+  {
+    "id": 724,
+    "start": 3028.366,
+    "end": 3032.766,
+    "zh-Hans": "从老式家族餐馆手里，吸走了更多顾客。",
+    "en": "drawing more customers away from the older family-owned businesses."
+  },
+  {
+    "id": 725,
+    "start": 3032.766,
+    "end": 3036.3,
+    "zh-Hans": "大型食品杂货店，开始销售更多鱼和螃蟹，",
+    "en": "Big grocery stores were now carrying much more fish and crab,"
+  },
+  {
+    "id": 726,
+    "start": 3036.3,
+    "end": 3040.866,
+    "zh-Hans": "让小餐厅越来越难买到当地捕捞的海鲜。",
+    "en": "edging out small restaurants from being able to buy locally-caught fish."
+  },
+  {
+    "id": 727,
+    "start": 3040.866,
+    "end": 3043.8,
+    "zh-Hans": "与此同时，人工成本大幅上升，",
+    "en": "Likewise, labor costs were rising significantly,"
+  },
+  {
+    "id": 728,
+    "start": 3043.8,
+    "end": 3047.4,
+    "zh-Hans": "许多长期员工，不得不被裁掉。",
+    "en": "and many long-time staff members had to be laid off."
+  },
+  {
+    "id": 729,
+    "start": 3047.4,
+    "end": 3053.833,
+    "zh-Hans": "无法克服这些困难，精灵厨房于1982年10月关门。",
+    "en": "Unable to overcome these obstacles, the Pixie Kitchen closed its doors in October of\n1982."
+  },
+  {
+    "id": 730,
+    "start": 3053.833,
+    "end": 3058.166,
+    "zh-Hans": "店主哈里·史密斯告诉媒体：“我希望停业只是暂时的，",
+    "en": "The owner Harry Smith told the press: \"I hope the closure is temporary,"
+  },
+  {
+    "id": 731,
+    "start": 3058.166,
+    "end": 3062.133,
+    "zh-Hans": "因为目前，我没有为这家餐厅申请破产的打算。”",
+    "en": "as I do not have plans at this time to file bankruptcy for the business.\""
+  },
+  {
+    "id": 732,
+    "start": 3062.133,
+    "end": 3066.633,
+    "zh-Hans": "“在经济衰退的情况下，这个经营规模实在太大。”",
+    "en": "\"It is just too big an operation in view of the economic recession.\""
+  },
+  {
+    "id": 733,
+    "start": 3066.633,
+    "end": 3071.633,
+    "zh-Hans": "“如果林肯城的游客和居民失去精灵厨房，将会非常可惜。”",
+    "en": "\"It will be a shame if Pixie Kitchen is lost to the tourists and residents of Lincoln\nCity.\""
+  },
+  {
+    "id": 734,
+    "start": 3071.633,
+    "end": 3076.566,
+    "zh-Hans": "“我真心希望，它有一天能够重新营业。”",
+    "en": "\"I sincerely hope that its doors will once again open for business.\""
+  },
+  {
+    "id": 735,
+    "start": 3076.566,
+    "end": 3079.633,
+    "zh-Hans": "这个愿望，后来确实短暂成真了。",
+    "en": "This did actually come true for a short time."
+  },
+  {
+    "id": 736,
+    "start": 3079.633,
+    "end": 3083.8,
+    "zh-Hans": "1985年，迈克尔和安妮·巴克斯特让餐厅重新开张，",
+    "en": "The restaurant was reopened in 1985 by Michael and Anne Baxter,"
+  },
+  {
+    "id": 737,
+    "start": 3083.8,
+    "end": 3088.0,
+    "zh-Hans": "但到了1987年，它最后一次关上了大门。",
+    "en": "though it was closed again for the last time in 1987."
+  },
+  {
+    "id": 738,
+    "start": 3088.0,
+    "end": 3091.1,
+    "zh-Hans": "如今，如果你回到旧址，想寻找欢乐与惊喜，",
+    "en": "If you return to the site today looking for joy and wonder,"
+  },
+  {
+    "id": 739,
+    "start": 3091.1,
+    "end": 3095.0,
+    "zh-Hans": "你找到的，会是一家六号汽车旅馆。",
+    "en": "you'll find it in the form of a Motel 6."
+  },
+  {
+    "id": 740,
+    "start": 3095.0,
+    "end": 3099.7,
+    "zh-Hans": "1975年，杰里·帕克斯离开精灵乐园公司后，",
+    "en": "After Jerry Parks stepped down from the Pixieland Corporation in 1975,"
+  },
+  {
+    "id": 741,
+    "start": 3099.7,
+    "end": 3103.166,
+    "zh-Hans": "便与露退休，南下搬到加利福尼亚。",
+    "en": "he and Lu retired and moved down to California."
+  },
+  {
+    "id": 742,
+    "start": 3103.166,
+    "end": 3108.433,
+    "zh-Hans": "但几年后，他们又返回北方，定居俄勒冈州纽伯格。",
+    "en": "But within a few years, they moved back north and settled down in Newberg, Oregon."
+  },
+  {
+    "id": 743,
+    "start": 3108.433,
+    "end": 3111.333,
+    "zh-Hans": "露于1989年12月去世，",
+    "en": "Lu passed away in December of 1989,"
+  },
+  {
+    "id": 744,
+    "start": 3111.333,
+    "end": 3115.833,
+    "zh-Hans": "杰里则于1993年12月长眠。",
+    "en": "and Jerry was laid to rest in December of 1993."
+  },
+  {
+    "id": 745,
+    "start": 3115.833,
+    "end": 3119.033,
+    "zh-Hans": "你或许以为，过去几十年里，他们留下的影响已经淡去，",
+    "en": "You might think that their legacy has faded in the decades since,"
+  },
+  {
+    "id": 746,
+    "start": 3119.033,
+    "end": 3121.9,
+    "zh-Hans": "但事实，恰恰相反。",
+    "en": "but nothing could be further from the truth."
+  },
+  {
+    "id": 747,
+    "start": 3121.9,
+    "end": 3126.266,
+    "zh-Hans": "一群忠实的爱好者，持续纪念精灵乐园和精灵厨房，",
+    "en": "A dedicated fanbase continues to celebrate Pixieland and the Pixie Kitchen"
+  },
+  {
+    "id": 748,
+    "start": 3126.266,
+    "end": 3130.9,
+    "zh-Hans": "保存旧物、制作游行花车，并举办社区活动。",
+    "en": "with preserved artifacts, parade floats and community events."
+  },
+  {
+    "id": 749,
+    "start": 3130.9,
+    "end": 3133.2,
+    "zh-Hans": "北林肯县历史博物馆里，",
+    "en": "The North Lincoln County Historical Museum"
+  },
+  {
+    "id": 750,
+    "start": 3133.2,
+    "end": 3136.433,
+    "zh-Hans": "有一处很棒的展览，收藏着各种纪念物。",
+    "en": "has an excellent exhibit full of memorabilia."
+  },
+  {
+    "id": 751,
+    "start": 3136.433,
+    "end": 3140.233,
+    "zh-Hans": "其中，就有一面原来的哈哈镜、",
+    "en": "Among other things, you'll find one of the original fun-house mirrors,"
+  },
+  {
+    "id": 752,
+    "start": 3140.233,
+    "end": 3145.266,
+    "zh-Hans": "精灵厨房的比例模型，以及一张当年的餐桌。",
+    "en": "a scale model of the Pixie Kitchen, and one of the original dining tables."
+  },
+  {
+    "id": 753,
+    "start": 3145.266,
+    "end": 3149.833,
+    "zh-Hans": "林肯城同济会，提供一系列复刻招牌、上衣、",
+    "en": "The Lincoln City Kiwanis Club offers a range of reproduction signs, shirts,"
+  },
+  {
+    "id": 754,
+    "start": 3149.833,
+    "end": 3153.0,
+    "zh-Hans": "餐垫、菜单，以及一本收录食谱的烹饪书，",
+    "en": "placemats, menus, and a cookbook full of recipes"
+  },
+  {
+    "id": 755,
+    "start": 3153.0,
+    "end": 3156.4,
+    "zh-Hans": "书中还有莎伦讲述的精灵厨房往事。",
+    "en": "and stories from Sharon about the Pixie Kitchen."
+  },
+  {
+    "id": 756,
+    "start": 3156.4,
+    "end": 3158.866,
+    "zh-Hans": "出售这些物品的收益，将用于",
+    "en": "Proceeds from the sale of these items go to serving"
+  },
+  {
+    "id": 757,
+    "start": 3158.866,
+    "end": 3162.7,
+    "zh-Hans": "当地公益事业，并帮助社区里的孩子。",
+    "en": "local causes and supporting children in the community."
+  },
+  {
+    "id": 758,
+    "start": 3162.7,
+    "end": 3169.4,
+    "zh-Hans": "2017年至2020年，同济会还举办精灵节，让回忆继续流传。",
+    "en": "From 2017 to 2020, the Kiwanis Club also kept the memories alive with Pixiefest."
+  },
+  {
+    "id": 759,
+    "start": 3169.4,
+    "end": 3175.1,
+    "zh-Hans": "每年的游园活动，为大人和孩子带来娱乐与乐趣。",
+    "en": "This annual carnival brought entertainment and fun activities to children and adults\nalike."
+  },
+  {
+    "id": 760,
+    "start": 3175.1,
+    "end": 3179.7,
+    "zh-Hans": "精灵节如今已停办，但一个规模较小、名叫“精灵游戏”的版本，",
+    "en": "Pixiefest is no longer being held, but a smaller version called the Pixie Games"
+  },
+  {
+    "id": 761,
+    "start": 3179.7,
+    "end": 3184.366,
+    "zh-Hans": "仍会不定期出现在当地节庆和活动中。",
+    "en": "is still held periodically at local festivals and events."
+  },
+  {
+    "id": 762,
+    "start": 3184.366,
+    "end": 3188.066,
+    "zh-Hans": "对，我们透过精灵游戏，延续精灵乐园的传统。",
+    "en": "Yeah, we're continuing the tradition of Pixieland through Pixie Games."
+  },
+  {
+    "id": 763,
+    "start": 3188.066,
+    "end": 3191.7,
+    "zh-Hans": "这也是……为我们当地社区做点事情。",
+    "en": "It's a... something for our area out here in the community."
+  },
+  {
+    "id": 764,
+    "start": 3191.7,
+    "end": 3194.666,
+    "zh-Hans": "当地居民和游客，都很喜欢来这里，",
+    "en": "Locals and tourists alike love to come out and"
+  },
+  {
+    "id": 765,
+    "start": 3194.666,
+    "end": 3198.466,
+    "zh-Hans": "感受怀旧氛围、玩玩游戏、开心一下，再赢点奖品。",
+    "en": "see the nostalgia and play some games, have some fun, win some prizes."
+  },
+  {
+    "id": 766,
+    "start": 3198.466,
+    "end": 3202.2,
+    "zh-Hans": "与此同时，我们也让大家认识这里的历史。",
+    "en": "At the same time, where we're allowing people to learn about our history."
+  },
+  {
+    "id": 767,
+    "start": 3202.2,
+    "end": 3207.066,
+    "zh-Hans": "所以，一边教大家历史，一边让他们玩得开心，真的很有趣。",
+    "en": "And so it's it's a lot of fun to teach people and let them have some fun."
+  },
+  {
+    "id": 768,
+    "start": 3207.066,
+    "end": 3211.166,
+    "zh-Hans": "嗯，我们搬来这里时，精灵乐园还开着。",
+    "en": "Well Pixieland was open and operational when we moved here."
+  },
+  {
+    "id": 769,
+    "start": 3211.166,
+    "end": 3214.333,
+    "zh-Hans": "我们很幸运，几个儿子当中，有两个儿子，",
+    "en": "We had the good fortune to have some of our sons, two of our sons,"
+  },
+  {
+    "id": 770,
+    "start": 3214.333,
+    "end": 3219.6,
+    "zh-Hans": "曾在那里举办生日会。挺特别的……是个好玩的地方……",
+    "en": "have birthday parties out there, which was kinda unique... fun place to go..."
+  },
+  {
+    "id": 771,
+    "start": 3219.6,
+    "end": 3225.8,
+    "zh-Hans": "原木漂流是最吸引人的项目，还有绕行整个园区的小火车。",
+    "en": "The log flume was the big attraction, along with the train that went around the entire\npark."
+  },
+  {
+    "id": 772,
+    "start": 3225.8,
+    "end": 3227.833,
+    "zh-Hans": "另外还有很多活动。",
+    "en": "Lots of other activities."
+  },
+  {
+    "id": 773,
+    "start": 3227.833,
+    "end": 3232.4,
+    "zh-Hans": "对，还有通俗舞台剧，整场活动都非常有趣。",
+    "en": "Well and they had melodrama out there, and it was just a fun event."
+  },
+  {
+    "id": 774,
+    "start": 3232.4,
+    "end": 3236.8,
+    "zh-Hans": "孩子们兴奋极了，总想一直去。",
+    "en": "The kids were so excited. They just wanted to go all the time."
+  },
+  {
+    "id": 775,
+    "start": 3236.8,
+    "end": 3240.133,
+    "zh-Hans": "我对精灵厨房最喜爱的回忆，就是那些镜子。",
+    "en": "My favorite memory of the Pixie Kitchen are the mirrors."
+  },
+  {
+    "id": 776,
+    "start": 3240.133,
+    "end": 3242.9,
+    "zh-Hans": "小时候，每当我走进去，",
+    "en": "When I used to walk in as a little kid,"
+  },
+  {
+    "id": 777,
+    "start": 3242.9,
+    "end": 3245.966,
+    "zh-Hans": "沿着通道走进餐厅，",
+    "en": "I would be walking down up into the restaurant"
+  },
+  {
+    "id": 778,
+    "start": 3245.966,
+    "end": 3249.466,
+    "zh-Hans": "就能看到一整排镜子。",
+    "en": "and they'd have all these mirrors just all lined up."
+  },
+  {
+    "id": 779,
+    "start": 3249.466,
+    "end": 3254.0,
+    "zh-Hans": "进去的时候，那些镜子真的会……把你照得很瘦。",
+    "en": "And then when you walk in, they're all really... make you look skinny."
+  },
+  {
+    "id": 780,
+    "start": 3254.0,
+    "end": 3257.5,
+    "zh-Hans": "吃完饭，从另一边走出来，",
+    "en": "And then after you eat, you walk out the other side"
+  },
+  {
+    "id": 781,
+    "start": 3257.5,
+    "end": 3263.666,
+    "zh-Hans": "那一排镜子，又会把大家照得又胖、又高、又大。",
+    "en": "and all the mirrors that were lined up made everybody look fat and tall and really\nbig."
+  },
+  {
+    "id": 782,
+    "start": 3263.666,
+    "end": 3269.366,
+    "zh-Hans": "我印象最深的，是曾替精灵乐园做过大量广告。",
+    "en": "What I remember most is I did a lot of advertising for Pixieland."
+  },
+  {
+    "id": 783,
+    "start": 3269.366,
+    "end": 3272.4,
+    "zh-Hans": "那时候，我在KBCH电台工作。",
+    "en": "I worked for KBCH Radio at the time."
+  },
+  {
+    "id": 784,
+    "start": 3272.4,
+    "end": 3275.766,
+    "zh-Hans": "每个小时，足足四次，",
+    "en": "And every hour, four times an hour,"
+  },
+  {
+    "id": 785,
+    "start": 3275.766,
+    "end": 3280.066,
+    "zh-Hans": "你都能在广播里听到……那声“精灵口哨”。",
+    "en": "you would hear this... \"pixie whistle\" come off on the air."
+  },
+  {
+    "id": 786,
+    "start": 3280.066,
+    "end": 3284.366,
+    "zh-Hans": "总的来说，很多人真的被它烦透了，所以……",
+    "en": "People were so irritated with that overall, so..."
+  },
+  {
+    "id": 787,
+    "start": 3284.366,
+    "end": 3290.033,
+    "zh-Hans": "我最爱的精灵厨房回忆，是带还很小的儿子去那里。",
+    "en": "My favorite memory of Pixie Kitchen was taking my son there when he was little."
+  },
+  {
+    "id": 788,
+    "start": 3290.033,
+    "end": 3294.166,
+    "zh-Hans": "他现在已经四十岁了。他……特别喜欢那里。",
+    "en": "He's now 40 years old. And... he loved it."
+  },
+  {
+    "id": 789,
+    "start": 3294.166,
+    "end": 3298.633,
+    "zh-Hans": "我记得那些餐桌，上面到处都是小精灵，",
+    "en": "I remember the tables, 'cause they had the pixies all over them"
+  },
+  {
+    "id": 790,
+    "start": 3298.633,
+    "end": 3301.766,
+    "zh-Hans": "他看见就兴奋得不得了。",
+    "en": "and he was just thrilled with that."
+  },
+  {
+    "id": 791,
+    "start": 3301.766,
+    "end": 3303.6,
+    "zh-Hans": "我们很喜欢那里的食物。",
+    "en": "We enjoyed the food."
+  },
+  {
+    "id": 792,
+    "start": 3303.6,
+    "end": 3307.733,
+    "zh-Hans": "一切都很完美，小镇也很安静。",
+    "en": "Everything was perfect. Town was quiet."
+  },
+  {
+    "id": 793,
+    "start": 3307.733,
+    "end": 3313.233,
+    "zh-Hans": "不像如今风筝节那么热闹。不过，是的，我很喜欢那里。",
+    "en": "Not like the Kite Festival today. But yeah, I loved it."
+  },
+  {
+    "id": 794,
+    "start": 3313.233,
+    "end": 3315.333,
+    "zh-Hans": "尽管已经过去许多年，",
+    "en": "Even with all the years that have passed,"
+  },
+  {
+    "id": 795,
+    "start": 3315.333,
+    "end": 3319.833,
+    "zh-Hans": "杰里和露·帕克斯留下的深远影响，仍毋庸置疑。",
+    "en": "the lasting impact of Jerry and Lu Parks is undeniable."
+  },
+  {
+    "id": 796,
+    "start": 3319.833,
+    "end": 3323.266,
+    "zh-Hans": "他们用新颖的方式，让邻居们的生活多了一点光彩，",
+    "en": "They found novel ways to make their neighbors' days a little brighter,"
+  },
+  {
+    "id": 797,
+    "start": 3323.266,
+    "end": 3327.166,
+    "zh-Hans": "也创造了值得珍藏一生的回忆。",
+    "en": "and created memories to be cherished for a lifetime."
+  },
+  {
+    "id": 798,
+    "start": 3327.166,
+    "end": 3332.366,
+    "zh-Hans": "说到底，这正是我们每个人，都希望能够留下的最好传承。",
+    "en": "And in the end, that's the best kind of legacy we can all hope to leave behind."
+  }
+]

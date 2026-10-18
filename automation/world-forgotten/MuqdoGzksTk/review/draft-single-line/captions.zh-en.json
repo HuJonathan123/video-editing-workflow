@@ -1,0 +1,51 @@
+[
+  {
+    "id": 0,
+    "start": 0.0,
+    "end": 3.934000000000001,
+    "zh-Hans": "俄勒冈州的太平洋海岸，有着丰富多样的景观。",
+    "en": "Oregon's Pacific coast is home to many things."
+  },
+  {
+    "id": 1,
+    "start": 3.934000000000001,
+    "end": 6.9670000000000005,
+    "zh-Hans": "从林木覆盖的悬崖，到奇特的岩石，",
+    "en": "From tree-topped cliffs to striking rock formations,"
+  },
+  {
+    "id": 2,
+    "start": 6.9670000000000005,
+    "end": 10.4,
+    "zh-Hans": "这片风景如画的地方，总有适合每个人的景色。",
+    "en": "this scenic wonderland has something for everyone."
+  },
+  {
+    "id": 3,
+    "start": 10.4,
+    "end": 14.267000000000001,
+    "zh-Hans": "不过曾经，这里还藏着另一番天地。",
+    "en": "But once upon a time, it was home to something more."
+  },
+  {
+    "id": 4,
+    "start": 14.267000000000001,
+    "end": 19.0,
+    "zh-Hans": "那是一个充满欢乐与笑声，留下终生回忆的地方。",
+    "en": "A place of fun and laughter, where lifelong memories were formed."
+  },
+  {
+    "id": 5,
+    "start": 19.0,
+    "end": 21.933999999999997,
+    "zh-Hans": "如今，已经找不到它曾存在过的痕迹。",
+    "en": "There's no evidence of it left today."
+  },
+  {
+    "id": 6,
+    "start": 21.933999999999997,
+    "end": 27.1,
+    "zh-Hans": "但有人说，只要知道该去哪里找，仍能寻到精灵尘埃的踪迹。",
+    "en": "But some say you can still find traces of pixie dust if you know where to look."
+  }
+]

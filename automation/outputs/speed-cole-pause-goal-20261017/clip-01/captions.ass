@@ -1,0 +1,33 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: EN,Arial Black,64,&H00111111,&H00111111,&H00FFFFFF,&H00FFFFFF,1,0,0,0,100,100,0,0,1,0,0,8,0,0,0,1
+Style: ZH,Heiti TC,49,&H00111111,&H00111111,&H00FFFFFF,&H00FFFFFF,1,0,0,0,100,100,0,0,1,0,0,8,0,0,0,1
+Style: Title,Arial Black,68,&H00111111,&H00111111,&H00FFFFFF,&H00FFFFFF,1,0,0,0,100,100,0,0,1,0,0,8,0,0,0,1
+Style: Watermark,Arial,47,&HA6FFFFFF,&HA6FFFFFF,&HA6000000,&HA6000000,1,0,0,0,100,100,1,0,1,2,0,5,0,0,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 3,0:00:00.00,0:00:35.15,Title,,0,0,0,,{\pos(540,170)}COLE SCORED THAT?!
+Dialogue: 3,0:00:00.00,0:00:35.15,ZH,,0,0,0,,{\pos(540,270)}這球讓 Speed 按了暫停
+Dialogue: 3,0:00:00.00,0:00:35.15,Watermark,,0,0,0,,{\pos(540,1010)}hujohnclip_
+Dialogue: 3,0:00:11.40,0:00:25.25,ZH,,0,0,0,,{\pos(540,405)\fs30\c&H00FFFFFF&\bord2\3c&H00000000&}PAUSED / REPLAY · 暫停／回放
+Dialogue: 3,0:00:00.00,0:00:03.40,EN,,0,0,0,,{\pos(540,1564)\fscx105\fscy105\t(0,100,\fscx100\fscy100)}4–4. COLE'S ATTACK.
+Dialogue: 3,0:00:00.00,0:00:03.40,ZH,,0,0,0,,{\pos(540,1644)}4 比 4，Cole 正在進攻。
+Dialogue: 3,0:00:08.76,0:00:11.40,EN,,0,0,0,,{\pos(540,1564)\fscx105\fscy105\t(0,100,\fscx100\fscy100)}NO.
+Dialogue: 3,0:00:08.76,0:00:11.40,ZH,,0,0,0,,{\pos(540,1644)}不會吧。
+Dialogue: 3,0:00:11.60,0:00:13.76,EN,,0,0,0,,{\pos(540,1564)\fscx105\fscy105\t(0,100,\fscx100\fscy100)}I GOTTA PAUSE\NAFTER THAT.
+Dialogue: 3,0:00:11.60,0:00:13.76,ZH,,0,0,0,,{\pos(540,1716)}這球之後，我得按暫停。
+Dialogue: 3,0:00:13.76,0:00:18.05,EN,,0,0,0,,{\pos(540,1564)\fscx105\fscy105\t(0,100,\fscx100\fscy100)}WHAT DID HE\NJUST DO?!
+Dialogue: 3,0:00:13.76,0:00:18.05,ZH,,0,0,0,,{\pos(540,1716)}他剛剛做了什麼？！
+Dialogue: 3,0:00:18.33,0:00:21.05,EN,,0,0,0,,{\pos(540,1564)\fscx105\fscy105\t(0,100,\fscx100\fscy100)}WHAT THE HELL?!
+Dialogue: 3,0:00:18.33,0:00:21.05,ZH,,0,0,0,,{\pos(540,1644)}搞什麼？！
+Dialogue: 3,0:00:21.05,0:00:25.25,EN,,0,0,0,,{\pos(540,1564)\fscx105\fscy105\t(0,100,\fscx100\fscy100)}YOU DON'T KNOW\NABOUT THAT ONE?
+Dialogue: 3,0:00:21.05,0:00:25.25,ZH,,0,0,0,,{\pos(540,1716)}你不知道還有這招嗎？
+Dialogue: 3,0:00:25.25,0:00:29.00,EN,,0,0,0,,{\pos(540,1564)\fscx105\fscy105\t(0,100,\fscx100\fscy100)}YO, COLE…\NTHAT WAS SILLY.
+Dialogue: 3,0:00:25.25,0:00:29.00,ZH,,0,0,0,,{\pos(540,1716)}Cole，這球太誇張了。
+Dialogue: 3,0:00:29.00,0:00:35.15,EN,,0,0,0,,{\pos(540,1564)\fscx105\fscy105\t(0,100,\fscx100\fscy100)}OH MY GOD.\NI GOTTA LOCK IN.
+Dialogue: 3,0:00:29.00,0:00:35.15,ZH,,0,0,0,,{\pos(540,1716)}天啊，我得認真起來了。

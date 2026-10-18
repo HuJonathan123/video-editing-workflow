@@ -1,0 +1,76 @@
+{
+  "reviewed_at": "2026-10-18T09:16:46.612778+00:00",
+  "reviewer": "Codex",
+  "video_sha256": "d3bf0bfd72b6127f2c26a1b49b3c75c9254fc54027b5eab93da6ea18f1a6f367",
+  "cover_sha256": "84e891fb23da04e3be573a1d6545b2272ac232ec7bbee8b87505ed8dd52961e7",
+  "ready_to_publish": true,
+  "technical_pass": true,
+  "human_reviewed_full_video": false,
+  "user_approval": {
+    "message": "上传",
+    "scope": "Approved sample, localized original cover and title; explicitly requested upload",
+    "latest_override": "只翻译说话，人声，不需要翻译画面中的字"
+  },
+  "translation_review": {
+    "source": "Creator-supplied English captions",
+    "source_segment_count": 422,
+    "translated_segment_count": 422,
+    "all_segments_matched": true,
+    "scope": "spoken_dialogue_only",
+    "screen_translation_events": 0,
+    "qualifiers_preserved": [
+      "legend variants",
+      "author conjecture",
+      "unverified forum accounts",
+      "2021 investigation context"
+    ]
+  },
+  "visual_review": {
+    "method": "Agent inspected31still frames sampled from actual final export, including beginning/end, signage, maps, quotations, timelines, diagram, credits and cat-avatar outro. Source reference sheets inspected at20-second spacing. This is not a claim of real-time viewing of the entire film.",
+    "frames_seconds": [
+      10,
+      31,
+      42,
+      79,
+      175,
+      222,
+      270,
+      350,
+      430,
+      500,
+      570,
+      660,
+      742,
+      795,
+      845,
+      945,
+      1000,
+      1105,
+      1163,
+      1243,
+      1322,
+      1385,
+      1488,
+      1553,
+      1595,
+      1638,
+      1709,
+      1722,
+      1742,
+      1751.7,
+      1754.7
+    ],
+    "checks_passed": [
+      "Simplified Chinese dialogue readable in frame",
+      "No added translation of original signs/map/diagram/credits",
+      "Original documentary full length retained",
+      "Correct source voice and approximately21msAAC alignment verified",
+      "Original source attributions retained",
+      "User-approved original-cover localization with EP1",
+      "Existing cat-avatar CTA video and audio retained"
+    ]
+  },
+  "audio_review_method": "Full decode and level scan, plus5waveform comparison windows versus source. No manual-listening claim.",
+  "rights_status": "not_verified",
+  "creator_authorization_asserted": false
+}

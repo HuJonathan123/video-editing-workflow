@@ -1,0 +1,50 @@
+{
+  "reviewed_at": "2026-10-18T07:44:42.047373+00:00",
+  "reviewer": "Codex",
+  "human_reviewed": false,
+  "video_sha256": "d323019cd28dbba626290ab9c56c2c455224099a03c7159ec67f9ab4126bd2dd",
+  "cover_sha256": "84e891fb23da04e3be573a1d6545b2272ac232ec7bbee8b87505ed8dd52961e7",
+  "technical_pass": true,
+  "visual_frames_seconds": [
+    1.5,
+    16,
+    22.5,
+    33,
+    43,
+    51,
+    57.5,
+    60,
+    62.5,
+    66.5
+  ],
+  "translation_basis": "Creator-supplied English captions for source 8.8–68.633; intro and closing narration read to avoid misleading title; meaningful sign/title/map text checked against source stills.",
+  "visual_checks": [
+    "Simplified Chinese dialogue readable in frame",
+    "Original Google Earth and photo attribution retained",
+    "Main source title translated",
+    "Historic entry sign translated alongside image",
+    "Principal map area and road legend translated",
+    "Existing cat-avatar CTA retained",
+    "No extra bars, voiceover or new music"
+  ],
+  "audio_check_method": "Decoded complete sample, verified channels and waveform similarity to source; no claim of manual listening.",
+  "scope": "Only review sample and packaging; full film not rendered or reviewed.",
+  "ready_for_user_review": true,
+  "ready_to_publish": false,
+  "requires_user_review": [
+    "sample video",
+    "cover",
+    "title"
+  ],
+  "title_factuality": "Question based on original documentary investigation; no paranormal claim; original 2021 date shown and description distinguishes current access status.",
+  "rights_status": "not_verified",
+  "previous_cover_sha256": "f5aa1c9fb651e11e6ac2464c336ec22db378581c9ff41f43f5e4d2f1c75d92ed",
+  "cover_file": "automation/world-forgotten/uRPu9_Nf1TU/review/cover-original-zh-EP1.png",
+  "packaging_revision_at": "2026-10-18T08:57:54.580116+00:00",
+  "packaging_visual_checks": [
+    "Original forest-cover composition retained through image edit",
+    "Simplified Chinese reads 废弃的 / 州立公园 / 完整纪录片",
+    "EP1 visible in upper-right corner",
+    "Title prefix exactly ［中文字幕］"
+  ]
+}

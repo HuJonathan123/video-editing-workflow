@@ -1,0 +1,67 @@
+{
+  "requested_at": "2026-10-16",
+  "request": "再下一次的剪片中嘗試用 social-auto-upload 上傳三個平台，現在先引導設置",
+  "state": "completed_all_three_platforms_with_metricool_tiktok",
+  "scope": "manual_new_clip_youtube_bilibili_social_auto_upload_tiktok_metricool",
+  "timing_interpretation": "下一輪照常選片、剪片並經 Metricool 上傳 YouTube 和 TikTok；再下一輪才試用 social-auto-upload。核實、補發、登入不計一次新剪片。",
+  "platforms": [
+    "youtube",
+    "tiktok",
+    "bilibili"
+  ],
+  "source_repository": "https://github.com/dreammis/social-auto-upload",
+  "source_commit": "0012d2c355f88f683cc38dde2a2db209e14091bc",
+  "repository_path": "automation/tools/social-auto-upload",
+  "python": "automation/tools/social-auto-upload/.venv/bin/python",
+  "cli": "automation/tools/social-auto-upload/.venv/bin/sau",
+  "setup_launcher": "automation/設定三平台登入.command",
+  "login_state": "automation/social-upload-setup-state.json",
+  "dependencies_installed": true,
+  "upload_tested": true,
+  "consumed": true,
+  "applies_to_previously_denied_upload": false,
+  "existing_default_tools": {
+    "youtube": "metricool",
+    "tiktok": "metricool",
+    "bilibili": "browser"
+  },
+  "metricool_new_clip_runs_before_trial": 0,
+  "skip_production_runs": 0,
+  "next_run_tools": {
+    "youtube": "social-auto-upload",
+    "tiktok": "metricool",
+    "bilibili": "social-auto-upload"
+  },
+  "preceding_metricool_round": "2026-10-16-1600",
+  "preceding_metricool_receipt": "/Users/jonathanhu/Documents/ChatGPT/剪片/automation/outputs/speed-palmer-no-more-clips-20261016/clip-01/metricool-published-receipt.json",
+  "trial_eligible_from_run": "2026-10-17-0900",
+  "login_readiness": "TikTok local login remains unavailable; user explicitly chose Metricool. YouTube and Bilibili have completed actual submission attempts in this manual batch; verify platform results before success claims.",
+  "bilibili_individual_test": {
+    "clip_folder": "/Users/jonathanhu/Documents/ChatGPT/剪片/automation/outputs/speed-palmer-no-more-clips-20261016/clip-01",
+    "bvid": "BV1gcJ86XEyU",
+    "state": "submitted_for_review",
+    "verified_at": "2026-10-16T16:53:54.984726+00:00"
+  },
+  "consumed_by_clip": "/Users/jonathanhu/Documents/ChatGPT/剪片/automation/outputs/kai-narrow-car-reveal-20261017/clip-01",
+  "consumed_at": "2026-10-16T17:40:58.052282+00:00",
+  "result": {
+    "state": "published_on_all_three_platforms",
+    "verified_at": "2026-10-16T17:43:29.867883+00:00",
+    "publication_history_key": "d8296bd3dde16dcc69c8",
+    "video_sha256": "9f04ceee1ad3a868b88909ce7d2887b86c4c98afde048dcd0b6635751f9aa5ad",
+    "duration_seconds": 31.266667,
+    "tools": {
+      "youtube": "social-auto-upload",
+      "tiktok": "metricool",
+      "bilibili": "social-auto-upload"
+    },
+    "links": {
+      "youtube": "https://www.youtube.com/shorts/0Ay5K-hYuQY",
+      "tiktok": "https://www.tiktok.com/@hujohnclip_/video/7697322230396488974",
+      "bilibili": "https://www.bilibili.com/video/BV1pBJb6BE8H"
+    },
+    "submitted_as_same_batch": true,
+    "same_second_publication_claimed": false,
+    "vidiq_credits_used": 0
+  }
+}

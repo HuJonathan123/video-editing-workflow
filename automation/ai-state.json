@@ -1,0 +1,1301 @@
+{
+  "schedule": "Daily 09:00 and 16:00 Asia/Hong_Kong",
+  "automation_id": "automation",
+  "status": "ACTIVE",
+  "last_pilot_notification": "Initial three previews delivered in this chat; awaiting human review and source usage scope",
+  "clips": {
+    "/Users/jonathanhu/Documents/ChatGPT/剪片/automation/outputs/6a06a8cc9bcd6671/clip-01": {
+      "content_fingerprint": "f622770f92afae4dbd970b99aa361f7ed1e0092da4a7760368ed683e1788cea1",
+      "ai_stage": "rejected_by_user",
+      "human_review": false,
+      "publishing": "waiting_for_source_scope_and_review",
+      "notified": true,
+      "visual_review": "Source contact sheets, representative poster and output contact-sheet samples inspected; full audio review remains pending.",
+      "reason": "Intro sounds robotic and selected content too ordinary. Replace using natural female neural narration and comment-timestamp-led selection."
+    },
+    "/Users/jonathanhu/Documents/ChatGPT/剪片/automation/outputs/cc9e700f1ff4da76/clip-01": {
+      "content_fingerprint": "3d5eb4e25edba7314d4eddc69359dee940c40cfae9e8c0fe228bd42e21fc2a1b",
+      "ai_stage": "rejected_by_user",
+      "human_review": false,
+      "publishing": "waiting_for_source_scope_and_review",
+      "notified": true,
+      "visual_review": "Source contact sheets, representative poster and output contact-sheet samples inspected; full audio review remains pending.",
+      "reason": "Intro sounds robotic and selected content too ordinary. Replace using natural female neural narration and comment-timestamp-led selection."
+    },
+    "/Users/jonathanhu/Documents/ChatGPT/剪片/automation/outputs/e2f5030c4a5813ec/clip-01": {
+      "content_fingerprint": "67386b993ac780e6bc1d966cda116f3d315882597d84921dd2986f9781f77982",
+      "ai_stage": "rejected_by_user",
+      "human_review": false,
+      "publishing": "waiting_for_source_scope_and_review",
+      "notified": true,
+      "visual_review": "Source contact sheets, representative poster and output contact-sheet samples inspected; full audio review remains pending.",
+      "reason": "Intro sounds robotic and selected content too ordinary. Replace using natural female neural narration and comment-timestamp-led selection."
+    },
+    "/Users/jonathanhu/Documents/ChatGPT/剪片/automation/outputs/f5034ba4aa72ea09/clip-01": {
+      "content_fingerprint": "8f70c93bbf2f7b28d336ca751eded2f92939abf29392b9edde003ab455c40ff5",
+      "ai_stage": "bilingual_draft_ready",
+      "human_review": false,
+      "publishing": "published_public_on_youtube",
+      "notified": true,
+      "visual_review": "Inspected bilingual opening and dialogue samples; Chinese font renders correctly; full human audio review pending.",
+      "subtitle_languages": [
+        "en",
+        "zh-Hant"
+      ],
+      "upload_state_file": "/Users/jonathanhu/Documents/ChatGPT/剪片/automation/outputs/f5034ba4aa72ea09/clip-01/upload-state.json",
+      "metricool_post_uuid": "8311600483424619798",
+      "youtube_video_id": "n5r5m8Ll2kE",
+      "youtube_url": "https://www.youtube.com/shorts/n5r5m8Ll2kE",
+      "public_publish_at": "2026-10-15T00:10:00+08:00",
+      "tiktok_publishing": "published",
+      "tiktok_upload_state_file": "/Users/jonathanhu/Documents/ChatGPT/剪片/automation/outputs/f5034ba4aa72ea09/clip-01/tiktok-upload-state.json",
+      "tiktok_url": "https://www.tiktok.com/@hujohnclip_/video/7696558444777671950",
+      "tiktok_video_id": "7696558444777671950"
+    },
+    "/Users/jonathanhu/Documents/ChatGPT/剪片/automation/outputs/1af8ceea74d8b38c/clip-01": {
+      "content_fingerprint": "47cb7b0e861cdc62edee0310bc4fec78cb1991f46be6608fa6ada996765885b1",
+      "ai_stage": "bilingual_draft_ready",
+      "human_review": false,
+      "publishing": "published_public_on_youtube",
+      "notified": true,
+      "visual_review": "Inspected bilingual opening and dialogue samples; Chinese font renders correctly; full human audio review pending.",
+      "subtitle_languages": [
+        "en",
+        "zh-Hant"
+      ],
+      "upload_state_file": "/Users/jonathanhu/Documents/ChatGPT/剪片/automation/outputs/1af8ceea74d8b38c/clip-01/upload-state.json",
+      "metricool_post_uuid": "3059043337540681764",
+      "youtube_video_id": "i7nsrgQxJiI",
+      "youtube_url": "https://www.youtube.com/shorts/i7nsrgQxJiI",
+      "public_publish_at": "2026-10-15T06:10:00+08:00",
+      "tiktok_publishing": "published",
+      "tiktok_upload_state_file": "/Users/jonathanhu/Documents/ChatGPT/剪片/automation/outputs/1af8ceea74d8b38c/clip-01/tiktok-upload-state.json",
+      "tiktok_url": "https://www.tiktok.com/@hujohnclip_/video/7696559309588532494",
+      "tiktok_video_id": "7696559309588532494"
+    },
+    "/Users/jonathanhu/Documents/ChatGPT/剪片/automation/outputs/ce135117684c50e8/clip-01": {
+      "content_fingerprint": "900d16271abb8b8978608cbb87afaa580c0eaa3bd5fb135e29e7ed6a3fabb9ed",
+      "ai_stage": "bilingual_agent_checked",
+      "human_review": false,
+      "publishing": "published_public_on_youtube",
+      "notified": true,
+      "subtitle_languages": [
+        "en",
+        "zh-Hant"
+      ],
+      "experiment": "event-in-first-3-seconds",
+      "metricool_post_id": 396414897,
+      "metricool_post_uuid": "3781569229606896096",
+      "public_publish_at": "2026-10-15T09:20:00+08:00",
+      "youtube_video_id": "UHzMCcDkIho",
+      "youtube_url": "https://www.youtube.com/shorts/UHzMCcDkIho",
+      "tiktok_publishing": "published",
+      "tiktok_video_id": "7696698273263815950",
+      "tiktok_url": "https://www.tiktok.com/@hujohnclip_/video/7696698273263815950",
+      "youtube_playback": "available",
+      "analytics_followups_after": [
+        "2026-10-17T09:20:00+08:00",
+        "2026-10-22T09:20:00+08:00"
+      ]
+    },
+    "/Users/jonathanhu/Documents/ChatGPT/剪片/automation/outputs/cc03184bd196ed33/clip-01": {
+      "content_fingerprint": "0e5326120b64e23a3844d35e5490974a51a018822e611a9080ceda02ea35441f",
+      "ai_stage": "bilingual_agent_checked",
+      "human_review": false,
+      "publishing": "published_public_on_youtube",
+      "notified": true,
+      "subtitle_languages": [
+        "en",
+        "zh-Hant"
+      ],
+      "experiment": "end-after-language-question",
+      "metricool_post_id": 396605788,
+      "metricool_post_uuid": "8772292309331364155",
+      "public_publish_at": "2026-10-15T16:20:00+08:00",
+      "tiktok_publishing": "published",
+      "youtube_video_id": "WNZ5rWmdcuY",
+      "youtube_url": "https://www.youtube.com/shorts/WNZ5rWmdcuY",
+      "tiktok_video_id": "7696806158949977357",
+      "tiktok_url": "https://www.tiktok.com/@hujohnclip_/video/7696806158949977357",
+      "youtube_playback": "available",
+      "analytics_followups_after": [
+        "2026-10-17T16:20:00+08:00",
+        "2026-10-22T16:20:00+08:00"
+      ]
+    },
+    "/Users/jonathanhu/Documents/ChatGPT/剪片/automation/outputs/kai-outlast-style-approved-20261015/clip-01": {
+      "content_fingerprint": "418c55fd9f741ecd579d63335f63ded05d6d61854cc9d5e3f8540c523601e7eb",
+      "ai_stage": "user_approved_style_baseline",
+      "human_review": true,
+      "publishing": "published_public_on_youtube",
+      "tiktok_publishing": "published",
+      "metricool_post_id": 397306773,
+      "metricool_post_uuid": "2481052310770241210",
+      "scheduled_publish_at": "2026-10-16T09:00:00+08:00",
+      "upload_state_file": "/Users/jonathanhu/Documents/ChatGPT/剪片/automation/outputs/kai-outlast-style-approved-20261015/clip-01/upload-state.json",
+      "planner_url": "https://app.metricool.com/planner/calendar?blogId=7402647&openWithPostUuid=2481052310770241210",
+      "notified": true,
+      "youtube_video_id": "MxOYeZ04RHE",
+      "youtube_url": "https://www.youtube.com/shorts/MxOYeZ04RHE",
+      "tiktok_video_id": "7697064784277015822",
+      "tiktok_url": "https://www.tiktok.com/@hujohnclip_/video/7697064784277015822",
+      "public_publish_at": "2026-10-16T09:00:00+08:00",
+      "last_verified_at": "2026-10-16T09:04:19.583576+08:00"
+    },
+    "/Users/jonathanhu/Documents/ChatGPT/剪片/automation/outputs/speed-palmer-no-more-clips-20261016/clip-01": {
+      "content_fingerprint": "0ea2ca95506279260d07ad286fad6dacb731dc6d0bdeb2ca6f27eb92418d7ed1",
+      "ai_stage": "bilingual_agent_checked_approved_style_adaptation",
+      "human_review": false,
+      "publishing": "published_public_on_youtube",
+      "tiktok_publishing": "published",
+      "bilibili_publishing": "published",
+      "subtitle_languages": [
+        "en",
+        "zh-Hant"
+      ],
+      "experiment": "original-speech-first-one-response-verified-score",
+      "notified": true,
+      "scheduled_publish_at": "2026-10-16T16:24:00+08:00",
+      "metricool_post_id": 397521893,
+      "metricool_post_uuid": "-1080821142823285353",
+      "upload_state_file": "/Users/jonathanhu/Documents/ChatGPT/剪片/automation/outputs/speed-palmer-no-more-clips-20261016/clip-01/upload-state.json",
+      "youtube_video_id": "ZD5k6LKdyWw",
+      "youtube_url": "https://www.youtube.com/shorts/ZD5k6LKdyWw",
+      "youtube_playback": "available",
+      "tiktok_video_id": "7697178298182389006",
+      "tiktok_url": "https://www.tiktok.com/@hujohnclip_/video/7697178298182389006",
+      "public_publish_at": "2026-10-16T16:24:00+08:00",
+      "last_verified_at": "2026-10-16T16:26:36.150343+08:00",
+      "analytics_followups_after": [
+        "2026-10-18T16:24:00+08:00",
+        "2026-10-23T16:24:00+08:00"
+      ],
+      "bilibili_bvid": "BV1gcJ86XEyU",
+      "bilibili_url": "https://www.bilibili.com/video/BV1gcJ86XEyU",
+      "bilibili_last_verified_at": "2026-10-16T16:53:54.984726+00:00",
+      "bilibili_video_id": "BV1gcJ86XEyU",
+      "analytics_observations": {
+        "48h": {
+          "file": "/Users/jonathanhu/Documents/ChatGPT/剪片/automation/analytics/2026-10-18-controller-48h-snapshot.json",
+          "completed_at": "2026-10-18T08:26:34.309655+00:00"
+        }
+      }
+    },
+    "/Users/jonathanhu/Documents/ChatGPT/剪片/automation/outputs/kai-narrow-car-reveal-20261017/clip-01": {
+      "content_fingerprint": "9f04ceee1ad3a868b88909ce7d2887b86c4c98afde048dcd0b6635751f9aa5ad",
+      "ai_stage": "bilingual_agent_checked_approved_style_adaptation",
+      "human_review": false,
+      "publishing": "published_public_on_youtube",
+      "tiktok_publishing": "published",
+      "bilibili_publishing": "published",
+      "bilibili_bvid": "BV1pBJb6BE8H",
+      "publication_history_key": "d8296bd3dde16dcc69c8",
+      "subtitle_languages": [
+        "en",
+        "zh-Hant"
+      ],
+      "experiment": "new-car-reveal-original-premise-complete-warning-payoff",
+      "notified": true,
+      "youtube_video_id": "0Ay5K-hYuQY",
+      "youtube_url": "https://www.youtube.com/shorts/0Ay5K-hYuQY",
+      "youtube_playback": "available",
+      "last_verified_at": "2026-10-16T17:43:29.867883+00:00",
+      "bilibili_url": "https://www.bilibili.com/video/BV1pBJb6BE8H",
+      "tiktok_video_id": "7697322230396488974",
+      "tiktok_url": "https://www.tiktok.com/@hujohnclip_/video/7697322230396488974",
+      "upload_state_file": "/Users/jonathanhu/Documents/ChatGPT/剪片/automation/outputs/kai-narrow-car-reveal-20261017/clip-01/upload-state.json",
+      "analytics_followups_after": [
+        "2026-10-19T01:43:29.868034+08:00",
+        "2026-10-24T01:43:29.868034+08:00"
+      ]
+    },
+    "/Users/jonathanhu/Documents/ChatGPT/剪片/automation/outputs/kai-bike-brake-bill-20261017/clip-01": {
+      "content_fingerprint": "c7a4ff4e97ce09e0cd687b5d5ef85d5f3f5f5cb3203d27b2abec33e96a0cb3d7",
+      "ai_stage": "bilingual_agent_checked_approved_style",
+      "human_review": false,
+      "publishing": "published_public_on_youtube",
+      "tiktok_publishing": "published",
+      "bilibili_publishing": "published",
+      "notified": true,
+      "subtitle_languages": [
+        "en",
+        "zh-Hant"
+      ],
+      "experiment": "visual_mishap_complete_aftermath",
+      "upload_state_file": "/Users/jonathanhu/Documents/ChatGPT/剪片/automation/outputs/kai-bike-brake-bill-20261017/clip-01/upload-state.json",
+      "youtube_video_id": "6yTB7uV0yQU",
+      "youtube_url": "https://www.youtube.com/shorts/6yTB7uV0yQU",
+      "youtube_playback": "available",
+      "bilibili_video_id": "BV16SJY62EYN",
+      "bilibili_url": "https://www.bilibili.com/video/BV16SJY62EYN",
+      "tiktok_video_id": "7697441979944242445",
+      "tiktok_url": "https://www.tiktok.com/@hujohnclip_/video/7697441979944242445",
+      "last_verified_at": "2026-10-17T09:28:45.641104+08:00",
+      "publication_dates": {
+        "youtube": "2026-10-17T09:21:59+08:00",
+        "tiktok": "2026-10-17T09:26:00+08:00",
+        "bilibili": "2026-10-17T09:23:09+08:00"
+      },
+      "analytics_followups": {
+        "youtube": {
+          "48h": "2026-10-19T09:21:59+08:00",
+          "7d": "2026-10-24T09:21:59+08:00"
+        },
+        "tiktok": {
+          "48h": "2026-10-19T09:26:00+08:00",
+          "7d": "2026-10-24T09:26:00+08:00"
+        },
+        "bilibili": {
+          "48h": "2026-10-19T09:23:09+08:00",
+          "7d": "2026-10-24T09:23:09+08:00"
+        }
+      }
+    },
+    "/Users/jonathanhu/Documents/ChatGPT/剪片/automation/outputs/speed-cole-pause-goal-20261017/clip-01": {
+      "content_fingerprint": "9542804d4ddec803ca53580b6e3edfacf2a9c3d1aa7e622218066907fd765bba",
+      "fingerprint_kind": "video_sha256_of_published_revision",
+      "published_video_sha256": "9542804d4ddec803ca53580b6e3edfacf2a9c3d1aa7e622218066907fd765bba",
+      "active_revision": "/Users/jonathanhu/Documents/ChatGPT/剪片/automation/outputs/speed-cole-pause-goal-20261017/clip-01/revision-black-kinetic-v2",
+      "source_clip": "/Users/jonathanhu/Documents/ChatGPT/剪片/automation/outputs/speed-cole-pause-goal-20261017/clip-01/revision-black-kinetic-v2/preview.mp4",
+      "ai_stage": "black_kinetic_revision_checked",
+      "human_review": false,
+      "publishing": "published_public_on_youtube",
+      "tiktok_publishing": "published",
+      "youtube_video_id": "0IfYhNT2Z_Y",
+      "youtube_url": "https://www.youtube.com/shorts/0IfYhNT2Z_Y",
+      "tiktok_video_id": "7697560108900879630",
+      "tiktok_url": "https://www.tiktok.com/@hujohnclip_/video/7697560108900879630",
+      "original_unlisted_youtube_id": "Xr17zjSMc_M",
+      "notified": true,
+      "subtitle_languages": [
+        "en",
+        "zh-Hant"
+      ],
+      "style": "black background, expressive English, smaller Chinese",
+      "bilibili_action": "excluded"
+    },
+    "/Users/jonathanhu/Documents/ChatGPT/剪片/automation/outputs/jynxzi-real-player-question-20261018/clip-01": {
+      "content_fingerprint": "8013d9e0f1d2947e13cc09233382a9c38f44160d930090436ae209b3c8ed6d9c",
+      "ai_stage": "bilingual_tight_group_agent_checked_with_audio_limit",
+      "human_review": false,
+      "publishing": "published_public_on_youtube",
+      "tiktok_publishing": "published",
+      "subtitle_languages": [
+        "en",
+        "zh-Hant"
+      ],
+      "publication_history_key": "c07cf883386c7ba17d4d",
+      "experiment": "tight_bilingual_glyph_spacing_shared_animation",
+      "notified": true,
+      "youtube_video_id": "rpTJRJ8uRZI",
+      "youtube_url": "https://www.youtube.com/shorts/rpTJRJ8uRZI",
+      "youtube_playback": "available",
+      "tiktok_video_id": "7697809979524304142",
+      "tiktok_url": "https://www.tiktok.com/@hujohnclip_/video/7697809979524304142",
+      "public_publish_at": "2026-10-18T01:13:02+00:00",
+      "last_verified_at": "2026-10-18T09:16:27.539603+08:00",
+      "upload_state_file": "/Users/jonathanhu/Documents/ChatGPT/剪片/automation/outputs/jynxzi-real-player-question-20261018/clip-01/upload-state.json",
+      "analytics_followups": {
+        "youtube": {
+          "48h": "2026-10-20T01:13:02+00:00",
+          "7d": "2026-10-25T01:13:02+00:00",
+          "basis": "native_public_timestamp"
+        },
+        "tiktok": {
+          "48h": "2026-10-20T09:16:27.539603+08:00",
+          "7d": "2026-10-25T09:16:27.539603+08:00",
+          "basis": "conservative_after_first_verified_public_receipt"
+        }
+      }
+    },
+    "/Users/jonathanhu/Documents/ChatGPT/剪片/automation/outputs/kai-outlast-we-good-grab-20261018/clip-01": {
+      "content_fingerprint": "99ebd9064054842156aae527b3ecbf754de5b400bc148473998f7d08b536eea0",
+      "ai_stage": "bilingual_agent_checked_tight_groups_complete_event",
+      "human_review": false,
+      "publishing": "published_public_on_youtube",
+      "tiktok_publishing": "published",
+      "publication_history_key": "6e374edd31cc447d2ff0",
+      "subtitle_languages": [
+        "en",
+        "zh-Hant"
+      ],
+      "experiment": "specific_original_hook_first2s_complete_objective_ending",
+      "notified": true,
+      "youtube_video_id": "lHUpMTnHSxM",
+      "youtube_url": "https://www.youtube.com/shorts/lHUpMTnHSxM",
+      "youtube_playback": "available",
+      "tiktok_video_id": "7697919671382658317",
+      "tiktok_url": "https://www.tiktok.com/@hujohnclip_/video/7697919671382658317",
+      "public_publish_at": "2026-10-18T08:19:08+00:00",
+      "last_verified_at": "2026-10-18T16:23:10.340742+08:00",
+      "upload_state_file": "/Users/jonathanhu/Documents/ChatGPT/剪片/automation/outputs/kai-outlast-we-good-grab-20261018/clip-01/upload-state.json",
+      "analytics_followups": {
+        "youtube": {
+          "48h": "2026-10-20T08:19:08+00:00",
+          "7d": "2026-10-25T08:19:08+00:00",
+          "basis": "native_public_timestamp"
+        },
+        "tiktok": {
+          "48h": "2026-10-20T16:23:10.340742+08:00",
+          "7d": "2026-10-25T16:23:10.340742+08:00",
+          "basis": "conservative_after_first_verified_public_receipt"
+        }
+      }
+    }
+  },
+  "current_preferences_file": "automation/creative-guidelines.md",
+  "last_updated_at": "2026-10-18T21:31:26.836293+08:00",
+  "latest_user_change": "2026-10-17: Bilibili now exclusively Korean K-pop variety serials, simplified Chinese only, 20min source per episode, daily07/12/17/21 Hong Kong. Stop all Bilibili livestream uploads/backfills. YouTube/TikTok09/16 unchanged.",
+  "current_workflow_file": "automation/workflow.md",
+  "publication_authorization": {
+    "date": "2026-10-15",
+    "mode": "direct_public",
+    "platforms": [
+      "youtube",
+      "tiktok"
+    ],
+    "requires_per_clip_user_approval": false,
+    "bilibili_authorized_on": "2026-10-17",
+    "latest_tool_decision_on": "2026-10-17",
+    "evidence_file": "automation/workflow.md",
+    "scope": "livestream_highlights_only"
+  },
+  "platform_connections": {
+    "checked_on": "2026-10-17",
+    "youtube": "social_auto_upload_public_verified",
+    "tiktok": "metricool_public_verified",
+    "douyin": "deferred_by_user",
+    "tiktok_handle": "hujohnclip_",
+    "bilibili": "social_auto_upload_public_verified"
+  },
+  "tiktok_backfill_manifest": "automation/tiktok-backfill.json",
+  "runs": {
+    "2026-10-15-0900": {
+      "id": "2026-10-15-0900",
+      "started_at": "2026-10-15T09:06:56.679+08:00",
+      "stage": "complete_with_youtube_processing",
+      "analytics_snapshot": "automation/analytics/2026-10-15-0900-snapshot.json",
+      "experiment": "Specific event within 1–3 seconds, original audio preserved.",
+      "sources": [
+        "l8MO4SLaLU8",
+        "tsyYZd8oXs4",
+        "ASIwH0eqnY8"
+      ],
+      "discarded": [
+        {
+          "source": "tsyYZd8oXs4",
+          "marker": 986,
+          "reason": "Most-liked timestamp is microphone level testing; no complete payoff, ordinary setup."
+        }
+      ],
+      "submitted_platforms": [
+        "youtube",
+        "tiktok"
+      ],
+      "selected_clip": "/Users/jonathanhu/Documents/ChatGPT/剪片/automation/outputs/ce135117684c50e8/clip-01",
+      "selected_event": "speed-eze-fc-stoppage-time-5-4-winner",
+      "metricool_post_id": 396414897,
+      "metricool_post_uuid": "3781569229606896096",
+      "finished_at": "2026-10-15T09:23:07.996660+08:00",
+      "notification_sent": true,
+      "links": {
+        "youtube": "https://www.youtube.com/shorts/UHzMCcDkIho",
+        "tiktok": "https://www.tiktok.com/@hujohnclip_/video/7696698273263815950"
+      },
+      "result": "One 39-second new bilingual event publicly submitted and PUBLISHED on both platforms; YouTube public visibility confirmed, playback processing. No repeats, no paid calls."
+    },
+    "2026-10-15-1600": {
+      "id": "2026-10-15-1600",
+      "started_at": "2026-10-15T16:01:37.759+08:00",
+      "stage": "complete",
+      "submitted_platforms": [
+        "youtube",
+        "tiktok"
+      ],
+      "candidates": [
+        {
+          "source": "MBod0tK46Js",
+          "marker_range": [
+            4080,
+            4125
+          ],
+          "accounts": 30,
+          "whole_comment_likes": 388
+        },
+        {
+          "source": "xorMK89ttdg",
+          "marker": 25685,
+          "accounts": 1,
+          "whole_comment_likes": 2
+        }
+      ],
+      "discarded": [
+        {
+          "source": "xorMK89ttdg",
+          "marker": 25685,
+          "reason": "Inspected 80 seconds. Ongoing League match with extended team-balance/captain argument, only one timestamp account and no short resolved event. Not selected."
+        }
+      ],
+      "selected_clip": "/Users/jonathanhu/Documents/ChatGPT/剪片/automation/outputs/cc03184bd196ed33/clip-01",
+      "selected_event": "speed-kvara-santai-language-question",
+      "metricool_post_id": 396605788,
+      "metricool_post_uuid": "8772292309331364155",
+      "finished_at": "2026-10-15T16:23:23.468982+08:00",
+      "notification_sent": true,
+      "links": {
+        "youtube": "https://www.youtube.com/shorts/WNZ5rWmdcuY",
+        "tiktok": "https://www.tiktok.com/@hujohnclip_/video/7696806158949977357"
+      },
+      "analytics_snapshot": "automation/analytics/2026-10-15-1600-snapshot.json",
+      "result": "One new 58-second bilingual event posted once to each platform. Both PUBLISHED receipts saved, YouTube public playable formats verified. Unconfirmed speech marked rather than invented. No paid calls."
+    },
+    "2026-10-16-0900": {
+      "id": "2026-10-16-0900",
+      "stage": "skipped_production_existing_schedule_verified_published",
+      "reason": "User requested skip original morning clipping run; approved Kai Outlast clip scheduled separately at same time. Do not backfill this run.",
+      "replacement_clip": "automation/outputs/kai-outlast-style-approved-20261015/clip-01",
+      "scheduled_at": "2026-10-16T09:00:00+08:00",
+      "replacement_metricool_post_id": 397306773,
+      "started_at": "2026-10-16T08:59:12.334289+08:00",
+      "skip_reason": "Explicit user one-time skip. Verify only existing approved Kai Outlast 09:00 schedule, never recreate or compensate in afternoon.",
+      "new_sources_selected": 0,
+      "new_renders": 0,
+      "new_external_submissions": 0,
+      "no_catchup": true,
+      "metricool_post_id": 397306773,
+      "metricool_post_uuid": "2481052310770241210",
+      "last_verified_at": "2026-10-16T09:04:19.583576+08:00",
+      "providers_status": {
+        "youtube": "PUBLISHED",
+        "tiktok": "PUBLISHED"
+      },
+      "next_regular_run": "2026-10-16T16:00:00+08:00",
+      "finished_at": "2026-10-16T09:04:19.583576+08:00",
+      "links": {
+        "youtube": "https://www.youtube.com/shorts/MxOYeZ04RHE",
+        "tiktok": "https://www.tiktok.com/@hujohnclip_/video/7697064784277015822"
+      },
+      "notification_sent": true,
+      "result": "Explicit one-time production skip honored: no selection, rendering, new post or afternoon catch-up. Existing approved Kai Outlast 09:00 schedule verified PUBLISHED on both platforms. Video SHA unchanged."
+    },
+    "2026-10-16-1600": {
+      "id": "2026-10-16-1600",
+      "started_at": "2026-10-16T16:05:46.908374+08:00",
+      "stage": "complete_youtube_tiktok_bilibili_blocked",
+      "analytics_snapshot": "automation/analytics/2026-10-16-1600-snapshot.json",
+      "not_catchup": true,
+      "tool_plan": "Metricool this new clip; trial counter 1. Bilibili upload gate remains blocked, do not bypass.",
+      "selected_clip": "/Users/jonathanhu/Documents/ChatGPT/剪片/automation/outputs/speed-palmer-no-more-clips-20261016/clip-01",
+      "selected_event": "speed-palmer-no-more-clips-controller-reaction-3-9",
+      "source_id": "L6S9Vb3RLy4",
+      "new_clip_count": 1,
+      "publication_history_key": "512249158958c7458dab",
+      "planned_publish_at": "2026-10-16T16:24:00+08:00",
+      "metricool_post_id": 397521893,
+      "metricool_post_uuid": "-1080821142823285353",
+      "submitted_platforms": [
+        "youtube",
+        "tiktok"
+      ],
+      "pending_platforms": [],
+      "discarded": [
+        {
+          "source": "uJtaBkIAvGs",
+          "reason": "Latest completed stream returned13 comments, no valid timestamp comments."
+        },
+        {
+          "source": "Od9g7XfjiHg",
+          "reason": "Latest completed stream90 comments,6 timestamp markers with at most1 viewer each; stronger new Speed event selected."
+        },
+        {
+          "source": "L6S9Vb3RLy4",
+          "marker_range": [
+            5738,
+            5743
+          ],
+          "reason": "Higher whole-comment likes67 but only2 accounts; transcript indicates repeated post-loss chat complaint rather than stronger complete event."
+        }
+      ],
+      "selected_audience_signal": {
+        "independent_viewers": 4,
+        "comments": 4,
+        "whole_comment_likes": 30,
+        "allocated_comment_likes": 25.33,
+        "marker_range": [
+          5595,
+          5600
+        ]
+      },
+      "finished_at": "2026-10-16T16:26:36.150343+08:00",
+      "links": {
+        "youtube": "https://www.youtube.com/shorts/ZD5k6LKdyWw",
+        "tiktok": "https://www.tiktok.com/@hujohnclip_/video/7697178298182389006"
+      },
+      "notification_sent": true,
+      "result": "One new22.26s bilingual approved-style event publicly posted once to each connected platform. Both PUBLISHED receipts saved, public YouTube playback verified. Bilibili blocked before submission by existing upload gate; no bypass. Morning skip not compensated. No paid calls.",
+      "bilibili_followup": {
+        "status": "published",
+        "verified_at": "2026-10-17T09:08:16.414389+08:00",
+        "id": "BV1gcJ86XEyU"
+      }
+    },
+    "manual-20261017-three-platform": {
+      "id": "manual-20261017-three-platform",
+      "trigger": "User explicitly requested a new clip now, same-batch three-platform publication.",
+      "stage": "complete_all_three_published",
+      "selected_clip": "/Users/jonathanhu/Documents/ChatGPT/剪片/automation/outputs/kai-narrow-car-reveal-20261017/clip-01",
+      "source_id": "Od9g7XfjiHg",
+      "selected_event": "kai-new-narrow-car-reveal-no-emergency-brake",
+      "publication_history_key": "d8296bd3dde16dcc69c8",
+      "tools": {
+        "youtube": "social-auto-upload",
+        "tiktok": "metricool",
+        "bilibili": "social-auto-upload"
+      },
+      "analytics_snapshot": "automation/analytics/manual-20261017-three-platform.json",
+      "scheduled_jobs_unchanged": true,
+      "submitted_platforms": [
+        "youtube",
+        "tiktok",
+        "bilibili"
+      ],
+      "notification_sent": true,
+      "finished_at": "2026-10-16T17:43:29.867883+00:00",
+      "links": {
+        "youtube": "https://www.youtube.com/shorts/0Ay5K-hYuQY",
+        "tiktok": "https://www.tiktok.com/@hujohnclip_/video/7697322230396488974",
+        "bilibili": "https://www.bilibili.com/video/BV1pBJb6BE8H"
+      },
+      "result": "One wholly new31.24s bilingual Kai car reveal, no historical event reuse, published once on each of YouTube/TikTok/Bilibili. TikTok via Metricool; YouTube and Bilibili via social-auto-upload. YouTube public playable formats verified, Bilibili archive0+public page200+expected UID verified, TikTok final providerPUBLISHED+platform video ID+publicUrl verified. No paid calls."
+    },
+    "2026-10-17-0900": {
+      "id": "2026-10-17-0900",
+      "started_at": "2026-10-17T09:07:15.339881+08:00",
+      "stage": "complete_all_three_published",
+      "analytics_snapshot": "automation/analytics/2026-10-17-0900-snapshot.json",
+      "tools": {
+        "youtube": "social-auto-upload",
+        "tiktok": "metricool",
+        "bilibili": "social-auto-upload"
+      },
+      "unrelated_manual_run": "manual-20261017-three-platform completed; do not reuse car reveal.",
+      "candidate_events": [
+        {
+          "source": "Od9g7XfjiHg",
+          "event": "bike-test-tipover-brake-payment",
+          "context": [
+            13790,
+            13955
+          ],
+          "marker": 13860,
+          "accounts": 1,
+          "whole_comment_likes": 0,
+          "status": "complete_event_visually_confirmed"
+        },
+        {
+          "source": "L6S9Vb3RLy4",
+          "marker_range": [
+            2780,
+            2802
+          ],
+          "accounts": 4,
+          "whole_comment_likes": 90,
+          "allocated_comment_likes": 32.67,
+          "status": "context_download_slow_pending_visual_check"
+        }
+      ],
+      "selected_clip": "/Users/jonathanhu/Documents/ChatGPT/剪片/automation/outputs/kai-bike-brake-bill-20261017/clip-01",
+      "selected_event": "kai-bike-test-tipover-brake-lever-payment",
+      "source_id": "Od9g7XfjiHg",
+      "selected_audience_signal": {
+        "marker": 13860,
+        "independent_viewers": 1,
+        "comments": 1,
+        "whole_comment_likes": 0,
+        "allocated_comment_likes": 0,
+        "note": "Weak comment signal. Selected only after wider165s context revealed a complete visible mishap and resolved conversation."
+      },
+      "discarded": [
+        {
+          "source": "L6S9Vb3RLy4",
+          "marker_range": [
+            5580,
+            5617
+          ],
+          "reason": "Most-supported current cluster is the already published controller/loss event. Blocked by history; never reuse."
+        },
+        {
+          "source": "Od9g7XfjiHg",
+          "marker_range": [
+            1676,
+            1677
+          ],
+          "reason": "Already published car reveal in manual batch; do not reuse."
+        },
+        {
+          "source": "Od9g7XfjiHg",
+          "marker": 6308,
+          "reason": "Transcript shows ordinary athletics/rings argument. Weak1-account signal and no physical event; choose verified bike mishap."
+        },
+        {
+          "source": "Od9g7XfjiHg",
+          "marker": 12400,
+          "reason": "Transcript shows food review/catch chatter, weaker complete event than verified bike mishap."
+        },
+        {
+          "source": "L6S9Vb3RLy4",
+          "marker_range": [
+            2780,
+            2802
+          ],
+          "reason": "Inspected full90s sampled every2s. Goal/replay/pause with extended disbelief; precise shot technique not confirmed in samples. Defer for more targeted review; no technique claim or publication."
+        },
+        {
+          "source": "uJtaBkIAvGs",
+          "reason": "Latest completed stream only35 returned comments,3 single-account zero-like markers. Current live day2 excluded until ended."
+        }
+      ],
+      "publication_history_key": "39e1726e9906e4cce86b",
+      "submitted_platforms": [
+        "youtube",
+        "bilibili",
+        "tiktok"
+      ],
+      "planned_tiktok_publish_at": "2026-10-17T09:26:00+08:00",
+      "metricool_post_id": 398249725,
+      "metricool_post_uuid": "-3930728632331451384",
+      "finished_at": "2026-10-17T09:28:45.641104+08:00",
+      "links": {
+        "youtube": "https://www.youtube.com/shorts/6yTB7uV0yQU",
+        "tiktok": "https://www.tiktok.com/@hujohnclip_/video/7697441979944242445",
+        "bilibili": "https://www.bilibili.com/video/BV16SJY62EYN"
+      },
+      "notification_sent": true,
+      "result": "One wholly new30.6s bilingual bike mishap with complete repair/payment aftermath, published once to each of three platforms. YT public playback, Bilibili state0+owner+public page200, TikTok final PUBLISHED+real ID verified. No old event reused; no old Kai denied upload attempted. No paid calls or additional subscription.",
+      "analytics_followups": {
+        "youtube": {
+          "48h": "2026-10-19T09:21:59+08:00",
+          "7d": "2026-10-24T09:21:59+08:00"
+        },
+        "tiktok": {
+          "48h": "2026-10-19T09:26:00+08:00",
+          "7d": "2026-10-24T09:26:00+08:00"
+        },
+        "bilibili": {
+          "48h": "2026-10-19T09:23:09+08:00",
+          "7d": "2026-10-24T09:23:09+08:00"
+        }
+      }
+    },
+    "2026-10-17-1600": {
+      "id": "2026-10-17-1600",
+      "started_at": "2026-10-17T15:59:56.422+08:00",
+      "stage": "complete_youtube_tiktok_black_revision_published",
+      "submitted_platforms": [
+        "youtube",
+        "tiktok"
+      ],
+      "publish_platforms": [
+        "youtube",
+        "tiktok"
+      ],
+      "bilibili_action": "excluded_by_latest_platform_split_no_upload_no_backfill",
+      "source_id": "L6S9Vb3RLy4",
+      "selected_event": "speed-cole-trick-goal-pause-and-lock-in",
+      "selected_clip": "/Users/jonathanhu/Documents/ChatGPT/剪片/automation/outputs/speed-cole-pause-goal-20261017/clip-01",
+      "analytics_snapshot": "automation/analytics/2026-10-17-1600-snapshot.json",
+      "notification_sent": true,
+      "selected_sha256": "9542804d4ddec803ca53580b6e3edfacf2a9c3d1aa7e622218066907fd765bba",
+      "publication_history_key": "13bcbb59f794e82e0dde",
+      "new_clip_count": 1,
+      "technical_pass": true,
+      "subjective_audio_pass": null,
+      "new_external_submissions": 2,
+      "finished_production_at": "2026-10-17T16:08:38.883406+08:00",
+      "result": "User-requested black outer bands, kinetic English captions and smaller Traditional Chinese rendered and published. Original YouTube version unlisted; same TikTok post UUID updated before publication. No Bilibili action. No paid calls; subjective listening not claimed.",
+      "pending_action": null,
+      "same_condition_notification": "pending_new_audio_mix_real_listen_6953f6e9",
+      "pending_audio_question_sent_at": "2026-10-17T16:09:08.618849+08:00",
+      "notification_fingerprint": "new_mix_listen_required_6953f6e9",
+      "finished_at": "2026-10-17T09:07:14.766091+00:00",
+      "active_revision": "/Users/jonathanhu/Documents/ChatGPT/剪片/automation/outputs/speed-cole-pause-goal-20261017/clip-01/revision-black-kinetic-v2",
+      "original_unlisted_youtube_id": "Xr17zjSMc_M",
+      "youtube_video_id": "0IfYhNT2Z_Y",
+      "youtube_url": "https://www.youtube.com/shorts/0IfYhNT2Z_Y",
+      "metricool_post_id": 398395686,
+      "metricool_post_uuid": "-439637288725622926",
+      "user_resume_authorization": "User instructed completing pending upload after disclosed subjective listening limitation; no subjective or human listening claimed.",
+      "updated_at": "2026-10-17T09:06:10.152053+00:00",
+      "links": {
+        "youtube": "https://www.youtube.com/shorts/0IfYhNT2Z_Y",
+        "tiktok": "https://www.tiktok.com/@hujohnclip_/video/7697560108900879630"
+      }
+    },
+    "2026-10-18-0900": {
+      "id": "2026-10-18-0900",
+      "started_at": "2026-10-18T09:00:31.035+08:00",
+      "stage": "complete_youtube_tiktok_public",
+      "publish_platforms": [
+        "youtube",
+        "tiktok"
+      ],
+      "submitted_platforms": [
+        "youtube",
+        "tiktok"
+      ],
+      "bilibili_action": "excluded_no_upload_no_backfill_no_variety",
+      "previous_run_verified": "13bcbb59f794e82e0dde is published YT0IfYhNT2Z_Y and TT7697560108900879630; do not reuse.",
+      "analytics_snapshot": "automation/analytics/2026-10-18-0900-snapshot.json",
+      "experiment": "tight_bilingual_glyph_spacing_shared_animation",
+      "candidate_sources": [
+        "0FUhvkc5zvk",
+        "tsyYZd8oXs4"
+      ],
+      "notification_sent": true,
+      "selected_clip": "/Users/jonathanhu/Documents/ChatGPT/剪片/automation/outputs/jynxzi-real-player-question-20261018/clip-01",
+      "selected_event": "jynxzi-fortnite-real-player-eliminated-ai-question",
+      "source_id": "0FUhvkc5zvk",
+      "selected_sha256": "8013d9e0f1d2947e13cc09233382a9c38f44160d930090436ae209b3c8ed6d9c",
+      "publication_history_key": "c07cf883386c7ba17d4d",
+      "new_clip_count": 1,
+      "technical_pass": true,
+      "subjective_audio_pass": null,
+      "selected_audience_signal": {
+        "returned": 45,
+        "sample_cap": 500,
+        "marker": 2009,
+        "independent_viewers": 1,
+        "whole_comment_likes": 10,
+        "allocated_likes": 10
+      },
+      "dedup_pass": true,
+      "caption_experiment_actually_applied": true,
+      "metricool_post_id": 398857998,
+      "metricool_post_uuid": "-8839883762920109091",
+      "planned_tiktok_publish_at": "2026-10-18T09:14:00+08:00",
+      "links": {
+        "youtube": "https://www.youtube.com/shorts/rpTJRJ8uRZI",
+        "tiktok": "https://www.tiktok.com/@hujohnclip_/video/7697809979524304142"
+      },
+      "finished_at": "2026-10-18T09:16:27.539603+08:00",
+      "notification_fingerprint": "8013d9e0f1d2947e13cc09233382a9c38f44160d930090436ae209b3c8ed6d9c|rpTJRJ8uRZI|7697809979524304142",
+      "new_external_submissions": 2,
+      "analytics_followups": {
+        "youtube": {
+          "48h": "2026-10-20T01:13:02+00:00",
+          "7d": "2026-10-25T01:13:02+00:00",
+          "basis": "native_public_timestamp"
+        },
+        "tiktok": {
+          "48h": "2026-10-20T09:16:27.539603+08:00",
+          "7d": "2026-10-25T09:16:27.539603+08:00",
+          "basis": "conservative_after_first_verified_public_receipt"
+        }
+      },
+      "result": "New26.91s Jynxzi event rendered, original-source chronology and AI uncertainty preserved, black layout with tight bilingual glyph groups,4 original SFX. Both platforms publicly verified; no Bilibili/variety action, no repeated events,0paid credits. Actual subjective audio listening remains unperformed and unclaimed."
+    },
+    "2026-10-18-1600": {
+      "id": "2026-10-18-1600",
+      "started_at": "2026-10-18T16:03:02.548+08:00",
+      "stage": "complete_youtube_tiktok_public",
+      "publish_platforms": [
+        "youtube",
+        "tiktok"
+      ],
+      "submitted_platforms": [
+        "youtube",
+        "tiktok"
+      ],
+      "bilibili_action": "excluded_no_upload_no_backfill_no_other_workflow",
+      "analytics_snapshot": "automation/analytics/2026-10-18-1600-snapshot.json",
+      "notification_sent": true,
+      "selected_clip": "/Users/jonathanhu/Documents/ChatGPT/剪片/automation/outputs/kai-outlast-we-good-grab-20261018/clip-01",
+      "selected_event": "kai-outlast-we-good-wheelchair-grab-security-room",
+      "source_id": "tsyYZd8oXs4",
+      "selected_sha256": "99ebd9064054842156aae527b3ecbf754de5b400bc148473998f7d08b536eea0",
+      "publication_history_key": "6e374edd31cc447d2ff0",
+      "new_clip_count": 1,
+      "technical_pass": true,
+      "subjective_audio_pass": null,
+      "experiment": "specific_original_hook_first2s_complete_objective_ending",
+      "selected_audience_signal": {
+        "sample_cap": 500,
+        "returned": 151,
+        "marker": 2700,
+        "independent_viewers": 1,
+        "whole_comment_likes": 3,
+        "allocated_likes": 0.75
+      },
+      "discarded": [
+        {
+          "source": "4_PNyPkHJ1Y",
+          "marker": 5522,
+          "reason": "Most recent completed Day3 weak1account/2likes; HTTPS format unavailable and fallback failed invalid FFmpeg input. No usable context, no content assertion."
+        },
+        {
+          "source": "L6S9Vb3RLy4",
+          "markers": [
+            5580,
+            5490,
+            2780
+          ],
+          "reason": "Old controller/loss and goal/pause events, history-blocked."
+        },
+        {
+          "source": "Od9g7XfjiHg",
+          "reason": "Strongest car/bike events used; VOD duration changed, old timestamp mapping not assumed."
+        }
+      ],
+      "metricool_post_id": 398989583,
+      "metricool_post_uuid": "3049006309258316326",
+      "planned_tiktok_publish_at": "2026-10-18T16:20:00+08:00",
+      "links": {
+        "youtube": "https://www.youtube.com/shorts/lHUpMTnHSxM",
+        "tiktok": "https://www.tiktok.com/@hujohnclip_/video/7697919671382658317"
+      },
+      "new_external_submissions": 2,
+      "analytics_followups": {
+        "youtube": {
+          "48h": "2026-10-20T08:19:08+00:00",
+          "7d": "2026-10-25T08:19:08+00:00",
+          "basis": "native_public_timestamp"
+        },
+        "tiktok": {
+          "48h": "2026-10-20T16:23:10.340742+08:00",
+          "7d": "2026-10-25T16:23:10.340742+08:00",
+          "basis": "conservative_after_first_verified_public_receipt"
+        }
+      },
+      "publication_finished_at": "2026-10-18T16:23:10.340742+08:00",
+      "additional_48h_observation": "/Users/jonathanhu/Documents/ChatGPT/剪片/automation/analytics/2026-10-18-controller-48h-snapshot.json",
+      "finished_at": "2026-10-18T16:26:47.085760+08:00",
+      "notification_fingerprint": "99ebd9064054842156aae527b3ecbf754de5b400bc148473998f7d08b536eea0|lHUpMTnHSxM|7697919671382658317",
+      "result_summary": {
+        "new_event_count": 1,
+        "duration_seconds": 34.366667,
+        "youtube": "public_verified",
+        "tiktok": "public_verified",
+        "credits_used": 0,
+        "bilibili_submissions": 0,
+        "reused_events": 0,
+        "subjective_audio_listening": "unperformed_disclosed",
+        "controller_48h_followup": "captured_at_actual48.0298h",
+        "judgment": "observing_watch_retention_unknown"
+      }
+    }
+  },
+  "latest_run": "2026-10-17-1600",
+  "latest_style_requirements": {
+    "updated_on": "2026-10-18",
+    "effective_from": "next_new_clip_and_all_subsequent_clips",
+    "layout_guidelines_file": "automation/layout-style.md",
+    "audio_guidelines_file": "automation/audio-style.md",
+    "status": "next_clip_pending_top_bilingual_header_tight_to_content",
+    "overrides": "Prior white bands, black plain text, weak105% caption animation. Korean variety remains full16:9 in-picture Simplified Chinese.",
+    "layout_selection": "Default single panel; allow synchronized event and enlarged streamer reaction panels for content such as FIFA controller smash or Kai jump scare.",
+    "outer_background": "black",
+    "english_caption_animation": "pop, bounce, tilt, keyword colors",
+    "chinese_caption_size": "36px, smaller than English",
+    "updated_at": "2026-10-18T21:31:26.836293+08:00",
+    "bilingual_spacing": "Chinese moved up,6–10px visible gap under final English line; follow animated English bounds; retain black background, exaggerated effects and smaller Chinese.",
+    "already_published_clips": "unchanged",
+    "top_text_placement": {
+      "effective_from": "next_new_clip_and_all_subsequent_clips",
+      "scope": [
+        "youtube_shorts",
+        "tiktok"
+      ],
+      "elements": [
+        "English topic/title/premise",
+        "Traditional Chinese topic/title/premise",
+        "top introduction"
+      ],
+      "anchor": "bottom of visible bilingual header group just above actual content rectangle top; combined content top for split screen",
+      "gap_px_at_1080x1920": [
+        8,
+        16
+      ],
+      "english_above_chinese": true,
+      "group_direction": "grow upward from bottom anchor; do not center group in top band",
+      "avoid_fixed_y": [
+        160,
+        275
+      ],
+      "when_content_top_is_456": "visible group bottom y=440..448",
+      "platform_overlay_check": [
+        "YouTube Shorts top and right UI",
+        "TikTok top and right UI"
+      ],
+      "platform_safe_area": "Verify against available actual previews; no universal safe-area guarantee",
+      "verify_in_actual_export": true,
+      "review_evidence": [
+        "visible_header_bounds",
+        "content_rectangle",
+        "actual_header_to_content_gap_px",
+        "overlay_check_method_and_limits"
+      ],
+      "already_published_clips": "preserve",
+      "renderer_status": "required_on_next_render; existing published renderer/output not changed"
+    }
+  },
+  "bilibili_variety_workflow": "automation/variety-workflow.md",
+  "bilibili_variety_authorization": {
+    "date": "2026-10-17",
+    "mode": "direct_agent",
+    "requires_per_episode_user_approval": false,
+    "platform": "bilibili",
+    "workflow": "automation/variety-workflow.md",
+    "livestream_publication_revoked": true
+  },
+  "bilibili_variety_first_episode": {
+    "source_video_id": "XHIqdEfCi4s",
+    "episode": 1,
+    "bvid": "BV1mdJe6hEDh",
+    "url": "https://www.bilibili.com/video/BV1mdJe6hEDh",
+    "state": "published",
+    "public_verified": true,
+    "video_sha256": "795988cc5e10aba7b107c3eabe86435aa9528ec2f5d41f58360c39645e6de5e7",
+    "duration_seconds": 1203.688,
+    "layout": "1920x1080 original16:9, in-picture simplified Chinese subtitles, no added blue bands",
+    "watermark": "burned-in centre hujohnclip_ at35% opacity",
+    "next_episode": 2,
+    "not_a_livestream_highlight": true,
+    "download_disabled_verified": false,
+    "last_verified_at": "2026-10-17T08:52:15.292872+00:00"
+  },
+  "bilibili_variety_branding": {
+    "version": "2026-10-17-v2",
+    "effective_from": "XHIqdEfCi4s ep2 onward",
+    "workflow": "automation/variety-workflow.md",
+    "renderer": "automation/variety/render_episode.py",
+    "quality": "automation/variety/assets/branding-quality.json",
+    "user_avatar": "automation/variety/assets/avatar-hujohnclip.jpg",
+    "username": "hujohnclip_",
+    "corner_logo_blur_required": true,
+    "cta_source": "https://www.youtube.com/watch?v=cBL8ty9uaNU",
+    "copyright_claim": "blur does not establish license; retain source credit"
+  },
+  "bilibili_variety_collection_policy": {
+    "required": true,
+    "state_file": "automation/variety/collection-state.json",
+    "current_status": "blocked_by_platform_eligibility",
+    "message": "加入合集需权益中心Lv2；按每轮发布前复查，开放后统一归入同一合集并验证顺序。"
+  },
+  "bilibili_variety_latest_episode": {
+    "episode": 3,
+    "source_video_id": "XHIqdEfCi4s",
+    "state": "rejected",
+    "bvid": "BV1aiJz6SEXJ",
+    "url": "https://www.bilibili.com/video/BV1aiJz6SEXJ",
+    "archive_state": -2,
+    "archive_state_desc": "退回仅自见",
+    "public_verified": false,
+    "submission_verified": true,
+    "schedule_verified": false,
+    "publication_mode": "immediate_revision",
+    "video_sha256": "29a23cceceb98b336c7b95c284f973e0adcef4017c9048fe7b9aceb6ac3ae634",
+    "duration_seconds": 554.706667,
+    "new_cid": 42834136039,
+    "previous_cid": 42831643700,
+    "replacement_of_same_archive": true,
+    "new_archives_created": 0,
+    "updated_at": "2026-10-18T01:49:33.412835+00:00",
+    "receipt_file": "automation/variety/XHIqdEfCi4s/ep03/revision-muted-no-radio-star/replacement-state.json",
+    "rights": "User has not supplied authorization; no license asserted.",
+    "other_platform_actions": false,
+    "platform_duration_seconds_current_field": 1206,
+    "platform_revision_duration_verified": true,
+    "transcode_complete_verified_ui": true,
+    "proof_file": "automation/variety/XHIqdEfCi4s/ep03/revision-muted-no-radio-star/bilibili-replacement-review-progress.png",
+    "rejection_reason": "版权原因，该视频不予审核通过，建议增加创作程度",
+    "violation_time": "P1(00:00:00-00:09:06)",
+    "platform_duration_seconds": 555,
+    "verified_at": "2026-10-18T02:24:55.581189+00:00",
+    "no_automatic_reupload": true
+  },
+  "bilibili_variety_runs": {
+    "2026-10-17-1700": {
+      "episode": 2,
+      "source_video_id": "XHIqdEfCi4s",
+      "state": "scheduled",
+      "bvid": "BV1XNJe6iE1E",
+      "url": "https://www.bilibili.com/video/BV1XNJe6iE1E",
+      "scheduled_publication": "2026-10-17T17:00:00+08:00",
+      "platform_dtime": 1792227600,
+      "schedule_verified": true,
+      "public_verified": false,
+      "archive_state_desc": "审核中",
+      "video_sha256": "d824bbf84b07646dbd92daed5d9af26abb7ec648b8ffdfce64e071ed8996f1fe",
+      "duration_seconds": 1207.773333,
+      "branding_version": "2026-10-17-v2",
+      "download_disabled_verified": false,
+      "collection_membership": "pending_feature_availability",
+      "next_episode": 3,
+      "updated_at": "2026-10-17T08:52:15.292872+00:00",
+      "new_uploads": 1,
+      "status": "platform_schedule_accepted_awaiting_review",
+      "receipt_file": "automation/variety/XHIqdEfCi4s/ep02/bilibili-upload-state.json",
+      "proof_file": "automation/variety/XHIqdEfCi4s/ep02/bilibili-submission-proof.png"
+    },
+    "2026-10-17-2100": {
+      "episode": 3,
+      "source_video_id": "XHIqdEfCi4s",
+      "state": "rejected_daily_submission_limit",
+      "bvid": null,
+      "url": null,
+      "requested_publication": "2026-10-17T21:00:00+08:00",
+      "schedule_verified": false,
+      "public_verified": false,
+      "rejection_code": 21125,
+      "reason": "非正式会员单日只能投递五个稿件，赶紧去答题转正吧",
+      "matching_archives": 0,
+      "new_archives_created": 0,
+      "upload_attempts": 1,
+      "video_sha256": "40ac2bdd31fc5f3d3a9d86a4261c20cb1f191e7a5749805518683cf3458c3291",
+      "duration_seconds": 1205.014667,
+      "branding_version": "2026-10-17-v2",
+      "download_disabled_verified": false,
+      "collection_membership": "pending_feature_availability",
+      "next_episode": 3,
+      "next_normal_slot": "2026-10-18T07:00:00+08:00",
+      "next_slot_requires_fresh_preflight": true,
+      "updated_at": "2026-10-17T12:26:07.167400+00:00",
+      "receipt_file": "automation/variety/XHIqdEfCi4s/ep03/bilibili-upload-state.json",
+      "no_youtube_or_tiktok_actions": true,
+      "manager_proof": "automation/variety/XHIqdEfCi4s/ep03/bilibili-manager-after-rejection.png"
+    },
+    "2026-10-18-0700": {
+      "episode": 3,
+      "source_video_id": "XHIqdEfCi4s",
+      "state": "rejected",
+      "bvid": "BV1aiJz6SEXJ",
+      "url": "https://www.bilibili.com/video/BV1aiJz6SEXJ",
+      "scheduled_publication": "2026-10-18T07:00:00+08:00",
+      "platform_dtime": 1792278000,
+      "timezone": "Asia/Hong_Kong",
+      "schedule_verified": false,
+      "public_verified": false,
+      "archive_state_desc": "退回仅自见",
+      "platform_ui_status": [
+        "转码中",
+        "审核中"
+      ],
+      "video_sha256": "40ac2bdd31fc5f3d3a9d86a4261c20cb1f191e7a5749805518683cf3458c3291",
+      "duration_seconds": 1205.014667,
+      "branding_version": "2026-10-17-v2",
+      "export_reused_without_changes": true,
+      "download_disabled_verified": false,
+      "collection_membership": "pending_feature_availability",
+      "next_episode": 3,
+      "updated_at": "2026-10-18T01:13:26.616481+00:00",
+      "upload_attempts_this_run": 1,
+      "new_archives_created": 1,
+      "status": "returned_for_copyright_only_self_visible",
+      "receipt_file": "automation/variety/XHIqdEfCi4s/ep03/bilibili-upload-state.json",
+      "manager_proof": "automation/variety/XHIqdEfCi4s/ep03/bilibili-manager-scheduled-20261018.png",
+      "previous_rejected_attempt": "automation/variety/XHIqdEfCi4s/ep03/attempts/20261017-2100-rejected-21125",
+      "no_youtube_or_tiktok_actions": true,
+      "rejection_reason": "版权原因，该视频不予审核通过，建议增加创作程度",
+      "historical_schedule_acceptance_verified": true
+    },
+    "2026-10-18-ep3-user-requested-revision": {
+      "episode": 3,
+      "source_video_id": "XHIqdEfCi4s",
+      "state": "rejected",
+      "bvid": "BV1aiJz6SEXJ",
+      "url": "https://www.bilibili.com/video/BV1aiJz6SEXJ",
+      "archive_state": -2,
+      "archive_state_desc": "退回仅自见",
+      "public_verified": false,
+      "submission_verified": true,
+      "schedule_verified": false,
+      "publication_mode": "immediate_revision",
+      "video_sha256": "29a23cceceb98b336c7b95c284f973e0adcef4017c9048fe7b9aceb6ac3ae634",
+      "duration_seconds": 554.706667,
+      "new_cid": 42834136039,
+      "previous_cid": 42831643700,
+      "replacement_of_same_archive": true,
+      "new_archives_created": 0,
+      "updated_at": "2026-10-18T01:49:33.412835+00:00",
+      "receipt_file": "automation/variety/XHIqdEfCi4s/ep03/revision-muted-no-radio-star/replacement-state.json",
+      "rights": "User has not supplied authorization; no license asserted.",
+      "other_platform_actions": false,
+      "platform_duration_seconds_current_field": 1206,
+      "platform_revision_duration_verified": true,
+      "transcode_complete_verified_ui": true,
+      "proof_file": "automation/variety/XHIqdEfCi4s/ep03/revision-muted-no-radio-star/bilibili-replacement-review-progress.png",
+      "rejection_reason": "版权原因，该视频不予审核通过，建议增加创作程度",
+      "violation_time": "P1(00:00:00-00:09:06)",
+      "platform_duration_seconds": 555,
+      "verified_at": "2026-10-18T02:24:55.581189+00:00",
+      "no_automatic_reupload": true
+    }
+  },
+  "bilibili_variety_source_hold": {
+    "source_video_id": "XHIqdEfCi4s",
+    "reason": "用户指定删减静音版已再次因版权退回，平台标注保留节目正文00:00:00–00:09:06。保留同一稿件，不再自动重传或继续同来源投稿。",
+    "bvid": "BV1aiJz6SEXJ",
+    "since": "2026-10-18T01:13:26.616481+00:00",
+    "resolve_before_next_upload": true,
+    "user_confirmed_no_authorization": true,
+    "last_updated_at": "2026-10-18T01:19:14.310516+00:00",
+    "current_modified_submission_bvid": "BV1aiJz6SEXJ",
+    "current_modified_submission_state": "rejected",
+    "last_verified_at": "2026-10-18T02:24:55.581189+00:00"
+  },
+  "bilibili_variety_user_confirmed_format": {
+    "confirmed_at": "2026-10-18T01:19:14.310516+00:00",
+    "format": "约20分钟顺序分集，保留原音，仅添加简体中文字幕及画面文字翻译",
+    "original_commentary_requested": false,
+    "rights_status": "user_confirmed_no_authorization",
+    "publication_status": "hold_pending_rights_resolution",
+    "preserve_existing_exports": true,
+    "do_not_reupload_copyright_rejected_episode": true
+  },
+  "bilibili_variety_episode3_local_revision": {
+    "path": "automation/variety/XHIqdEfCi4s/ep03/revision-muted-no-radio-star",
+    "state": "rejected",
+    "requested_at": "2026-10-18T01:38:39.642204+00:00",
+    "changes": [
+      "两段演唱静音并加简体提示",
+      "删除本集广播明星片段并标示跳过"
+    ],
+    "original_bvid_preserved": "BV1aiJz6SEXJ",
+    "automatic_upload_authorized": false,
+    "source_rights_hold_unchanged": true,
+    "completed_at": "2026-10-18T01:42:54.545614+00:00",
+    "video_sha256": "29a23cceceb98b336c7b95c284f973e0adcef4017c9048fe7b9aceb6ac3ae634",
+    "duration_seconds": 554.706667,
+    "output_file": "automation/variety/XHIqdEfCi4s/ep03/revision-muted-no-radio-star/preview.mp4",
+    "checks_passed": true,
+    "published": false,
+    "user_explicit_reupload_authorization": true,
+    "submitted_at": "2026-10-18T01:48:09.749670+00:00",
+    "bvid": "BV1aiJz6SEXJ",
+    "new_cid": 42834136039,
+    "transcode_complete_verified_ui": true,
+    "rejection_reason": "版权原因，该视频不予审核通过，建议增加创作程度",
+    "violation_time": "P1(00:00:00-00:09:06)"
+  },
+  "bilibili_variety_episode3_music_append_local": {
+    "path": "automation/variety/XHIqdEfCi4s/ep03/revision-muted-no-radio-star/append-music-11min",
+    "state": "submitted_for_review",
+    "updated_at": "2026-10-18T02:37:25.948916+00:00",
+    "appended_seconds": 660,
+    "screen_text": "一键三连",
+    "background": "black",
+    "music_method": "AI编曲与本地合成；无外部音频生成模型，无采样",
+    "upload_requested_this_turn": true,
+    "automatic_upload_authorized": false,
+    "paid_services_used": false,
+    "video": "automation/variety/XHIqdEfCi4s/ep03/revision-muted-no-radio-star/append-music-11min/ep03-local-11min-music.mp4",
+    "sha256": "7d1245e7e1600342e300f14658174867a081c8b2baa15b13a0666d37379d5723",
+    "duration_seconds": 1214.717,
+    "quality_report": "automation/variety/XHIqdEfCi4s/ep03/revision-muted-no-radio-star/append-music-11min/quality.json",
+    "checked_at": "2026-10-18T02:40:22.690178+00:00",
+    "uploaded": true,
+    "user_explicit_upload_authorization": true,
+    "authorized_at": "2026-10-18T02:42:31.857042+00:00",
+    "published": false,
+    "bvid": "BV1aiJz6SEXJ",
+    "current_cid": 42835250363,
+    "submitted_at": "2026-10-18T02:44:49.006859+00:00",
+    "receipt_file": "/Users/jonathanhu/Documents/ChatGPT/剪片/automation/variety/XHIqdEfCi4s/ep03/revision-muted-no-radio-star/append-music-11min/replacement-state.json"
+  },
+  "bilibili_variety_episode3_music_new_video": {
+    "state": "rejected",
+    "started_at": "2026-10-18T02:55:31.823961+00:00",
+    "tool": "social-auto-upload",
+    "publication_history_key": "6033d86c9d0fa9028240",
+    "video_sha256": "7d1245e7e1600342e300f14658174867a081c8b2baa15b13a0666d37379d5723",
+    "current_video_file": "/Users/jonathanhu/Documents/ChatGPT/剪片/automation/variety/XHIqdEfCi4s/ep03/revision-muted-no-radio-star/append-music-11min/ep03-local-11min-music.mp4",
+    "duration_seconds": 1214.717,
+    "publication_mode": "immediate_new_archive",
+    "scheduled_publication": null,
+    "expected_dtime": null,
+    "target_uid": "3632309030881791",
+    "previous_bvid_preserved": "BV1aiJz6SEXJ",
+    "new_archive_requested": true,
+    "user_authorization": "用户明确要求：发布成一个新的视频，不要重新投稿；新建独立BVID，不再更换原稿。",
+    "user_explicit_duplicate_source_authorization": true,
+    "rights": "user_confirmed_no_authorization",
+    "published_verified": false,
+    "submission_verified": true,
+    "schedule_verified": false,
+    "no_automatic_reupload": true,
+    "cli_returncode": 0,
+    "response_at": "2026-10-18T02:55:50.784214+00:00",
+    "raw_receipt": "/Users/jonathanhu/Documents/ChatGPT/剪片/automation/variety/XHIqdEfCi4s/ep03/revision-muted-no-radio-star/append-music-11min/new-video/bilibili-social-auto-upload-receipt.log",
+    "matching_new_archives": 1,
+    "bvid": "BV1C1nT67EZV",
+    "url": "https://www.bilibili.com/video/BV1C1nT67EZV",
+    "aid": 117459654869814,
+    "current_cid": 42835574999,
+    "archive_state": -2,
+    "archive_state_desc": "退回仅自见",
+    "platform_dtime": 0,
+    "archive_duration_seconds": 1215,
+    "public_api_code": 0,
+    "verified_at": "2026-10-18T03:00:27.004669+00:00",
+    "archive_count_before": 6,
+    "archive_count_after": 7,
+    "new_archive_created": true,
+    "uploaded": true,
+    "path": "/Users/jonathanhu/Documents/ChatGPT/剪片/automation/variety/XHIqdEfCi4s/ep03/revision-muted-no-radio-star/append-music-11min/new-video",
+    "platform_duration_seconds": 1215,
+    "platform_revision_duration_verified": true,
+    "public_revision_matches": true,
+    "rejection_reason": "版权原因，该视频不予审核通过，建议增加创作程度",
+    "problem_detail": [
+      {
+        "type": "archive",
+        "reject_reason": "版权原因，该视频不予审核通过，建议增加创作程度",
+        "reject_reason_url": "https://www.bilibili.com/blackboard/help.html#/?qid=370&pid=368",
+        "modify_advise": "您的视频因使用版权内容的原片未通过审核，建议只引用较短片段或通过遮挡画面等方式避免原片使用，同时建议增加具有原创性的解说、点评、创意剪辑等（仅添加背景音乐、字幕或贴纸等不属于有效创作）。如您是版权方或已获授权，请提交材料证明进行申诉。",
+        "problem_description": "禁止发布侵犯著作权人权益的内容，包括但不限于： ①未经著作权人许可，传播、贩卖其已公开或尚未公开的作品； ②冒充著作权人和/或其他相关权益方； ③搬运著作权人禁止转载的内容或搬运站内长期活跃的创作者内容。",
+        "problem_description_title": "关于著作权",
+        "reject_reason_id": 2920402,
+        "picture_data": [],
+        "reject_video_explain": {
+          "title": "版权知识科普",
+          "link": {
+            "web": "https://space.bilibili.com/178362496/lists/2636696?type=season",
+            "app": "https://space.bilibili.com/178362496/lists/2636696?type=season"
+          }
+        },
+        "index": 0,
+        "violation_time": "",
+        "violation_position": ""
+      }
+    ]
+  },
+  "bilibili_variety_last_heartbeat": {
+    "automation_id": "bilibili",
+    "trigger_time": "2026-10-18T02:59:31.295Z",
+    "checked_at": "2026-10-18T03:00:27.004669+00:00",
+    "target_slot": "2026-10-18T12:00:00+08:00",
+    "result": "no_upload_current_source_review_rejected",
+    "uploads_this_run": 0,
+    "episode3_bvid": "BV1C1nT67EZV",
+    "episode3_state": "rejected",
+    "episode3_cid": 42835574999,
+    "episode3_duration_seconds": 1215,
+    "rejection_reasons": [
+      "版权原因，该视频不予审核通过，建议增加创作程度"
+    ],
+    "ep1_ep2_archive_states": [
+      0,
+      0
+    ],
+    "ep4_state": "queued_not_prepared",
+    "ep4_export_available": false,
+    "next_source_started": false,
+    "navigation_updated": false,
+    "reason_navigation_not_updated": "第三集未公开，不向ep2添加未公开下一集链接。",
+    "collection_check_before_upload_not_applicable": "本轮不投稿；最近核实功能仍要求Lv2。",
+    "youtube_tiktok_actions": false,
+    "paid_calls": 0,
+    "raw_archive_receipt": "/Users/jonathanhu/Documents/ChatGPT/剪片/automation/variety/XHIqdEfCi4s/ep03/revision-muted-no-radio-star/append-music-11min/new-video/heartbeat-20261018-1100-archives.json",
+    "raw_public_receipt": "/Users/jonathanhu/Documents/ChatGPT/剪片/automation/variety/XHIqdEfCi4s/ep03/revision-muted-no-radio-star/append-music-11min/new-video/heartbeat-20261018-1100-public.json"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "reviewed_at": "2026-10-18T12:06:39.822698+00:00",
+  "sample_video_sha256": "001b824ac6b804680c469b1cf4ee99219a641926bb40adee6c2d57b76da0fa9b",
+  "cover_sha256": "738a9c30cb98da260e04c6932d28cdbf7169a185aba3068b953d23d3e5d28860",
+  "technical_and_visual_review_pass": true,
+  "user_review_required": true,
+  "user_sample_approved": false,
+  "user_cover_approved": false,
+  "user_title_approved": false,
+  "user_approval_record": null,
+  "ready_to_publish": false,
+  "review_scope": "短样片技术及抽帧检查，不代表用户认可或全片校对。",
+  "source_time_context": "原片发布于2022-08-12；now/today等措辞保留原作者当年的调查语境。"
+}

@@ -1,0 +1,290 @@
+{
+  "target_language": "en",
+  "timezone": "Asia/Hong_Kong",
+  "model": "models/ggml-small.bin",
+  "max_source_minutes": 30,
+  "min_clip_seconds": 30,
+  "max_clip_seconds": 60,
+  "clips_per_source": 3,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "settle_seconds": 60,
+  "monthly_budget_hkd": 500,
+  "paid_calls_enabled": false,
+  "metricool_brand_id": "7402647",
+  "youtube_channel_id": "UCbsxIbg9Y2h7BO1vcB3ZxUQ",
+  "publish_mode": "direct_agent",
+  "selection_strategy": "comment_timestamps",
+  "comment_sample_cap": 500,
+  "voice_engine": "kokoro",
+  "voice": "af_heart",
+  "voice_speed": 1.02,
+  "intro_target_seconds": 3,
+  "subtitle_languages": [
+    "en",
+    "zh-Hant"
+  ],
+  "clips_per_run": 1,
+  "run_times": [
+    "09:00",
+    "16:00"
+  ],
+  "review_recent_count": 5,
+  "source_streamers": [
+    "IShowSpeed",
+    "Kai Cenat",
+    "Jynxzi",
+    "Ray"
+  ],
+  "tiktok_enabled_when_connected": true,
+  "douyin_enabled": false,
+  "workflow_file": "automation/workflow.md",
+  "tiktok_handle": "hujohnclip_",
+  "publish_platforms": [
+    "youtube",
+    "tiktok"
+  ],
+  "youtube_handle": "hujohnclip_",
+  "watermark": {
+    "text": "hujohnclip_",
+    "x": 0.5,
+    "y": 0.5,
+    "opacity": 0.35
+  },
+  "editing_guidelines_file": "automation/editing-style.md",
+  "publishing_tools": {
+    "youtube": "social-auto-upload",
+    "tiktok": "metricool",
+    "bilibili": "social-auto-upload"
+  },
+  "bilibili_enabled_when_logged_in": true,
+  "bilibili_uid": "3632309030881791",
+  "bilibili_handle": "hujohnclip_",
+  "bilibili_connection_state": "social_auto_upload_public_publish_verified",
+  "bilibili_browser_preference": "iab",
+  "tiktok_social_auto_upload_enabled": false,
+  "audio_guidelines_file": "automation/audio-style.md",
+  "audio_style_effective_from": "next_new_clip",
+  "audio_style_previous_effective_from": "2026-10-18T00:00:00+08:00",
+  "layout_guidelines_file": "automation/layout-style.md",
+  "layout_style_effective_from": "next_new_clip",
+  "style_policy": {
+    "updated_on": "2026-10-18",
+    "effective_from": "next_new_clip_and_all_subsequent_clips",
+    "scope": "all_subsequent_new_edits",
+    "layout": "content_dependent_single_or_reaction_split_black_bands",
+    "main_video_scale": "largest_safe_without_losing_content",
+    "watermark_anchor": "main_video_center",
+    "extra_logo": false,
+    "implementation": "Apply in actual renderer and inspect final export; policy fields do not implement filters.",
+    "duplicate_background": false,
+    "split_screen": "allowed_when_event_and_streamer_reaction_both_matter",
+    "split_screen_examples": [
+      "FIFA controller smash",
+      "Kai jump scare"
+    ],
+    "split_screen_requirements": [
+      "synchronized event and enlarged streamer reaction",
+      "show hands/controller or body movement when essential",
+      "black outer bands and subtitles tight below combined content",
+      "watermark near combined content center"
+    ],
+    "outer_background": "black",
+    "subtitle_style": {
+      "english": "bold white, outlined,130% pop/rotation/bounce, colored keywords",
+      "chinese": "Traditional Chinese smaller,36-42px at1080x1920",
+      "scope": "YouTube Shorts and TikTok only",
+      "bilingual_spacing": {
+        "effective_from": "next_new_clip",
+        "placement": "Chinese directly below last visible English line",
+        "visible_gap_px_at_1080x1920": [
+          6,
+          10
+        ],
+        "measurement": "rendered visible glyph bounds, not nominal font size or ASS line box",
+        "animation": "tightly grouped synchronized motion; Chinese follows current animated English bottom",
+        "adapt_to": [
+          "English line count",
+          "English font size",
+          "pop/rotation/bounce phase"
+        ],
+        "verify_in_actual_export": true,
+        "historical_uploads": "preserve"
+      }
+    },
+    "top_black_band": "topic_or_premise",
+    "bottom_black_band": "kinetic_English_and_smaller_Traditional_Chinese_tight_below_content",
+    "top_text_placement": {
+      "effective_from": "next_new_clip_and_all_subsequent_clips",
+      "scope": [
+        "youtube_shorts",
+        "tiktok"
+      ],
+      "elements": [
+        "English topic/title/premise",
+        "Traditional Chinese topic/title/premise",
+        "top introduction"
+      ],
+      "anchor": "bottom of visible bilingual header group just above actual content rectangle top; combined content top for split screen",
+      "gap_px_at_1080x1920": [
+        8,
+        16
+      ],
+      "english_above_chinese": true,
+      "group_direction": "grow upward from bottom anchor; do not center group in top band",
+      "avoid_fixed_y": [
+        160,
+        275
+      ],
+      "when_content_top_is_456": "visible group bottom y=440..448",
+      "platform_overlay_check": [
+        "YouTube Shorts top and right UI",
+        "TikTok top and right UI"
+      ],
+      "platform_safe_area": "Verify against available actual previews; no universal safe-area guarantee",
+      "verify_in_actual_export": true,
+      "review_evidence": [
+        "visible_header_bounds",
+        "content_rectangle",
+        "actual_header_to_content_gap_px",
+        "overlay_check_method_and_limits"
+      ],
+      "already_published_clips": "preserve",
+      "renderer_status": "required_on_next_render; existing published renderer/output not changed"
+    }
+  },
+  "bilibili_content_mode": "forgotten_engineering_places_original_audio_zh_Hans",
+  "bilibili_variety": {
+    "enabled": false,
+    "workflow_file": "automation/variety-workflow.md",
+    "state_file": "automation/variety-state.json",
+    "language": "zh-Hans",
+    "subtitle_languages": [
+      "zh-Hans"
+    ],
+    "run_times": [
+      "07:00",
+      "12:00",
+      "17:00",
+      "21:00"
+    ],
+    "timezone": "Asia/Hong_Kong",
+    "source_segment_seconds": 1200,
+    "uploads_per_run": 1,
+    "finish_current_source_before_next": true,
+    "livestream_highlights_enabled": false,
+    "source_url": "https://www.youtube.com/watch?v=XHIqdEfCi4s",
+    "preparation_times": [
+      "06:00",
+      "11:00",
+      "16:00",
+      "20:00"
+    ],
+    "platform_scheduled_publication": true,
+    "watermark": {
+      "text": "hujohnclip_",
+      "x": 0.5,
+      "y": 0.5,
+      "opacity": 0.35,
+      "burned_in": true,
+      "required_on_every_episode": true
+    },
+    "disable_viewer_download_requested": true,
+    "layout": "original_16_9_in_picture_subtitles_no_added_bands",
+    "branding": {
+      "version": "2026-10-17-v2",
+      "effective_from": {
+        "source_id": "XHIqdEfCi4s",
+        "episode": 2
+      },
+      "renderer": "automation/variety/render_episode.py",
+      "logo_blur": {
+        "enabled": true,
+        "inspect_each_source": true,
+        "check_each_episode": true,
+        "order": "blur_source_before_chinese_subtitles_and_own_watermark",
+        "current_profile": "automation/variety/XHIqdEfCi4s/logo-profile.json",
+        "retain_source_credit": true
+      },
+      "outro": {
+        "reference_url": "https://www.youtube.com/watch?v=cBL8ty9uaNU",
+        "avatar": "automation/variety/assets/avatar-hujohnclip.jpg",
+        "name": "hujohnclip_",
+        "serial_video": "automation/variety/assets/outro-hujohnclip-serial.mp4",
+        "final_video": "automation/variety/assets/outro-hujohnclip-final.mp4",
+        "duration_seconds": 8.066667,
+        "builder": "automation/variety/compose_outro.py",
+        "language": "zh-Hans"
+      }
+    },
+    "collection": {
+      "required": true,
+      "platform_feature": "Bilibili 合集",
+      "grouping": "one_serial_source_or_complete_variety_installment",
+      "order": "episode_ascending",
+      "preserve_separate_uploads": true,
+      "check_before_each_upload": true,
+      "verify_membership_after_upload": true,
+      "backfill_existing_episodes_when_available": true,
+      "reuse_existing_collection_id": true,
+      "fallback_until_feature_available": "ep编号 + 简介内真实已发布分集链接；下一集存在后再更新导航，不使用空链接，不重复投稿。",
+      "status_file": "automation/variety/collection-state.json"
+    },
+    "observed_submission_limit": {
+      "checked_at": "2026-10-17T12:26:29.878237+00:00",
+      "rejection_code": 21125,
+      "platform_message": "非正式会员单日只能投递五个稿件，赶紧去答题转正吧",
+      "daily_maximum_for_current_account": 5,
+      "same_day_retry": false,
+      "last_rejected_episode": 3,
+      "failed_attempt_receipt": "automation/variety/XHIqdEfCi4s/ep03/bilibili-upload-state.json",
+      "last_successful_submission_at": "2026-10-17T21:58:14.764420+00:00",
+      "last_successful_bvid": "BV1aiJz6SEXJ",
+      "reset_day_submission_accepted": true
+    },
+    "user_confirmed_format": {
+      "confirmed_at": "2026-10-18T01:19:14.310516+00:00",
+      "format": "约20分钟顺序分集，保留原音，仅添加简体中文字幕及画面文字翻译",
+      "original_commentary_requested": false,
+      "rights_status": "user_confirmed_no_authorization",
+      "publication_status": "hold_pending_rights_resolution",
+      "preserve_existing_exports": true,
+      "do_not_reupload_copyright_rejected_episode": true
+    }
+  },
+  "bilibili_world_forgotten": {
+    "enabled": true,
+    "workflow_file": "automation/world-forgotten-workflow.md",
+    "state_file": "automation/world-forgotten-state.json",
+    "series_name": "世界遗忘角落",
+    "review_sample_cover_title_required": false,
+    "upload_after_user_review_authorized": true,
+    "mechanical_20min_split": false,
+    "subtitle_format": {
+      "effective_from": "next_new_episode_after_EP1",
+      "languages": [
+        "zh-Hans",
+        "en"
+      ],
+      "order_top_to_bottom": [
+        "zh-Hans",
+        "en"
+      ],
+      "translation_scope": "spoken_dialogue_only",
+      "translate_screen_text": false,
+      "chinese_font_size_at_1080p": 48,
+      "english_font_size_at_1080p": 34,
+      "renderer_input": "subtitles.zh-en.ass",
+      "subtitle_builder": "automation/world-forgotten/build_subtitles.py",
+      "preserve_existing_uploads": true
+    },
+    "subtitle_languages": [
+      "zh-Hans",
+      "en"
+    ],
+    "future_episode_review_required": false,
+    "standing_format_authorization": true,
+    "authorization_record_file": "automation/world-forgotten-state.json"
+  }
+}

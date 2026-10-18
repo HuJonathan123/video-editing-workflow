@@ -1,0 +1,87 @@
+{
+  "reviewed_at": "2026-10-18T14:00:55.941794+00:00",
+  "reviewer": "Codex",
+  "video_sha256": "34e6e64413cfce5a46bd58edd138bac59d4ede39cbcc134b1c21d5783bf6d967",
+  "cover_sha256": "738a9c30cb98da260e04c6932d28cdbf7169a185aba3068b953d23d3e5d28860",
+  "ready_to_publish": true,
+  "technical_pass": true,
+  "human_reviewed_full_video": false,
+  "user_approval": {
+    "message": "确认，之后按照这个格式发片，不需要再询问",
+    "immediate_instruction": "現在馬上發ep2，明早做ep3",
+    "sample": true,
+    "cover": true,
+    "title": true
+  },
+  "translation_review": {
+    "source_segment_count": 799,
+    "translated_segment_count": 799,
+    "all_segments_matched": true,
+    "scope": "spoken_dialogue_only",
+    "languages": [
+      "zh-Hans",
+      "en"
+    ],
+    "order_top_to_bottom": [
+      "zh-Hans",
+      "en"
+    ],
+    "screen_translation_events": 0,
+    "source_time_context": "2022 original investigation; not asserted as 2026 conditions"
+  },
+  "visual_review": {
+    "method": "Agent inspected all 38 actual-export sampled frames across five contact sheets; not real-time viewing of entire film.",
+    "frames_seconds": [
+      10,
+      20,
+      33,
+      70,
+      130,
+      199.799,
+      210,
+      297.783,
+      306.799,
+      360,
+      510,
+      660,
+      810,
+      960,
+      1009.783,
+      1110,
+      1260,
+      1410,
+      1560,
+      1710,
+      1734.616,
+      1860,
+      2010,
+      2160,
+      2310,
+      2460,
+      2610,
+      2760,
+      2910,
+      3060,
+      3210,
+      3310,
+      3360,
+      3400,
+      3421.764036,
+      3422.3640360000004,
+      3425.4640360000003,
+      3428.564036
+    ],
+    "checks_passed": [
+      "Chinese above all English lines, closely spaced, readable in sampled single/multiline cues",
+      "Original 16:9 framing and source credits retained",
+      "Central translucent hujohnclip_ watermark",
+      "No added screen translations or explanatory cards",
+      "Confirmed cat avatar, hujohnclip_ and simplified Chinese CTA in existing outro",
+      "Source closing credits and outro join checked"
+    ]
+  },
+  "audio_review_method": "Full decode and level scan; seven 10-second waveform comparisons against source at 48kHz. No full manual-listening claim.",
+  "original_audio_preserved": true,
+  "rights_status": "not_verified",
+  "creator_authorization_asserted": false
+}

@@ -1,0 +1,123 @@
+diff --git a/sau_cli.py b/sau_cli.py
+index 0a12602..b89786d 100644
+--- a/sau_cli.py
++++ b/sau_cli.py
+@@ -169,6 +169,8 @@ class BilibiliVideoUploadRequest:
+     tags: list[str]
+     publish_date: datetime | int
+     thumbnail_file: Path | None = None
++    copyright: int = 1
++    source: str = ""
+ 
+ 
+ @dataclass(slots=True)
+@@ -560,6 +562,8 @@ async def upload_xiaohongshu_note(request: XiaohongshuNoteUploadRequest) -> Path
+ 
+ 
+ async def upload_bilibili_video(request: BilibiliVideoUploadRequest) -> Path:
++    if request.copyright == 2 and not request.source.strip():
++        raise ValueError("Reposted videos require a source URL")
+     account_file = resolve_account_file("bilibili", request.account_name)
+     if not account_file.exists():
+         raise RuntimeError(
+@@ -577,6 +581,10 @@ async def upload_bilibili_video(request: BilibiliVideoUploadRequest) -> Path:
+         request.description,
+         "--tid",
+         str(request.tid),
++        "--copyright",
++        str(request.copyright),
++        "--source",
++        request.source,
+     ]
+     if request.tags:
+         arguments.extend(["--tag", ",".join(request.tags)])
+@@ -588,6 +596,8 @@ async def upload_bilibili_video(request: BilibiliVideoUploadRequest) -> Path:
+     result = run_biliup_command(arguments)
+     if result.returncode != 0:
+         raise RuntimeError((result.stderr or result.stdout or "").strip() or "Bilibili upload failed")
++    if result.stdout:
++        print(result.stdout)
+     return account_file
+ 
+ 
+@@ -906,6 +916,8 @@ def build_parser() -> argparse.ArgumentParser:
+     bilibili_upload_video_parser.add_argument("--title", required=True, help="Video title")
+     bilibili_upload_video_parser.add_argument("--desc", required=True, help="Video description")
+     bilibili_upload_video_parser.add_argument("--tid", required=True, type=int, help="Bilibili category id")
++    bilibili_upload_video_parser.add_argument("--copyright", type=int, choices=[1, 2], default=1, help="1 original; 2 repost")
++    bilibili_upload_video_parser.add_argument("--source", default="", help="Source URL required for reposts")
+     bilibili_upload_video_parser.add_argument("--tags", default="", help="Comma-separated tags, such as tag1,tag2")
+     bilibili_upload_video_parser.add_argument("--thumbnail", type=existing_file_path, help="Optional Bilibili cover image path")
+     bilibili_upload_video_parser.add_argument("--schedule", type=schedule_value, help=f"Schedule time in {schedule_help}")
+@@ -1234,6 +1246,8 @@ async def dispatch(args: argparse.Namespace) -> int:
+                 title=args.title,
+                 description=args.desc,
+                 tid=args.tid,
++                copyright=args.copyright,
++                source=args.source,
+                 tags=parse_tags(args.tags),
+                 publish_date=args.schedule or 0,
+                 thumbnail_file=args.thumbnail,
+diff --git a/uploader/youtube_uploader/main.py b/uploader/youtube_uploader/main.py
+index 4a1b0e1..cf46f75 100644
+--- a/uploader/youtube_uploader/main.py
++++ b/uploader/youtube_uploader/main.py
+@@ -12,6 +12,7 @@ Login is interactive (Google account, no QR code): the browser opens, the user s
+ the storage_state is saved. Reuse it afterwards for fully unattended uploads.
+ """
+ import asyncio
++import re
+ from pathlib import Path
+ 
+ from patchright.async_api import Page, Playwright, async_playwright
+@@ -56,7 +57,14 @@ async def cookie_auth(account_file) -> bool:
+             context = await set_init_script(context)
+             page = await context.new_page()
+             await page.goto(STUDIO_URL, wait_until="domcontentloaded")
+-            await page.wait_for_timeout(3000)
++            # Studio can show a compatibility notice for headless Chrome even
++            # when the saved session is valid. Follow its normal continue link.
++            proceed = page.get_by_text(
++                re.compile(r"^(直接前往\s*YouTube\s*工作室|继续前往\s*YouTube\s*工作室|Continue to YouTube Studio)$", re.I)
++            )
++            if await proceed.count() and await proceed.first.is_visible():
++                await proceed.first.click()
++            await page.wait_for_url("**/channel/**", timeout=30000)
+             url = page.url
+             if "accounts.google.com" in url or "/signin" in url.lower():
+                 return False
+@@ -171,14 +179,14 @@ async def _wait_upload_complete(page: Page, max_polls: int = 360) -> bool:
+             except Exception:
+                 pass
+         if txt:
+-            if any(k in txt for k in ("处理", "检查", "上传完成", "已上传", "Processing", "complete", "Checks", "Finished")):
++            if any(k in txt for k in ("处理", "检查", "上传完成", "已上传", "處理", "檢查", "上傳完成", "上傳完畢", "已上傳", "Processing", "complete", "Checks", "Finished")):
+                 youtube_logger.info(_msg("✅", f"上传完成: {txt[:40]}"))
+                 return True
+             if txt != last:
+                 youtube_logger.info(_msg("⏳", f"上传中: {txt[:40]}"))
+                 last = txt
+         await page.wait_for_timeout(5000)
+-    youtube_logger.warning(_msg("⚠️", "等上传超时(30min)，仍尝试发布"))
++    youtube_logger.warning(_msg("⚠️", "等待上传超时；保留为待核实，不继续点击发布"))
+     return False
+ 
+ 
+@@ -302,12 +310,15 @@ class YouTubeVideo(BaseVideoUploader):
+         # 10.5) 关键：等上传真正传完再发布。浏览器上传靠窗口开着传，
+         #       传到一半就点发布+关浏览器 = 上传被掐断卡在中途（如 76%）。
+         youtube_logger.info(_msg("📤", "等待上传完成（传完才发布）…"))
+-        await _wait_upload_complete(page)
++        if not await _wait_upload_complete(page):
++            await browser.close()
++            raise RuntimeError("Upload completion could not be verified; inspect the existing draft before retrying")
+ 
+         # 11) 发布
+         await page.wait_for_timeout(1200)
+         if not await _click_if_present(page, "#done-button", 15000):
+-            youtube_logger.warning(_msg("🤔", "未找到发布按钮，可能上传未到可发布进度；请在窗口里手动发布"))
++            await browser.close()
++            raise RuntimeError("Publish button was not available; inspect the existing draft before retrying")
+         else:
+             await page.wait_for_timeout(4000)
+             video_url = ""

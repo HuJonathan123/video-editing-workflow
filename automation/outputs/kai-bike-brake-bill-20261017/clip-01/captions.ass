@@ -1,0 +1,49 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: EN,Arial Black,82,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,1,0,0,0,100,100,-1,0,1,7,3,5,0,0,0,1
+Style: ZH,Heiti TC,63,&H0000EAFF,&H00FFFFFF,&H00000000,&H80000000,1,0,0,0,100,100,1,0,1,5,2,5,0,0,0,1
+Style: Watermark,Arial,52,&HA6FFFFFF,&HA6FFFFFF,&HA6000000,&HA6000000,1,0,0,0,100,100,1,0,1,2,1,5,0,0,0,1
+Style: Credit,Arial,25,&H50FFFFFF,&H00FFFFFF,&H80000000,&HA0000000,0,0,0,0,100,100,1,0,1,1,0,5,0,0,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 3,0:00:00.00,0:00:01.40,EN,,0,0,0,,{\pos(540,720)\frz-2\fscx116\fscy116\t(0,110,\fscx100\fscy100\frz0)}*ONE QUICK TEST…*
+Dialogue: 3,0:00:00.00,0:00:01.40,ZH,,0,0,0,,{\pos(540,840)\frz2\fscx116\fscy116\t(0,110,\fscx100\fscy100\frz0)}＊只是試一下…＊
+Dialogue: 3,0:00:01.70,0:00:05.90,EN,,0,0,0,,{\pos(540,720)\frz-2\fscx116\fscy116\t(0,110,\fscx100\fscy100\frz0)}YOU GOTTA\NBE CAREFUL.
+Dialogue: 3,0:00:01.70,0:00:05.90,ZH,,0,0,0,,{\pos(540,840)\frz2\fscx116\fscy116\t(0,110,\fscx100\fscy100\frz0)}你要小心一點。
+Dialogue: 3,0:00:06.10,0:00:07.60,EN,,0,0,0,,{\pos(540,720)\frz-2\fscx116\fscy116\t(0,110,\fscx100\fscy100\frz0)}{\c&H005C4CFF&}*UH-OH*
+Dialogue: 3,0:00:06.10,0:00:07.60,ZH,,0,0,0,,{\pos(540,840)\frz2\fscx116\fscy116\t(0,110,\fscx100\fscy100\frz0)}＊糟了＊
+Dialogue: 3,0:00:08.36,0:00:10.20,EN,,0,0,0,,{\pos(540,720)\frz-2\fscx116\fscy116\t(0,110,\fscx100\fscy100\frz0)}I TOLD YOU\NA THOUSAND TIMES!
+Dialogue: 3,0:00:08.36,0:00:10.20,ZH,,0,0,0,,{\pos(540,840)\frz2\fscx116\fscy116\t(0,110,\fscx100\fscy100\frz0)}我都提醒你一千次了！
+Dialogue: 3,0:00:10.20,0:00:11.56,EN,,0,0,0,,{\pos(540,720)\frz-2\fscx116\fscy116\t(0,110,\fscx100\fscy100\frz0)}DON'T DO THAT!
+Dialogue: 3,0:00:10.20,0:00:11.56,ZH,,0,0,0,,{\pos(540,840)\frz2\fscx116\fscy116\t(0,110,\fscx100\fscy100\frz0)}不要那樣做！
+Dialogue: 3,0:00:11.56,0:00:13.32,EN,,0,0,0,,{\pos(540,720)\frz-2\fscx116\fscy116\t(0,110,\fscx100\fscy100\frz0)}BRO, WHAT\NTHE F***?!
+Dialogue: 3,0:00:11.56,0:00:13.32,ZH,,0,0,0,,{\pos(540,840)\frz2\fscx116\fscy116\t(0,110,\fscx100\fscy100\frz0)}兄弟，搞什麼？！
+Dialogue: 3,0:00:13.32,0:00:14.76,EN,,0,0,0,,{\pos(540,720)\frz-2\fscx116\fscy116\t(0,110,\fscx100\fscy100\frz0)}{\c&H005C4CFF&}YOU OWE HIM\NA NEW BIKE!
+Dialogue: 3,0:00:13.32,0:00:14.76,ZH,,0,0,0,,{\pos(540,840)\frz2\fscx116\fscy116\t(0,110,\fscx100\fscy100\frz0)}你得賠他一部新車！
+Dialogue: 3,0:00:14.76,0:00:16.90,EN,,0,0,0,,{\pos(540,720)\frz-2\fscx116\fscy116\t(0,110,\fscx100\fscy100\frz0)}YO, MY BAD, BRO.
+Dialogue: 3,0:00:14.76,0:00:16.90,ZH,,0,0,0,,{\pos(540,840)\frz2\fscx116\fscy116\t(0,110,\fscx100\fscy100\frz0)}抱歉，兄弟。
+Dialogue: 3,0:00:16.90,0:00:17.40,EN,,0,0,0,,{\pos(540,720)\frz-2\fscx116\fscy116\t(0,110,\fscx100\fscy100\frz0)}WHAT?
+Dialogue: 3,0:00:16.90,0:00:17.40,ZH,,0,0,0,,{\pos(540,840)\frz2\fscx116\fscy116\t(0,110,\fscx100\fscy100\frz0)}什麼？
+Dialogue: 3,0:00:17.40,0:00:18.60,EN,,0,0,0,,{\pos(540,720)\frz-2\fscx116\fscy116\t(0,110,\fscx100\fscy100\frz0)}YOU BROKE\NMY BRAKE.
+Dialogue: 3,0:00:17.40,0:00:18.60,ZH,,0,0,0,,{\pos(540,840)\frz2\fscx116\fscy116\t(0,110,\fscx100\fscy100\frz0)}你弄壞我的煞車了。
+Dialogue: 3,0:00:18.60,0:00:20.25,EN,,0,0,0,,{\pos(540,720)\frz-2\fscx116\fscy116\t(0,110,\fscx100\fscy100\frz0)}WHERE'S\NYOUR BRAKE?
+Dialogue: 3,0:00:18.60,0:00:20.25,ZH,,0,0,0,,{\pos(540,840)\frz2\fscx116\fscy116\t(0,110,\fscx100\fscy100\frz0)}哪裡的煞車？
+Dialogue: 3,0:00:20.25,0:00:22.88,EN,,0,0,0,,{\pos(540,720)\frz-2\fscx116\fscy116\t(0,110,\fscx100\fscy100\frz0)}MY BAD, BRO.\NHOW MUCH IS THIS?
+Dialogue: 3,0:00:20.25,0:00:22.88,ZH,,0,0,0,,{\pos(540,840)\frz2\fscx116\fscy116\t(0,110,\fscx100\fscy100\frz0)}抱歉，這個要多少錢？
+Dialogue: 3,0:00:22.88,0:00:25.04,EN,,0,0,0,,{\pos(540,720)\frz-2\fscx116\fscy116\t(0,110,\fscx100\fscy100\frz0)}CAN I JUST\NREPLACE THE LEVER?
+Dialogue: 3,0:00:22.88,0:00:25.04,ZH,,0,0,0,,{\pos(540,840)\frz2\fscx116\fscy116\t(0,110,\fscx100\fscy100\frz0)}只換煞車拉桿可以嗎？
+Dialogue: 3,0:00:25.04,0:00:27.12,EN,,0,0,0,,{\pos(540,720)\frz-2\fscx116\fscy116\t(0,110,\fscx100\fscy100\frz0)}{\c&H005C4CFF&}YEAH, IT'S LIKE $22.\NI PROMISE YOU.
+Dialogue: 3,0:00:25.04,0:00:27.12,ZH,,0,0,0,,{\pos(540,840)\frz2\fscx116\fscy116\t(0,110,\fscx100\fscy100\frz0)}可以，大概二十二美元。
+Dialogue: 3,0:00:27.12,0:00:28.16,EN,,0,0,0,,{\pos(540,720)\frz-2\fscx116\fscy116\t(0,110,\fscx100\fscy100\frz0)}YOU A MECHANIC?
+Dialogue: 3,0:00:27.12,0:00:28.16,ZH,,0,0,0,,{\pos(540,840)\frz2\fscx116\fscy116\t(0,110,\fscx100\fscy100\frz0)}你是修車的嗎？
+Dialogue: 3,0:00:28.16,0:00:28.88,EN,,0,0,0,,{\pos(540,720)\frz-2\fscx116\fscy116\t(0,110,\fscx100\fscy100\frz0)}HUH?
+Dialogue: 3,0:00:28.16,0:00:28.88,ZH,,0,0,0,,{\pos(540,840)\frz2\fscx116\fscy116\t(0,110,\fscx100\fscy100\frz0)}蛤？
+Dialogue: 3,0:00:28.88,0:00:30.57,EN,,0,0,0,,{\pos(540,720)\frz-2\fscx116\fscy116\t(0,110,\fscx100\fscy100\frz0)}I'M GONNA\NPAY YOU, BRO.
+Dialogue: 3,0:00:28.88,0:00:30.57,ZH,,0,0,0,,{\pos(540,840)\frz2\fscx116\fscy116\t(0,110,\fscx100\fscy100\frz0)}我會賠你的，兄弟。
+Dialogue: 5,0:00:00.00,0:00:30.57,Watermark,,0,0,0,,{\pos(540,1040)}hujohnclip_
+Dialogue: 4,0:00:00.00,0:00:30.57,Credit,,0,0,0,,{\pos(540,1810)}SOURCE: KAI CENAT LIVE · BIKE TEST

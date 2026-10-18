@@ -1,0 +1,1 @@
+Apply learning.json: keep a concrete opener and end immediately after the payoff. Preserve the Santai chant, continuous gameplay and Kvara language question; remove the following repeated rant by ending at 4136 seconds. No synthetic intro over the key original speech. English and Traditional Chinese translations only for confirmed phrases; unclear speech marked.

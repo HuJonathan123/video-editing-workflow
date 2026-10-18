@@ -1,0 +1,27 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Caption,Arial,58,&H00FFFFFF,&H00FFFFFF,&H00000000,&H90000000,1,0,0,0,100,100,0,0,1,3,1,2,90,90,290,1
+Style: Hook,Arial,62,&H0000EFFF,&H00FFFFFF,&H00000000,&H90000000,1,0,0,0,100,100,0,0,1,3,1,8,95,95,160,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.72,Caption,,0,0,0,,All right.
+Dialogue: 0,0:00:00.72,0:00:03.28,Caption,,0,0,0,,All right. Who would like to go\Nnext?
+Dialogue: 0,0:00:03.28,0:00:04.88,Caption,,0,0,0,,Me. Me. Me.
+Dialogue: 0,0:00:04.88,0:00:08.00,Caption,,0,0,0,,All right. Come on, Mr. Weasley.
+Dialogue: 0,0:00:08.00,0:00:13.36,Caption,,0,0,0,,We Weezer. Carl Weezer, by the\Nway. Um,
+Dialogue: 0,0:00:13.36,0:00:15.52,Caption,,0,0,0,,I just had a question. Uh, do\Nyou guys
+Dialogue: 0,0:00:15.52,0:00:18.08,Caption,,0,0,0,,know when uh lunch is? I really\Nneed a
+Dialogue: 0,0:00:18.08,0:00:20.08,Caption,,0,0,0,,croissant.
+Dialogue: 0,0:00:20.08,0:00:22.16,Caption,,0,0,0,,12:05.
+Dialogue: 0,0:00:22.16,0:00:24.48,Caption,,0,0,0,,Yeah. And of course, Jamal\NWinnow. Yeah.
+Dialogue: 0,0:00:24.48,0:00:26.40,Caption,,0,0,0,,Thanks. That was your speech?
+Dialogue: 0,0:00:26.40,0:00:27.52,Caption,,0,0,0,,Yeah, no problem.
+Dialogue: 0,0:00:27.52,0:00:29.12,Caption,,0,0,0,,I had a question. It was just a
+Dialogue: 0,0:00:29.12,0:00:29.92,Caption,,0,0,0,,question.
+Dialogue: 0,0:00:29.92,0:00:30.88,Caption,,0,0,0,,Okay.
+Dialogue: 1,0:00:00.00,0:00:04.00,Hook,,0,0,0,,A speech with one priority.

@@ -1,0 +1,15 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Title,Arial Black,76,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,1,0,0,0,100,100,0,0,1,5,2,8,0,0,0,1
+Style: ZH,Heiti TC,38,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,1,0,0,0,100,100,0,0,1,2,0,8,0,0,0,1
+Style: WM,Arial,47,&HA6FFFFFF,&HA6FFFFFF,&HA6000000,&HA6000000,1,0,0,0,100,100,1,0,1,2,0,5,0,0,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 3,0:00:00.00,0:00:26.91,Title,,0,0,0,,{\pos(540,155)}A REAL PLAYER…\N{\c&H0000EAFF&}OR AI?
+Dialogue: 3,0:00:00.00,0:00:26.91,ZH,,0,0,0,,{\pos(540,355)}他剛才還說「肯定是真人」…
+Dialogue: 3,0:00:00.00,0:00:26.91,WM,,0,0,0,,{\pos(540,966)}hujohnclip_
+Dialogue: 3,0:00:00.00,0:00:26.91,ZH,,0,0,0,,{\pos(540,1440)\fs22}SOURCE: JYNXZI · FORTNITE DAY 2

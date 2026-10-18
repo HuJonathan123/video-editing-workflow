@@ -1,0 +1,2956 @@
+[
+  {
+    "id": 0,
+    "start": 8.8,
+    "end": 11.2,
+    "zh-Hans": "在俄勒冈州的威拉米特河畔，",
+    "en": "On the banks of Oregon's Willamette River,"
+  },
+  {
+    "id": 1,
+    "start": 11.2,
+    "end": 17.566,
+    "zh-Hans": "河道里程30.7英里处的树林间，藏着一处被遗忘的旧日遗迹。",
+    "en": "hidden among the trees at river mile 30.7, is a forgotten remnant of the past."
+  },
+  {
+    "id": 2,
+    "start": 17.566,
+    "end": 19.533,
+    "zh-Hans": "这里就是科尔卡渡口（Coalca Landing），",
+    "en": "The place is Coalca Landing,"
+  },
+  {
+    "id": 3,
+    "start": 19.533,
+    "end": 23.7,
+    "zh-Hans": "一片已被弃置多年的小型自然保护地。",
+    "en": "a small nature preserve that's been abandoned for several years."
+  },
+  {
+    "id": 4,
+    "start": 23.7,
+    "end": 26.166,
+    "zh-Hans": "自从知道这座公园的存在，",
+    "en": "Ever since I learned of this park's existence,"
+  },
+  {
+    "id": 5,
+    "start": 26.166,
+    "end": 29.833,
+    "zh-Hans": "我就一直想查清它何时关闭，又为何关闭。",
+    "en": "I've been trying to figure out when and why it closed."
+  },
+  {
+    "id": 6,
+    "start": 29.833,
+    "end": 32.0,
+    "zh-Hans": "相关资料一直很难找，",
+    "en": "Information has been hard to come by,"
+  },
+  {
+    "id": 7,
+    "start": 32.0,
+    "end": 35.1,
+    "zh-Hans": "但我终于拼凑出了足够的线索，",
+    "en": "but I've finally been able to piece together enough of the story"
+  },
+  {
+    "id": 8,
+    "start": 35.1,
+    "end": 38.666,
+    "zh-Hans": "让我们大致了解这里究竟发生了什么。",
+    "en": "to give us a good idea of what happened here."
+  },
+  {
+    "id": 9,
+    "start": 50.533,
+    "end": 52.933,
+    "zh-Hans": "几年前，我在查看谷歌地图，",
+    "en": "A couple years ago I was looking at Google Maps"
+  },
+  {
+    "id": 10,
+    "start": 52.933,
+    "end": 58.833,
+    "zh-Hans": "看的是波特兰都会区，具体是坎比与俄勒冈城之间的区域。",
+    "en": "in the greater Portland metro area, specifically between Canby and Oregon City."
+  },
+  {
+    "id": 11,
+    "start": 58.833,
+    "end": 64.166,
+    "zh-Hans": "俄勒冈州99E公路沿着河流，在两座城市之间延伸约7英里。",
+    "en": "Route 99 East follows the river here for about seven miles between the two cities."
+  },
+  {
+    "id": 12,
+    "start": 64.166,
+    "end": 68.633,
+    "zh-Hans": "沿途风景虽好，却没什么特别的去处。",
+    "en": "And while it's a nice drive, there's not much of anything on this route."
+  },
+  {
+    "id": 13,
+    "start": 68.633,
+    "end": 73.4,
+    "zh-Hans": "不过，我偶然看到了一个地名：“科尔卡渡口州立公园”。",
+    "en": "However, I happened to notice something called Coalca Landing State Park."
+  },
+  {
+    "id": 14,
+    "start": 73.4,
+    "end": 76.066,
+    "zh-Hans": "我从不知道这里竟然有座州立公园。",
+    "en": "I had no idea we had a state park here,"
+  },
+  {
+    "id": 15,
+    "start": 76.066,
+    "end": 80.433,
+    "zh-Hans": "更奇怪的是，它被标成了“永久关闭”。",
+    "en": "But even more strangely, it was marked as \"permanently closed.\""
+  },
+  {
+    "id": 16,
+    "start": 80.433,
+    "end": 82.6,
+    "zh-Hans": "这当然勾起了我的好奇心，",
+    "en": "This obviously piqued my curiosity,"
+  },
+  {
+    "id": 17,
+    "start": 82.6,
+    "end": 86.4,
+    "zh-Hans": "于是我上网，试着简单搜索这座公园。",
+    "en": "and I tried doing some simple online searches for the park."
+  },
+  {
+    "id": 18,
+    "start": 86.4,
+    "end": 91.3,
+    "zh-Hans": "但我很快发现，几乎没有什么资料能证明它曾经存在。",
+    "en": "But I quickly learned that there's very little evidence that this place ever existed."
+  },
+  {
+    "id": 19,
+    "start": 91.3,
+    "end": 93.866,
+    "zh-Hans": "州立公园官网上没有它的页面，",
+    "en": "No page on the State Parks website."
+  },
+  {
+    "id": 20,
+    "start": 93.866,
+    "end": 96.433,
+    "zh-Hans": "旧地图上也找不到它。",
+    "en": "No mention on old maps."
+  },
+  {
+    "id": 21,
+    "start": 96.433,
+    "end": 101.766,
+    "zh-Hans": "我开始读人们的博客和论坛帖子，却发现疑问越来越多。",
+    "en": "As I started to read people's blogs and forum posts, it only raised more questions."
+  },
+  {
+    "id": 22,
+    "start": 101.766,
+    "end": 105.533,
+    "zh-Hans": "即使十年前它还开放时，这座公园就已经让人摸不着头脑，",
+    "en": "The park was a curiosity even a decade ago when it was still open,"
+  },
+  {
+    "id": 23,
+    "start": 105.533,
+    "end": 109.766,
+    "zh-Hans": "后来更仿佛没有任何解释，就悄悄消失了。",
+    "en": "and then it seemingly faded away without any explanation."
+  },
+  {
+    "id": 24,
+    "start": 109.766,
+    "end": 112.9,
+    "zh-Hans": "过去一年，我断断续续地研究这个题目，",
+    "en": "I've been researching this topic on and off for the last year,"
+  },
+  {
+    "id": 25,
+    "start": 112.9,
+    "end": 117.5,
+    "zh-Hans": "屡屡碰壁，甚至不止一次想放弃这个项目。",
+    "en": "hitting multiple dead ends and even giving up on the project more than once."
+  },
+  {
+    "id": 26,
+    "start": 117.5,
+    "end": 121.466,
+    "zh-Hans": "但今天，我终于能和大家分享科尔卡渡口的故事：",
+    "en": "But today I can finally share with you the story of Coalca Landing,"
+  },
+  {
+    "id": 27,
+    "start": 121.466,
+    "end": 126.533,
+    "zh-Hans": "先回顾它的历史，再查清究竟哪里出了问题。",
+    "en": "First exploring its history, and then figuring out where it all went wrong."
+  },
+  {
+    "id": 28,
+    "start": 135.933,
+    "end": 138.433,
+    "zh-Hans": "要了解科尔卡渡口的历史，",
+    "en": "To understand the history of Coalca Landing,"
+  },
+  {
+    "id": 29,
+    "start": 138.433,
+    "end": 142.4,
+    "zh-Hans": "我们其实得先看看公路对面的陡峭崖壁。",
+    "en": "we actually have to look at the steep cliff across the highway."
+  },
+  {
+    "id": 30,
+    "start": 142.4,
+    "end": 144.033,
+    "zh-Hans": "如今它几乎已被遗忘，",
+    "en": "It's all but forgotten now,"
+  },
+  {
+    "id": 31,
+    "start": 144.033,
+    "end": 147.9,
+    "zh-Hans": "但崖上有一处独特的岩石地貌，叫作“科尔卡石柱”，",
+    "en": "but there's a unique rock formation on this cliff called Coalca's Pillar,"
+  },
+  {
+    "id": 32,
+    "start": 147.9,
+    "end": 151.3,
+    "zh-Hans": "有时也被称为“平衡石”。",
+    "en": "sometimes referred to as Balancing Rock."
+  },
+  {
+    "id": 33,
+    "start": 151.3,
+    "end": 154.366,
+    "zh-Hans": "“科尔卡”这个名字源自当地的莫拉拉原住民，",
+    "en": "The name Coalca came from the native Molalla peoples,"
+  },
+  {
+    "id": 34,
+    "start": 154.366,
+    "end": 158.066,
+    "zh-Hans": "他们把这块岩石当作河岸上的地标。",
+    "en": "who used the rock as a visual landmark along the river."
+  },
+  {
+    "id": 35,
+    "start": 158.066,
+    "end": 161.7,
+    "zh-Hans": "他们有关于它的传说，但也不难想象，",
+    "en": "They had their own legend surrounding it, but as you might expect,"
+  },
+  {
+    "id": 36,
+    "start": 161.7,
+    "end": 165.733,
+    "zh-Hans": "多年来，刊物上出现了好几个版本。",
+    "en": "multiple versions of the story were printed over the years."
+  },
+  {
+    "id": 37,
+    "start": 165.733,
+    "end": 170.733,
+    "zh-Hans": "较早的一个版本，刊于1900年的《日落》杂志。",
+    "en": "One of the earliest examples was featured in Sunset Magazine in 1900."
+  },
+  {
+    "id": 38,
+    "start": 170.733,
+    "end": 175.4,
+    "zh-Hans": "故事大意是：科尔卡是莫拉拉部落的年轻酋长。",
+    "en": "To summarize: Coalca was the young chief of the Molalla tribe."
+  },
+  {
+    "id": 39,
+    "start": 175.4,
+    "end": 180.0,
+    "zh-Hans": "他爱上了邻近克拉克默斯部落的一名女子，纳瓦拉。",
+    "en": "He was in love with Nawalla, a woman from the neighboring Clackamas tribe."
+  },
+  {
+    "id": 40,
+    "start": 180.0,
+    "end": 185.033,
+    "zh-Hans": "他一心要得到她，便在夜里潜入对方营地，将她掳走。",
+    "en": "He was so desperate to have her that he snuck into their camp at night and kidnapped\nher."
+  },
+  {
+    "id": 41,
+    "start": 185.033,
+    "end": 190.0,
+    "zh-Hans": "两个部落因此开战，而纳瓦拉则因伤心而死。",
+    "en": "War broke out between the two tribes, and Nawalla died of a broken heart."
+  },
+  {
+    "id": 42,
+    "start": 190.0,
+    "end": 193.833,
+    "zh-Hans": "科尔卡被逼落悬崖，大灵惩罚了他，",
+    "en": "Coalca was driven off the cliff, and the Great Spirit punished him"
+  },
+  {
+    "id": 43,
+    "start": 193.833,
+    "end": 197.233,
+    "zh-Hans": "把他变成了一根石柱。",
+    "en": "by turning him into a pillar of stone."
+  },
+  {
+    "id": 44,
+    "start": 197.233,
+    "end": 200.6,
+    "zh-Hans": "十年后，也就是1910年，《俄勒冈日报》",
+    "en": "A decade later in 1910, the Oregon Daily Journal"
+  },
+  {
+    "id": 45,
+    "start": 200.6,
+    "end": 205.4,
+    "zh-Hans": "曾这样描写这里的优美景色：",
+    "en": "described the scenic beauty of the area itself, saying quote:"
+  },
+  {
+    "id": 46,
+    "start": 205.4,
+    "end": 208.766,
+    "zh-Hans": "“沿南太平洋铁路向南，前往科尔卡，",
+    "en": "\"The trip south along the Southern Pacific Railroad to Coalca,"
+  },
+  {
+    "id": 47,
+    "start": 208.766,
+    "end": 211.466,
+    "zh-Hans": "距离俄勒冈城约三四英里，",
+    "en": "three or four miles distant from Oregon city,"
+  },
+  {
+    "id": 48,
+    "start": 211.466,
+    "end": 215.233,
+    "zh-Hans": "是俄勒冈城徒步团体十分喜爱的一条路线。”",
+    "en": "is a great favorite with hiking parties from Oregon City.\""
+  },
+  {
+    "id": 49,
+    "start": 215.233,
+    "end": 218.566,
+    "zh-Hans": "“沿途可漫步于一向秀美的威拉米特河畔，",
+    "en": "\"The walk leads one along the banks of the ever beautiful Willamette"
+  },
+  {
+    "id": 50,
+    "start": 218.566,
+    "end": 220.966,
+    "zh-Hans": "穿过一片迷人的树林。”",
+    "en": "through an attractive bit of woods.\""
+  },
+  {
+    "id": 51,
+    "start": 220.966,
+    "end": 225.1,
+    "zh-Hans": "“来到科尔卡这个小火车站，便会看见",
+    "en": "\"Arriving at Coalca, a small railroad station, one is confronted"
+  },
+  {
+    "id": 52,
+    "start": 225.1,
+    "end": 229.333,
+    "zh-Hans": "东侧耸立着高达一百英尺、甚至更高的峭壁。”",
+    "en": "on the east side by frowning cliffs, 100 feet or more in height.\""
+  },
+  {
+    "id": 53,
+    "start": 229.333,
+    "end": 232.5,
+    "zh-Hans": "“就在其中最高的崖顶边缘，",
+    "en": "\"And it is at the top, and at the brink of the highest of these"
+  },
+  {
+    "id": 54,
+    "start": 232.5,
+    "end": 236.733,
+    "zh-Hans": "科尔卡石柱——有时也叫‘魔鬼脚凳’——",
+    "en": "that Coalca's Pillar, or the Devil's Fotstool, as it is sometimes called,"
+  },
+  {
+    "id": 55,
+    "start": 236.733,
+    "end": 239.366,
+    "zh-Hans": "格外醒目地矗立着。”",
+    "en": "stands out prominently.\""
+  },
+  {
+    "id": 56,
+    "start": 239.366,
+    "end": 244.233,
+    "zh-Hans": "在20世纪上半叶，这根石柱是当地颇受欢迎的地标。",
+    "en": "The pillar was a popular local landmark through the first half of the 20th century."
+  },
+  {
+    "id": 57,
+    "start": 244.233,
+    "end": 248.166,
+    "zh-Hans": "虽然它从未属于后来设立的科尔卡渡口，",
+    "en": "While it was never a part of what would eventually become Coalca Landing,"
+  },
+  {
+    "id": 58,
+    "start": 248.166,
+    "end": 251.733,
+    "zh-Hans": "但石柱本身差一点也拥有一座小型州立公园。",
+    "en": "the pillar almost got a small state park of its own."
+  },
+  {
+    "id": 59,
+    "start": 251.733,
+    "end": 255.4,
+    "zh-Hans": "我找到了几篇1950年6月的报纸报道，",
+    "en": "I found a couple newspaper articles from June of 1950"
+  },
+  {
+    "id": 60,
+    "start": 255.4,
+    "end": 258.333,
+    "zh-Hans": "说州政府已取得这片崖地的所有权，",
+    "en": "that said the state had taken ownership of the cliffside"
+  },
+  {
+    "id": 61,
+    "start": 258.333,
+    "end": 262.0,
+    "zh-Hans": "而当地居民希望把这里建成公园。",
+    "en": "and locals were eager for it to be turned into a park."
+  },
+  {
+    "id": 62,
+    "start": 262.0,
+    "end": 266.1,
+    "zh-Hans": "我找到的资料中，有个名叫Cyclotram的博客特别有帮助，",
+    "en": "One of the most helpful resources I found, a blog called Cyclotram,"
+  },
+  {
+    "id": 63,
+    "start": 266.1,
+    "end": 268.766,
+    "zh-Hans": "它还补充了这件事的背景。",
+    "en": "gives some additional context to this."
+  },
+  {
+    "id": 64,
+    "start": 268.766,
+    "end": 273.766,
+    "zh-Hans": "文中写道：“当99E公路还是从南边进入波特兰的主要道路时，",
+    "en": "It says: \"This rock was once a big local tourist attraction back in the days"
+  },
+  {
+    "id": 65,
+    "start": 273.766,
+    "end": 278.033,
+    "zh-Hans": "这块岩石曾是当地颇具人气的旅游景点。”",
+    "en": "when 99E was the main road into Portland from point south.\""
+  },
+  {
+    "id": 66,
+    "start": 278.033,
+    "end": 281.133,
+    "zh-Hans": "“那时，附近的林木刚被砍伐过不久，",
+    "en": "\"Back then, the area had been logged relatively recently"
+  },
+  {
+    "id": 67,
+    "start": 281.133,
+    "end": 286.066,
+    "zh-Hans": "树还比较小，所以这类岩石地貌更容易被看见。”",
+    "en": "and trees were smaller, so rock formations like this were easier to spot.\""
+  },
+  {
+    "id": 68,
+    "start": 286.066,
+    "end": 291.7,
+    "zh-Hans": "“1950年6月，州政府在拓宽99E公路时买下了这片土地。”",
+    "en": "\"The state bought the land in June 1950 when Highway 99E was being widened.\""
+  },
+  {
+    "id": 69,
+    "start": 291.7,
+    "end": 295.0,
+    "zh-Hans": "“州政府曾考虑在石柱附近设置公路休憩区，",
+    "en": "\"...the state considered putting in a highway wayside near the pillar,"
+  },
+  {
+    "id": 70,
+    "start": 295.0,
+    "end": 298.666,
+    "zh-Hans": "但似乎始终没有付诸实施。”",
+    "en": "but that seems to have never come to pass.\""
+  },
+  {
+    "id": 71,
+    "start": 298.666,
+    "end": 300.2,
+    "zh-Hans": "这点相当有意思，",
+    "en": "This is pretty interesting,"
+  },
+  {
+    "id": 72,
+    "start": 300.2,
+    "end": 304.6,
+    "zh-Hans": "因为它提醒我们：当时州际公路还没有建成。",
+    "en": "as it reminds us that this was at a time before the interstates were built."
+  },
+  {
+    "id": 73,
+    "start": 304.6,
+    "end": 307.833,
+    "zh-Hans": "99号公路是俄勒冈州最重要的道路，",
+    "en": "Route 99 was the most prominent road in the state,"
+  },
+  {
+    "id": 74,
+    "start": 307.833,
+    "end": 312.8,
+    "zh-Hans": "每天都有大量驾车者经过科尔卡。",
+    "en": "and a great number of drivers were passing through Coalca on a daily basis."
+  },
+  {
+    "id": 75,
+    "start": 312.8,
+    "end": 317.266,
+    "zh-Hans": "我觉得，这处路边景点在当时确实可能很受欢迎。",
+    "en": "I do think the roadside attraction could've been pretty popular at the time."
+  },
+  {
+    "id": 76,
+    "start": 317.266,
+    "end": 319.133,
+    "zh-Hans": "不过，这个构想最终没有实现，",
+    "en": "But the idea never panned out,"
+  },
+  {
+    "id": 77,
+    "start": 319.133,
+    "end": 323.533,
+    "zh-Hans": "此后的岁月里，科尔卡石柱也逐渐淡出了人们的视线。",
+    "en": "and Coalca's Pillar has faded into obscurity in the years since."
+  },
+  {
+    "id": 78,
+    "start": 323.533,
+    "end": 326.533,
+    "zh-Hans": "如今从公路上已经很难看见它，",
+    "en": "It's very difficult to see from the highway today,"
+  },
+  {
+    "id": 79,
+    "start": 326.533,
+    "end": 329.433,
+    "zh-Hans": "也没有正式的登山路线可以通往那里。",
+    "en": "and there's no official way of hiking up to see it."
+  },
+  {
+    "id": 80,
+    "start": 338.0,
+    "end": 342.433,
+    "zh-Hans": "接下来，看看后来成为科尔卡渡口的这片河岸。",
+    "en": "Now, the spot on the riverbank that would eventually become Coalca Landing itself,"
+  },
+  {
+    "id": 81,
+    "start": 342.433,
+    "end": 347.466,
+    "zh-Hans": "1900年，德恩贝歇制造公司在这里进行了开发。",
+    "en": "was developed by the Doernbecher Manufacturing Company in 1900."
+  },
+  {
+    "id": 82,
+    "start": 347.466,
+    "end": 350.7,
+    "zh-Hans": "20世纪初，这家公司逐渐成为",
+    "en": "Through the early 20th century they would become one of the largest"
+  },
+  {
+    "id": 83,
+    "start": 350.7,
+    "end": 352.833,
+    "zh-Hans": "波特兰规模最大的工业企业之一。",
+    "en": "industrial companies in Portland."
+  },
+  {
+    "id": 84,
+    "start": 352.833,
+    "end": 358.2,
+    "zh-Hans": "它还曾一度是全美最大的家具制造商之一。",
+    "en": "And for a time, they were one of the largest furniture makers in the United States."
+  },
+  {
+    "id": 85,
+    "start": 358.2,
+    "end": 362.6,
+    "zh-Hans": "事实上，德恩贝歇位于波特兰的总厂房至今仍在，",
+    "en": "In fact, Doernbecher's main plant in Portland is still standing today,"
+  },
+  {
+    "id": 86,
+    "start": 362.6,
+    "end": 367.933,
+    "zh-Hans": "就在84号州际公路附近，如今被用作自助仓储设施。",
+    "en": "situated near I-84 and now being used as a self-storage facility."
+  },
+  {
+    "id": 87,
+    "start": 367.933,
+    "end": 372.8,
+    "zh-Hans": "德恩贝歇选择在南边约15英里的科尔卡兴建锯木厂，",
+    "en": "Doernbecher chose to build its sawmill about 15 miles south at.Coalca."
+  },
+  {
+    "id": 88,
+    "start": 372.8,
+    "end": 377.8,
+    "zh-Hans": "这样能更接近河边的一些伐木作业点。",
+    "en": "This put it closer to some of the local logging operations along the river."
+  },
+  {
+    "id": 89,
+    "start": 377.8,
+    "end": 383.733,
+    "zh-Hans": "同样在1900年，南太平洋铁路也决定在这里建站。",
+    "en": "1900 was also the year that the Southern Pacific Railroad chose to build a train depot\nhere."
+  },
+  {
+    "id": 90,
+    "start": 383.733,
+    "end": 388.1,
+    "zh-Hans": "据我所能查到的资料，这主要是为了服务锯木厂工人。",
+    "en": "As far as I can tell, this was largely meant to serve the sawmill workers."
+  },
+  {
+    "id": 91,
+    "start": 388.1,
+    "end": 392.166,
+    "zh-Hans": "但也可能当时这里已经有居民居住。",
+    "en": "But it's possible there may have already been some people living here as well."
+  },
+  {
+    "id": 92,
+    "start": 392.166,
+    "end": 396.233,
+    "zh-Hans": "至于这条铁路线路，那时早已存在数十年了。",
+    "en": "And the rail route itself had been around for decades at this point."
+  },
+  {
+    "id": 93,
+    "start": 396.233,
+    "end": 400.733,
+    "zh-Hans": "实际上，它还是第一条通入波特兰的铁路。",
+    "en": "And in fact, it was actually the first one to be built into Portland."
+  },
+  {
+    "id": 94,
+    "start": 400.733,
+    "end": 406.066,
+    "zh-Hans": "早在1869年，俄勒冈中央铁路就铺设了最初的20英里轨道，",
+    "en": "Back in 1869, the Oregon Central Railroad had built its first 20 miles of track"
+  },
+  {
+    "id": 95,
+    "start": 406.066,
+    "end": 411.833,
+    "zh-Hans": "连接波特兰和新纪元小镇；后者在科尔卡以南不到一英里。",
+    "en": "between Portland and the small community of New Era, less than a mile south of Coalca."
+  },
+  {
+    "id": 96,
+    "start": 411.833,
+    "end": 415.333,
+    "zh-Hans": "此后几年，线路一路延伸到了加利福尼亚州，",
+    "en": "In the coming years, the line was extended all the way to California."
+  },
+  {
+    "id": 97,
+    "start": 415.333,
+    "end": 418.133,
+    "zh-Hans": "最终成为南太平洋铁路的沙斯塔线，",
+    "en": "And it would eventually become Southern Pacific's Shasta Route"
+  },
+  {
+    "id": 98,
+    "start": 418.133,
+    "end": 421.166,
+    "zh-Hans": "连接波特兰与旧金山。",
+    "en": "between Portland and San Francisco."
+  },
+  {
+    "id": 99,
+    "start": 421.166,
+    "end": 423.4,
+    "zh-Hans": "20世纪初，科尔卡站只是沙斯塔线上",
+    "en": "The Coalca Depot was one of the many smaller"
+  },
+  {
+    "id": 100,
+    "start": 423.4,
+    "end": 427.5,
+    "zh-Hans": "众多小型停靠站之一。",
+    "en": "stops on the Shasta Route through the early 20th century."
+  },
+  {
+    "id": 101,
+    "start": 427.5,
+    "end": 430.5,
+    "zh-Hans": "我查阅了那个年代的多份时刻表，",
+    "en": "I've looked through several of their timetables from this era,"
+  },
+  {
+    "id": 102,
+    "start": 430.5,
+    "end": 433.3,
+    "zh-Hans": "科尔卡似乎只在其中出现过几次，",
+    "en": "and it seems that Coalca only appeared a few times,"
+  },
+  {
+    "id": 103,
+    "start": 433.3,
+    "end": 437.066,
+    "zh-Hans": "具体是在1920年代初期至中期。",
+    "en": "specifically in the early to mid-1920s."
+  },
+  {
+    "id": 104,
+    "start": 437.066,
+    "end": 441.133,
+    "zh-Hans": "如今，这条铁路归联合太平洋铁路所有，列车仍然频繁运行，",
+    "en": "Today the rail line is owned by Union Pacific and remains very active,"
+  },
+  {
+    "id": 105,
+    "start": 441.133,
+    "end": 445.166,
+    "zh-Hans": "但车站的痕迹早已消失。",
+    "en": "but any traces of the depot are long gone."
+  },
+  {
+    "id": 106,
+    "start": 445.166,
+    "end": 448.066,
+    "zh-Hans": "德恩贝歇锯木厂的情况则不同。",
+    "en": "The Doernbecher sawmill is another story."
+  },
+  {
+    "id": 107,
+    "start": 448.066,
+    "end": 452.6,
+    "zh-Hans": "照片显示，公园内散落着几处小型混凝土构筑物。",
+    "en": "Photo shows several small concrete structures strewn across the park."
+  },
+  {
+    "id": 108,
+    "start": 452.6,
+    "end": 455.133,
+    "zh-Hans": "人们认为，这些是锯木厂留下的遗迹，",
+    "en": "It's believed that these are remnants of the sawmill,"
+  },
+  {
+    "id": 109,
+    "start": 455.133,
+    "end": 458.966,
+    "zh-Hans": "这样算来，它们已有120多年的历史了。",
+    "en": "which would make them over 120 years old"
+  },
+  {
+    "id": 110,
+    "start": 458.966,
+    "end": 461.3,
+    "zh-Hans": "锯木厂经营了五十多年后，",
+    "en": "After operating for more than 50 years,"
+  },
+  {
+    "id": 111,
+    "start": 461.3,
+    "end": 465.2,
+    "zh-Hans": "于1954年12月永久停业，",
+    "en": "the sawmill was permanently closed in December of 1954,"
+  },
+  {
+    "id": 112,
+    "start": 465.2,
+    "end": 468.733,
+    "zh-Hans": "当时德恩贝歇公司也彻底结束了经营。",
+    "en": "when the Doernbecher Company shut its doors for good."
+  },
+  {
+    "id": 113,
+    "start": 468.733,
+    "end": 471.3,
+    "zh-Hans": "次月，两位伐木业资深人士",
+    "en": "The site was purchased in the following month by two"
+  },
+  {
+    "id": 114,
+    "start": 471.3,
+    "end": 475.7,
+    "zh-Hans": "R.B.雷诺兹与J.D.科尔曼买下了这片土地。",
+    "en": "logging industry veterans named R.B. Reynolds and J.D. Coleman."
+  },
+  {
+    "id": 115,
+    "start": 475.7,
+    "end": 479.2,
+    "zh-Hans": "约一年半后，也就是1956年9月，",
+    "en": "About a year and a half later in September of 1956,"
+  },
+  {
+    "id": 116,
+    "start": 479.2,
+    "end": 482.3,
+    "zh-Hans": "他们又将这里卖给了出版人造纸公司。",
+    "en": "they sold it to the Publishers Paper Company."
+  },
+  {
+    "id": 117,
+    "start": 482.3,
+    "end": 485.866,
+    "zh-Hans": "出版人造纸公司是当地造纸业的重要企业之一，",
+    "en": "Publishers was one of the big players in the local paper industry,"
+  },
+  {
+    "id": 118,
+    "start": 485.866,
+    "end": 489.2,
+    "zh-Hans": "在俄勒冈各地拥有多座工厂。",
+    "en": "and they had numerous mills spread across Oregon."
+  },
+  {
+    "id": 119,
+    "start": 489.2,
+    "end": 493.733,
+    "zh-Hans": "据报道，他们打算利用科尔卡的土地堆放原木。",
+    "en": "They were reportedly going to use the Coalca property for decking logs."
+  },
+  {
+    "id": 120,
+    "start": 493.733,
+    "end": 497.666,
+    "zh-Hans": "当时的一篇报道这样描述这块地：",
+    "en": "An article at the time described the property, saying quote:"
+  },
+  {
+    "id": 121,
+    "start": 497.666,
+    "end": 501.6,
+    "zh-Hans": "“这片铺有沥青的场地拥有2500英尺长的河岸线，",
+    "en": "\"There is 2,500 feet of river frontage on its blacktopped area"
+  },
+  {
+    "id": 122,
+    "start": 501.6,
+    "end": 505.133,
+    "zh-Hans": "紧邻南太平洋铁路的干线。”",
+    "en": "adjacent to the main line of the Southern Pacific Railroad.\""
+  },
+  {
+    "id": 123,
+    "start": 505.133,
+    "end": 507.966,
+    "zh-Hans": "“场地上只剩下空置的建筑物……”",
+    "en": "\"Only empty buildings are on the site...\""
+  },
+  {
+    "id": 124,
+    "start": 507.966,
+    "end": 509.766,
+    "zh-Hans": "所以，在我看来，这说明",
+    "en": "So to me, this suggests that the"
+  },
+  {
+    "id": 125,
+    "start": 509.766,
+    "end": 513.766,
+    "zh-Hans": "德恩贝歇停业后，锯木厂再也没有重新开张。",
+    "en": "sawmill was never reopened after Doernbecher shut its doors."
+  },
+  {
+    "id": 126,
+    "start": 513.766,
+    "end": 518.2,
+    "zh-Hans": "机器似乎都被卖掉了，厂房则被弃置。",
+    "en": "It seems that the machinery was sold off and the buildings were left abandoned."
+  },
+  {
+    "id": 127,
+    "start": 518.2,
+    "end": 522.933,
+    "zh-Hans": "出版人造纸公司基本只是打算把这里当作原木堆场，",
+    "en": "Since Publishers Paper was basically going to use the site as a storage area for logs,"
+  },
+  {
+    "id": 128,
+    "start": 522.933,
+    "end": 527.133,
+    "zh-Hans": "因此，他们可能拆掉了剩余厂房，以腾出更多空间。",
+    "en": "they may have demolished the remaining buildings to make more space."
+  },
+  {
+    "id": 129,
+    "start": 527.133,
+    "end": 530.266,
+    "zh-Hans": "不过，这只是我最合理的猜测，因为这已是",
+    "en": "But that's really just my best guess, as this is the last record"
+  },
+  {
+    "id": 130,
+    "start": 530.266,
+    "end": 533.933,
+    "zh-Hans": "我能找到的关于这片土地工业用途的最后一条记录。",
+    "en": "I could find of any industrial use of the property."
+  },
+  {
+    "id": 131,
+    "start": 542.766,
+    "end": 546.633,
+    "zh-Hans": "让我们把时间往后推几年，来到1960年代。",
+    "en": "Let's fast forward a few years to the 1960s."
+  },
+  {
+    "id": 132,
+    "start": 546.633,
+    "end": 550.666,
+    "zh-Hans": "这时，环保运动开始让人们更加关注",
+    "en": "By this point, the environmental movement was starting to put more of a spotlight"
+  },
+  {
+    "id": 133,
+    "start": 550.666,
+    "end": 554.1,
+    "zh-Hans": "保护俄勒冈自然美景的必要性。",
+    "en": "on the need to preserve Oregon's natural beauty."
+  },
+  {
+    "id": 134,
+    "start": 554.1,
+    "end": 558.4,
+    "zh-Hans": "1966年，罗伯特·斯特劳布与汤姆·麦考尔",
+    "en": "This came to a head in 1966, when Robert Straub and Tom McCall"
+  },
+  {
+    "id": 135,
+    "start": 558.4,
+    "end": 562.333,
+    "zh-Hans": "竞选州长时，这个议题成为了焦点。",
+    "en": "were campaigning against each other for the governor's seat."
+  },
+  {
+    "id": 136,
+    "start": 562.333,
+    "end": 568.033,
+    "zh-Hans": "斯特劳布提出了一项大胆构想，叫作“威拉米特河绿道”。",
+    "en": "Straub put forth a radical idea for a project called the Willamette River Greenway."
+  },
+  {
+    "id": 137,
+    "start": 568.033,
+    "end": 570.566,
+    "zh-Hans": "他希望州政府买下河流沿线的土地，",
+    "en": "The idea was that the state would acquire the land along"
+  },
+  {
+    "id": 138,
+    "start": 570.566,
+    "end": 575.0,
+    "zh-Hans": "从斯普林菲尔德一路延伸到波特兰。",
+    "en": "the entire length of the Willamette River, from Springfield to Portland."
+  },
+  {
+    "id": 139,
+    "start": 575.0,
+    "end": 580.4,
+    "zh-Hans": "这样就能建成一座连续不断、长近200英里的公共公园。",
+    "en": "This would create a continuous public park nearly 200 miles in length."
+  },
+  {
+    "id": 140,
+    "start": 580.4,
+    "end": 583.9,
+    "zh-Hans": "斯特劳布最终在选举中输给了汤姆·麦考尔。",
+    "en": "Straub would ultimately lose the election to Tom McCall."
+  },
+  {
+    "id": 141,
+    "start": 583.9,
+    "end": 586.533,
+    "zh-Hans": "但麦考尔本人也是一位环保主义者，",
+    "en": "But McCall was an environmentalist himself,"
+  },
+  {
+    "id": 142,
+    "start": 586.533,
+    "end": 590.133,
+    "zh-Hans": "也支持斯特劳布对于绿道的愿景。",
+    "en": "and he supported Straub's vision for the Greenway."
+  },
+  {
+    "id": 143,
+    "start": 590.133,
+    "end": 593.3,
+    "zh-Hans": "于是，他主动着手推动这项计划。",
+    "en": "He took it upon himself to put the plan into action."
+  },
+  {
+    "id": 144,
+    "start": 593.3,
+    "end": 598.933,
+    "zh-Hans": "此后几年，州政府尽可能地收购沿岸土地。",
+    "en": "And over the next several years, the state tried to acquire as much of the land as\npossible."
+  },
+  {
+    "id": 145,
+    "start": 598.933,
+    "end": 602.966,
+    "zh-Hans": "然而，这在当地农民中引发了极大的争议。",
+    "en": "This turned out to be extremely controversial with local farmers."
+  },
+  {
+    "id": 146,
+    "start": 602.966,
+    "end": 606.8,
+    "zh-Hans": "到1975年罗伯特·斯特劳布当上州长时，",
+    "en": "And by the time Robert Straub became governor in 1975,"
+  },
+  {
+    "id": 147,
+    "start": 606.8,
+    "end": 610.633,
+    "zh-Hans": "显然，他最初的愿景已不可能实现。",
+    "en": "it was clear his original vision would never be realized."
+  },
+  {
+    "id": 148,
+    "start": 610.633,
+    "end": 613.666,
+    "zh-Hans": "不过，在此过程中，州政府已经陆续取得了",
+    "en": "But in the process, the state had acquired a patchwork"
+  },
+  {
+    "id": 149,
+    "start": 613.666,
+    "end": 617.333,
+    "zh-Hans": "沿河近90块彼此分散的土地。",
+    "en": "of nearly 90 parcels of land along the river."
+  },
+  {
+    "id": 150,
+    "start": 617.333,
+    "end": 620.766,
+    "zh-Hans": "其中一些后来发展成了设施完备的州立公园，",
+    "en": "Some of these would be developed into fully fledged state parks,"
+  },
+  {
+    "id": 151,
+    "start": 620.766,
+    "end": 624.0,
+    "zh-Hans": "比如塞勒姆以北的威拉米特传教站州立公园，",
+    "en": "like Willamette Mission State Park north of Salem,"
+  },
+  {
+    "id": 152,
+    "start": 624.0,
+    "end": 628.866,
+    "zh-Hans": "以及科尔卡上游几英里处的莫拉拉河州立公园。",
+    "en": "and Molalla River State Park, just a few miles upriver from Coalca."
+  },
+  {
+    "id": 153,
+    "start": 628.866,
+    "end": 631.2,
+    "zh-Hans": "然而，大部分地块仍留在",
+    "en": "However, most of the properties would remain within"
+  },
+  {
+    "id": 154,
+    "start": 631.2,
+    "end": 634.466,
+    "zh-Hans": "规模较小的威拉米特绿道体系中。",
+    "en": "the smaller Willamette Greenway system."
+  },
+  {
+    "id": 155,
+    "start": 634.466,
+    "end": 636.0,
+    "zh-Hans": "这里我想花一点时间，",
+    "en": "Now, I want to spend a minute here"
+  },
+  {
+    "id": 156,
+    "start": 636.0,
+    "end": 639.566,
+    "zh-Hans": "解释一下这两类公园的区别。",
+    "en": "to clarify the difference between the two categories."
+  },
+  {
+    "id": 157,
+    "start": 639.566,
+    "end": 641.7,
+    "zh-Hans": "一般所说的州立公园知名度较高，",
+    "en": "The state parks are more widely known"
+  },
+  {
+    "id": 158,
+    "start": 641.7,
+    "end": 645.666,
+    "zh-Hans": "通常面积更大，为游客提供的设施也更多。",
+    "en": "and are typically larger and feature more amenities for guests."
+  },
+  {
+    "id": 159,
+    "start": 645.666,
+    "end": 648.866,
+    "zh-Hans": "例如徒步小径、露营地、",
+    "en": "This includes things like hiking trails, campgrounds,"
+  },
+  {
+    "id": 160,
+    "start": 648.866,
+    "end": 654.333,
+    "zh-Hans": "停车场、洗手间、野餐区以及下船坡道。",
+    "en": "parking lots, restroom facilities, picnic areas, and boat ramps."
+  },
+  {
+    "id": 161,
+    "start": 654.333,
+    "end": 657.533,
+    "zh-Hans": "相比之下，大多数绿道公园面积小得多，",
+    "en": "By comparison, most of the Greenway parks are much smaller"
+  },
+  {
+    "id": 162,
+    "start": 657.533,
+    "end": 660.433,
+    "zh-Hans": "提供的设施也很少。",
+    "en": "and have minimal accommodations."
+  },
+  {
+    "id": 163,
+    "start": 660.433,
+    "end": 665.733,
+    "zh-Hans": "俄勒冈州公园与休闲部门形容它们是“低调的开放空间”。",
+    "en": "Oregon Parks & Rec describes them as, quote: \"...low key open spaces.\""
+  },
+  {
+    "id": 164,
+    "start": 665.733,
+    "end": 670.6,
+    "zh-Hans": "“少数设有下船点和旱厕，其他的则什么也没有。”",
+    "en": "\"A few have boat launches and vault toilets, and others — nothing.\""
+  },
+  {
+    "id": 165,
+    "start": 670.6,
+    "end": 673.966,
+    "zh-Hans": "换句话说，绿道公园通常不太为人所知，",
+    "en": "In other words, the Greenway parks are generally lesser known,"
+  },
+  {
+    "id": 166,
+    "start": 673.966,
+    "end": 677.233,
+    "zh-Hans": "也不是为大量游客而设计的。",
+    "en": "and are not designed for high visitor traffic."
+  },
+  {
+    "id": 167,
+    "start": 677.233,
+    "end": 680.0,
+    "zh-Hans": "科尔卡渡口完全符合这个描述：",
+    "en": "This fits the bill perfectly for Coalca Landing,"
+  },
+  {
+    "id": 168,
+    "start": 680.0,
+    "end": 684.966,
+    "zh-Hans": "面积仅约15英亩，园内几乎没有什么服务设施。",
+    "en": "which was only about 15 acres and barely had any services on site."
+  },
+  {
+    "id": 169,
+    "start": 684.966,
+    "end": 690.066,
+    "zh-Hans": "事实上，直到原片调查时，它仍属于威拉米特绿道的一部分。",
+    "en": "Indeed, the park is still considered a part of the Willamette Greenway today."
+  },
+  {
+    "id": 170,
+    "start": 690.066,
+    "end": 693.466,
+    "zh-Hans": "因此，从广义上称它为州立公园并没有错，",
+    "en": "So while it's accurate to call it a state park in the general sense,"
+  },
+  {
+    "id": 171,
+    "start": 693.466,
+    "end": 699.166,
+    "zh-Hans": "但严格来说，它从未属于人们熟悉的那一类“州立公园”。",
+    "en": "it never technically fell into the State Parks category that most people are familiar\nwith."
+  },
+  {
+    "id": 172,
+    "start": 699.166,
+    "end": 702.433,
+    "zh-Hans": "至于这里究竟是在什么时候开发成公园的，",
+    "en": "As far as when specifically it was developed into a park,"
+  },
+  {
+    "id": 173,
+    "start": 702.433,
+    "end": 705.633,
+    "zh-Hans": "我一直没有查到相关资料。",
+    "en": "I haven't been able to dig up any information."
+  },
+  {
+    "id": 174,
+    "start": 705.633,
+    "end": 708.666,
+    "zh-Hans": "我猜最可能是在1970年代中期，",
+    "en": "My best guess is that it happened sometime in the mid-70s,"
+  },
+  {
+    "id": 175,
+    "start": 708.666,
+    "end": 712.033,
+    "zh-Hans": "也就是大部分土地收购发生的那段时期。",
+    "en": "when most of the land acquisitions took place."
+  },
+  {
+    "id": 176,
+    "start": 712.033,
+    "end": 717.1,
+    "zh-Hans": "作为参考，我们来看一张1975年的航拍照片。",
+    "en": "For reference, let's take a look at this aerial photo from 1975."
+  },
+  {
+    "id": 177,
+    "start": 717.1,
+    "end": 720.9,
+    "zh-Hans": "很难单凭这张照片得出明确结论，但看起来",
+    "en": "It's hard to make any clear deductions from this image, but it looks like this"
+  },
+  {
+    "id": 178,
+    "start": 720.9,
+    "end": 724.833,
+    "zh-Hans": "这片区域已被清理过，地块内树木很少。",
+    "en": "area is cleared out and there are very few trees on the property."
+  },
+  {
+    "id": 179,
+    "start": 724.833,
+    "end": 727.966,
+    "zh-Hans": "在我看来，这说明这里要么刚刚结束工业用途，",
+    "en": "To me this indicates that the land was either recently handed over"
+  },
+  {
+    "id": 180,
+    "start": 727.966,
+    "end": 732.5,
+    "zh-Hans": "要么当时仍在被使用。",
+    "en": "from its industrial use, or it was still actively being used."
+  },
+  {
+    "id": 181,
+    "start": 732.5,
+    "end": 737.8,
+    "zh-Hans": "我能找到的下一张航拍照片，是二十年后的1995年。",
+    "en": "The next aerial photo I could find is from two decades later in 1995."
+  },
+  {
+    "id": 182,
+    "start": 737.8,
+    "end": 741.066,
+    "zh-Hans": "这张照片分辨率更高，可以看出大部分树木",
+    "en": "Thanks to the higher resolution, we can see that most of the trees"
+  },
+  {
+    "id": 183,
+    "start": 741.066,
+    "end": 744.633,
+    "zh-Hans": "和其他植被到那时已经重新长起来了。",
+    "en": "and other plant life had grown back by this point"
+  },
+  {
+    "id": 184,
+    "start": 744.633,
+    "end": 748.6,
+    "zh-Hans": "而这和原片调查时的景象，基本上已相差不大。",
+    "en": ". And this is actually more or less how it still looks today."
+  },
+  {
+    "id": 185,
+    "start": 757.666,
+    "end": 760.8,
+    "zh-Hans": "虽然我不知道公园具体是哪一年设立的，",
+    "en": "While I don't know precisely when the park was established,"
+  },
+  {
+    "id": 186,
+    "start": 760.8,
+    "end": 764.266,
+    "zh-Hans": "但我确实找到了几篇1980和1990年代的报道，",
+    "en": "I did manage to find a few articles from the 1980s and 90s"
+  },
+  {
+    "id": 187,
+    "start": 764.266,
+    "end": 767.166,
+    "zh-Hans": "间接提到了它的存在。",
+    "en": "that alluded to its existence."
+  },
+  {
+    "id": 188,
+    "start": 767.166,
+    "end": 772.766,
+    "zh-Hans": "1985年夏天，波特兰市长巴德·克拉克曾高调造访科尔卡，",
+    "en": "In the summer of 1985, Portland mayor Bud Clark made a publicized trip to Coalca"
+  },
+  {
+    "id": 189,
+    "start": 772.766,
+    "end": 777.466,
+    "zh-Hans": "与当地的荣誉市长罗杰·戴尔·约克共度一天。",
+    "en": "to spend the day with the community's honorary mayor, Roger Dale York."
+  },
+  {
+    "id": 190,
+    "start": 777.466,
+    "end": 780.2,
+    "zh-Hans": "报道没有具体提及公园，",
+    "en": "This article doesn't mention the park specifically,"
+  },
+  {
+    "id": 191,
+    "start": 780.2,
+    "end": 784.033,
+    "zh-Hans": "但让我们得以一窥当时这个社区的模样。",
+    "en": "but it does give us a glimpse into the community at the time."
+  },
+  {
+    "id": 192,
+    "start": 784.033,
+    "end": 789.6,
+    "zh-Hans": "文中说，科尔卡有“12名常住居民及5名非全时居住的居民”。",
+    "en": "Coalca was described as being home to \"12 full-time and 5 part-time residents.\""
+  },
+  {
+    "id": 193,
+    "start": 789.6,
+    "end": 791.933,
+    "zh-Hans": "报道还写道：",
+    "en": "The article went on to say:"
+  },
+  {
+    "id": 194,
+    "start": 791.933,
+    "end": 795.866,
+    "zh-Hans": "“这个未建制社区坐落在威拉米特河畔，",
+    "en": "\"The unincorporated community is located next to the Willamette River"
+  },
+  {
+    "id": 195,
+    "start": 795.866,
+    "end": 800.466,
+    "zh-Hans": "往年曾因一座大型锯木厂而繁忙兴旺。”",
+    "en": "and in years gone by was a bustling location with a large sawmill.\""
+  },
+  {
+    "id": 196,
+    "start": 800.466,
+    "end": 805.1,
+    "zh-Hans": "这说明到了那个时候，这片区域的工业活动早已结束。",
+    "en": "This suggests that the industrial use of the area was long gone by this point."
+  },
+  {
+    "id": 197,
+    "start": 805.1,
+    "end": 810.6,
+    "zh-Hans": "文中还简略提到，每年劳动节周末\n的星期日都会举办科尔卡日野餐。",
+    "en": "There's also a brief mention of an \"annual Coalca Days picnic on Labor Day Sunday.\""
+  },
+  {
+    "id": 198,
+    "start": 810.6,
+    "end": 813.633,
+    "zh-Hans": "或许只是我的直觉，但家门口的一座公共公园，",
+    "en": "Call it a hunch, but a public park right in their backyard"
+  },
+  {
+    "id": 199,
+    "start": 813.633,
+    "end": 816.566,
+    "zh-Hans": "似乎正是举办这种活动的理想地点。",
+    "en": "seems like the perfect place for this."
+  },
+  {
+    "id": 200,
+    "start": 816.566,
+    "end": 820.0,
+    "zh-Hans": "1986年12月，州政府宣布将改善",
+    "en": "In December of 1986, improvements were announced"
+  },
+  {
+    "id": 201,
+    "start": 820.0,
+    "end": 823.266,
+    "zh-Hans": "全州多处划船设施。",
+    "en": "for a variety of boating facilities across the state."
+  },
+  {
+    "id": 202,
+    "start": 823.266,
+    "end": 826.6,
+    "zh-Hans": "报道在其中非常简短地提到：",
+    "en": "Among these, this article makes the very brief statement:"
+  },
+  {
+    "id": 203,
+    "start": 826.6,
+    "end": 829.733,
+    "zh-Hans": "“改善科尔卡的厕所。”",
+    "en": "\"Improve toilets at Coalca.\""
+  },
+  {
+    "id": 204,
+    "start": 829.733,
+    "end": 833.766,
+    "zh-Hans": "1990年夏天，公园又被简略提及了一次。",
+    "en": "The park was briefly mentioned again in the summer of 1990."
+  },
+  {
+    "id": 205,
+    "start": 833.766,
+    "end": 836.233,
+    "zh-Hans": "这里是一项夏令活动的集合地点，",
+    "en": "It was the meeting spot for a summer workshop"
+  },
+  {
+    "id": 206,
+    "start": 836.233,
+    "end": 840.633,
+    "zh-Hans": "参加活动的失明儿童有机会到河上体验滑水。",
+    "en": "where blind children got a chance to go water skiing on the river."
+  },
+  {
+    "id": 207,
+    "start": 840.633,
+    "end": 845.5,
+    "zh-Hans": "1996年6月，俄勒冈州公园与休闲部门宣布，",
+    "en": "In June of 1996. Oregon Parks and Recreation announced that they would have to"
+  },
+  {
+    "id": 208,
+    "start": 845.5,
+    "end": 849.666,
+    "zh-Hans": "因为经费不足，他们将不得不永久关闭64座公园。",
+    "en": "permanently close 64 parks due to a lack of funding."
+  },
+  {
+    "id": 209,
+    "start": 849.666,
+    "end": 852.933,
+    "zh-Hans": "计划的关闭时间，是当年夏季结束时。",
+    "en": "These were slated to be closed at the end of the summer."
+  },
+  {
+    "id": 210,
+    "start": 852.933,
+    "end": 858.4,
+    "zh-Hans": "正如你可能已经猜到的，科尔卡渡口也在拟关闭的名单上。",
+    "en": "As you probably guessed, Coalca Landing was listed among the parks slated for closure."
+  },
+  {
+    "id": 211,
+    "start": 858.4,
+    "end": 861.933,
+    "zh-Hans": "我不禁想：这是否就是公园衰落的开始？",
+    "en": "I wondered whether this was the beginning of the park's downfall."
+  },
+  {
+    "id": 212,
+    "start": 861.933,
+    "end": 864.533,
+    "zh-Hans": "如果是，那就可能意味着",
+    "en": "If so, it could suggest that there were dozens"
+  },
+  {
+    "id": 213,
+    "start": 864.533,
+    "end": 868.066,
+    "zh-Hans": "俄勒冈州还散布着数十座其他废弃公园。",
+    "en": "of other abandoned parks scattered across the state."
+  },
+  {
+    "id": 214,
+    "start": 868.066,
+    "end": 873.133,
+    "zh-Hans": "但仔细查看名单后，我知道其中几座公园至今仍在开放。",
+    "en": "But looking closer at the list, I knew that several of these parks are still open\ntoday."
+  },
+  {
+    "id": 215,
+    "start": 873.133,
+    "end": 877.033,
+    "zh-Hans": "有些我自己不久前甚至才去过。",
+    "en": "Some of them I've even visited myself fairly recently."
+  },
+  {
+    "id": 216,
+    "start": 877.033,
+    "end": 878.933,
+    "zh-Hans": "于是我进一步调查了这件事，",
+    "en": "I dug a little deeper into the story"
+  },
+  {
+    "id": 217,
+    "start": 878.933,
+    "end": 882.533,
+    "zh-Hans": "发现那些关闭计划最终根本没有实施。",
+    "en": "and learned that the closures never actually ended up happening."
+  },
+  {
+    "id": 218,
+    "start": 882.533,
+    "end": 885.6,
+    "zh-Hans": "这个消息让政界人士和选民都感到担忧，",
+    "en": "The news was alarming to politicians and voters alike,"
+  },
+  {
+    "id": 219,
+    "start": 885.6,
+    "end": 889.866,
+    "zh-Hans": "很快便找到了新的长期资金，让公园得以继续开放。",
+    "en": "and new long-term funding was soon found to keep the parks open."
+  },
+  {
+    "id": 220,
+    "start": 889.866,
+    "end": 893.133,
+    "zh-Hans": "那么，科尔卡渡口如果不是1990年代中期",
+    "en": "So if Coalca Landing wasn't the victim of widespread closures"
+  },
+  {
+    "id": 221,
+    "start": 893.133,
+    "end": 896.066,
+    "zh-Hans": "大规模关闭计划的受害者，究竟又发生了什么？",
+    "en": "in the mid-90s, what happened?"
+  },
+  {
+    "id": 222,
+    "start": 904.433,
+    "end": 908.533,
+    "zh-Hans": "下一件值得一提的事发生在2000年代初。",
+    "en": "The next event worth mentioning took place in the early 2000s."
+  },
+  {
+    "id": 223,
+    "start": 908.533,
+    "end": 912.0,
+    "zh-Hans": "威拉米特河水道游径成立，",
+    "en": "The Willamette River Water Trail was established, and designated"
+  },
+  {
+    "id": 224,
+    "start": 912.0,
+    "end": 916.1,
+    "zh-Hans": "这条河被正式划定为水上休闲活动路线。",
+    "en": "the river as an official trail for water-based recreation."
+  },
+  {
+    "id": 225,
+    "start": 916.1,
+    "end": 921.4,
+    "zh-Hans": "整个游径分三段，于2005年至2007年陆续启用。",
+    "en": "This was dedicated in three sections between 2005 and 2007."
+  },
+  {
+    "id": 226,
+    "start": 921.4,
+    "end": 923.666,
+    "zh-Hans": "我找到了一份2007年的文件，",
+    "en": "A document I found from 2007"
+  },
+  {
+    "id": 227,
+    "start": 923.666,
+    "end": 927.133,
+    "zh-Hans": "其中提出了这条水道游径的管理指引，",
+    "en": "provides guidelines for the management of the river trail."
+  },
+  {
+    "id": 228,
+    "start": 927.133,
+    "end": 931.0,
+    "zh-Hans": "还介绍了沿途的每一座公园。",
+    "en": "This also includes write-ups for every park along the trail."
+  },
+  {
+    "id": 229,
+    "start": 931.0,
+    "end": 937.266,
+    "zh-Hans": "文中写道：“科尔卡渡口有砾石停车区，\n可以前往河边钓鱼和游泳。”",
+    "en": "It says: \"Coalca Landing has a gravel parking area with fishing and swimming access.\""
+  },
+  {
+    "id": 230,
+    "start": 937.266,
+    "end": 942.833,
+    "zh-Hans": "“这里有一处小型野餐区，配有桌子、\n垃圾桶，以及一座坑式厕所。”",
+    "en": "\"It has a small picnic area with tables and a garbage can, as well as a pit toilet.\""
+  },
+  {
+    "id": 231,
+    "start": 942.833,
+    "end": 944.9,
+    "zh-Hans": "信不信由你，这两句话",
+    "en": "Believe it or not, these two sentences"
+  },
+  {
+    "id": 232,
+    "start": 944.9,
+    "end": 947.933,
+    "zh-Hans": "竟是我能找到的最早一段对公园本身的描述，",
+    "en": "are the earliest description I could find of the park itself,"
+  },
+  {
+    "id": 233,
+    "start": 947.933,
+    "end": 952.533,
+    "zh-Hans": "尽管当时它很可能已经存在了约30年。",
+    "en": "despite the fact that it was something like 30 years old at this point."
+  },
+  {
+    "id": 234,
+    "start": 952.533,
+    "end": 955.266,
+    "zh-Hans": "这一页还用一张方便阅读的表格，",
+    "en": "This page also provides a convenient chart showing what"
+  },
+  {
+    "id": 235,
+    "start": 955.266,
+    "end": 959.5,
+    "zh-Hans": "列出公园有哪些、没有哪些设施——它提供的确实不多。",
+    "en": "the park did and didn't offer, and it didn't offer much."
+  },
+  {
+    "id": 236,
+    "start": 959.5,
+    "end": 962.5,
+    "zh-Hans": "园内既没有码头，也没有下船坡道。",
+    "en": "There was no dock or boat ramp on site."
+  },
+  {
+    "id": 237,
+    "start": 962.5,
+    "end": 965.7,
+    "zh-Hans": "游客得沿着河岸走一小段路，",
+    "en": "Instead, visitors would take a short walk down the riverbank"
+  },
+  {
+    "id": 238,
+    "start": 965.7,
+    "end": 970.633,
+    "zh-Hans": "来到一片小沙滩，再把皮划艇或独木舟放下水。",
+    "en": "to a small sand beach, where they could launch their kayaks or canoes."
+  },
+  {
+    "id": 239,
+    "start": 970.633,
+    "end": 973.766,
+    "zh-Hans": "文件还提到了一条泥土徒步小径。",
+    "en": "There's also mention of a dirt hiking trail."
+  },
+  {
+    "id": 240,
+    "start": 973.766,
+    "end": 977.333,
+    "zh-Hans": "既然几乎没有地图承认这座公园的存在，",
+    "en": "Since there's almost no maps that acknowledge the park, period,"
+  },
+  {
+    "id": 241,
+    "start": 977.333,
+    "end": 980.466,
+    "zh-Hans": "要找到步道地图，就更是难上加难。",
+    "en": "finding a trail map is nearly impossible."
+  },
+  {
+    "id": 242,
+    "start": 980.466,
+    "end": 984.066,
+    "zh-Hans": "但我还真在开放街图上找到了一条。",
+    "en": "But I did manage to find one on OpenStreetMap."
+  },
+  {
+    "id": 243,
+    "start": 984.066,
+    "end": 986.366,
+    "zh-Hans": "它显示这条小径贯穿公园全长，",
+    "en": "This shows it running the length of the park,"
+  },
+  {
+    "id": 244,
+    "start": 986.366,
+    "end": 989.833,
+    "zh-Hans": "我测量了一下，大约有半英里。",
+    "en": "which I measured to be about a half-mile long."
+  },
+  {
+    "id": 245,
+    "start": 989.833,
+    "end": 992.466,
+    "zh-Hans": "再往后几年，科尔卡渡口开始",
+    "en": "Stepping forward a few years, Coalca Landing"
+  },
+  {
+    "id": 246,
+    "start": 992.466,
+    "end": 996.466,
+    "zh-Hans": "在当地人的网上记录中零星出现。",
+    "en": "started to see a handful of mentions online by locals."
+  },
+  {
+    "id": 247,
+    "start": 996.466,
+    "end": 1000.233,
+    "zh-Hans": "Flickr用户Jayne Cravens在2011年发布了这两张照片，",
+    "en": "Flickr user Jayne Cravens posted these two photos in 2011,"
+  },
+  {
+    "id": 248,
+    "start": 1000.233,
+    "end": 1003.9,
+    "zh-Hans": "并这样描述当时的公园：",
+    "en": "and described the park at the time, saying quote:"
+  },
+  {
+    "id": 249,
+    "start": 1003.9,
+    "end": 1006.266,
+    "zh-Hans": "“我在任何地图上都找不到它。”",
+    "en": "\"I can't find it on any maps.\""
+  },
+  {
+    "id": 250,
+    "start": 1006.266,
+    "end": 1010.966,
+    "zh-Hans": "“我之所以能发现这里，是因为有一\n块小得不能再小的州立公园指示牌，",
+    "en": "\"I found the park because there is a tiny — and I mean tiny — Oregon State Parks sign"
+  },
+  {
+    "id": 251,
+    "start": 1010.966,
+    "end": 1015.233,
+    "zh-Hans": "就立在99E公路上、通往公园的车道入口旁。”",
+    "en": "on Highway 99E at the driveway that takes you to the park.\""
+  },
+  {
+    "id": 252,
+    "start": 1015.233,
+    "end": 1018.3,
+    "zh-Hans": "“我在坎比问起这里时，所有人都一脸茫然，",
+    "en": "\"Everyone I asked about it in Canby stared at me blankly"
+  },
+  {
+    "id": 253,
+    "start": 1018.3,
+    "end": 1020.833,
+    "zh-Hans": "还很肯定地说那里根本没有公园。”",
+    "en": "and assured me there was no park there.\""
+  },
+  {
+    "id": 254,
+    "start": 1020.833,
+    "end": 1023.8,
+    "zh-Hans": "“我遇到的一位州立公园部门工作人员告诉我，",
+    "en": "\"A representative I met from Oregon State Parks told me"
+  },
+  {
+    "id": 255,
+    "start": 1023.8,
+    "end": 1027.1,
+    "zh-Hans": "她完全不知道我在说什么。”",
+    "en": "she had no idea what I was talking about.\""
+  },
+  {
+    "id": 256,
+    "start": 1027.1,
+    "end": 1029.833,
+    "zh-Hans": "这段经历让我觉得很不可思议。",
+    "en": "This account is really fascinating to me."
+  },
+  {
+    "id": 257,
+    "start": 1029.833,
+    "end": 1031.8,
+    "zh-Hans": "即使当时公园还在开放，",
+    "en": "Even at this time when the park was open,"
+  },
+  {
+    "id": 258,
+    "start": 1031.8,
+    "end": 1037.166,
+    "zh-Hans": "它也冷门到连几英里外的居民都不知道它的存在。",
+    "en": "it was so obscure that people living just within a few miles had no idea it existed."
+  },
+  {
+    "id": 259,
+    "start": 1037.166,
+    "end": 1040.5,
+    "zh-Hans": "公平地说，我自己也开车从那里经过过，",
+    "en": "To be fair, I've driven past it on the road myself,"
+  },
+  {
+    "id": 260,
+    "start": 1040.5,
+    "end": 1045.2,
+    "zh-Hans": "即使清楚知道位置，也很容易错过。",
+    "en": "and even knowing exactly where it is, it's very easy to miss."
+  },
+  {
+    "id": 261,
+    "start": 1045.2,
+    "end": 1048.233,
+    "zh-Hans": "至于公路旁的那块州立公园指示牌，顺带一提，",
+    "en": "And just a note about the state park sign on the highway,"
+  },
+  {
+    "id": 262,
+    "start": 1048.233,
+    "end": 1053.066,
+    "zh-Hans": "在这段记录写下几年后，它似乎也被拆除了。",
+    "en": "it seems to have been removed a few years after this account was written."
+  },
+  {
+    "id": 263,
+    "start": 1053.066,
+    "end": 1059.4,
+    "zh-Hans": "Flickr用户usforestkeepers曾在Jayne的照片下留言，说：",
+    "en": "Now, there's a comment on Jayne's photo by Flickr user usforestkeepers, who said,\nquote:"
+  },
+  {
+    "id": 264,
+    "start": 1059.4,
+    "end": 1062.633,
+    "zh-Hans": "“我是科尔卡渡口的志愿护林员。”",
+    "en": "\"I am the volunteer park ranger at Coalca Landing.\""
+  },
+  {
+    "id": 265,
+    "start": 1062.633,
+    "end": 1065.733,
+    "zh-Hans": "“其实，这是一座所谓的‘卫星公园’。”",
+    "en": "\"Actually, this is what is called a satellite park.\""
+  },
+  {
+    "id": 266,
+    "start": 1065.733,
+    "end": 1070.033,
+    "zh-Hans": "“面积小，几乎被遗忘，俄勒冈还有几处这样的地方。”",
+    "en": "\"Small and nearly forgotten, there are a few of these around Oregon.\""
+  },
+  {
+    "id": 267,
+    "start": 1070.033,
+    "end": 1074.066,
+    "zh-Hans": "我一时兴起点开了他的用户名，而我很庆幸自己这么做了。",
+    "en": "I clicked on his username just on a whim, and I'm glad I did."
+  },
+  {
+    "id": 268,
+    "start": 1074.066,
+    "end": 1078.366,
+    "zh-Hans": "他留下的公园照片，是我所见过最出色的影像记录之一。",
+    "en": "He has some of the best photo documentation of the park that I've ever seen."
+  },
+  {
+    "id": 269,
+    "start": 1078.366,
+    "end": 1083.433,
+    "zh-Hans": "实际上，我前面展示的几张照片，就来自他丰富的收藏。",
+    "en": "In fact, a few of the photos I've been showing are from his extensive collection."
+  },
+  {
+    "id": 270,
+    "start": 1091.933,
+    "end": 1095.133,
+    "zh-Hans": "接下来，为了缩小公园关闭时间的范围，",
+    "en": "Now, to narrow down the time frame of the park's closure,"
+  },
+  {
+    "id": 271,
+    "start": 1095.133,
+    "end": 1100.433,
+    "zh-Hans": "我搜集了几条线索；按时间排好，就能串成一段故事。",
+    "en": "I've collected several separate pieces that tell a story when they're all placed in\norder."
+  },
+  {
+    "id": 272,
+    "start": 1100.433,
+    "end": 1104.133,
+    "zh-Hans": "首先，2012年9月的谷歌街景显示，",
+    "en": "To start off, Google's Street View from September of 2012"
+  },
+  {
+    "id": 273,
+    "start": 1104.133,
+    "end": 1108.733,
+    "zh-Hans": "公园的大门开着，停车场里至少停着一辆车。",
+    "en": "shows the park gate open and at least one car parked in the lot."
+  },
+  {
+    "id": 274,
+    "start": 1108.733,
+    "end": 1114.166,
+    "zh-Hans": "七个月后，2013年4月，有人在公园里藏下了一个寻宝盒。",
+    "en": "Seven months later in April of 2013, a Geocache was hidden in the park."
+  },
+  {
+    "id": 275,
+    "start": 1114.166,
+    "end": 1119.266,
+    "zh-Hans": "那位用户对这片区域的描述中，有一段引起了我的注意：",
+    "en": "In the user's description of the area, this part stuck out to me. Quote:"
+  },
+  {
+    "id": 276,
+    "start": 1119.266,
+    "end": 1124.033,
+    "zh-Hans": "“入口处竖着‘禁止停车’的告示，通往停车场的大门也锁上了。”",
+    "en": "\"There are 'no parking' signs at the entrance and the gate to the parking lot is\nlocked.\""
+  },
+  {
+    "id": 277,
+    "start": 1124.033,
+    "end": 1128.3,
+    "zh-Hans": "“如果你能想办法到达那里，就能找到这个寻宝盒。”",
+    "en": "\"If you can find a way to get there, the cache is there for the finding.\""
+  },
+  {
+    "id": 278,
+    "start": 1128.3,
+    "end": 1132.5,
+    "zh-Hans": "这是我能找到的第一条关于停车场关闭的记录。",
+    "en": "This is the first account I could find of the parking lot being closed."
+  },
+  {
+    "id": 279,
+    "start": 1132.5,
+    "end": 1138.333,
+    "zh-Hans": "但三个月后的7月，YouTube用户nightfoam又发布了一段视频。",
+    "en": "But then we have a video from three months later in July, posted by YouTube user\nnightfoam."
+  },
+  {
+    "id": 280,
+    "start": 1138.333,
+    "end": 1143.033,
+    "zh-Hans": "可以清楚看到，停车场又开放了，里面还停着车。",
+    "en": "The parking lot is clearly open again and there are cars parked here."
+  },
+  {
+    "id": 281,
+    "start": 1143.033,
+    "end": 1145.5,
+    "zh-Hans": "这段视频发布仅几周后，",
+    "en": "Just a few weeks after this video was posted,"
+  },
+  {
+    "id": 282,
+    "start": 1145.5,
+    "end": 1149.4,
+    "zh-Hans": "Cyclotram博客文章下的一位留言者写道：",
+    "en": "a commenter on Cyclotram's blog post said, quote:"
+  },
+  {
+    "id": 283,
+    "start": 1149.4,
+    "end": 1152.566,
+    "zh-Hans": "“今天下班回家时，我第一次在那里停留，",
+    "en": "\"I stopped there for the first time today on my way home from work"
+  },
+  {
+    "id": 284,
+    "start": 1152.566,
+    "end": 1155.033,
+    "zh-Hans": "想看看有没有适合钓鱼的地方。”",
+    "en": "to check out the fishing opportunities.\""
+  },
+  {
+    "id": 285,
+    "start": 1155.033,
+    "end": 1159.166,
+    "zh-Hans": "“我很喜欢那条顺流而下、直达岩岛南端的小径。”",
+    "en": "\"I like that the trail downstream takes you right to the south end of Rock Island.\""
+  },
+  {
+    "id": 286,
+    "start": 1159.166,
+    "end": 1161.466,
+    "zh-Hans": "“那里很适合钓鱼。”",
+    "en": "\"There is good fishing there. \""
+  },
+  {
+    "id": 287,
+    "start": 1161.466,
+    "end": 1163.666,
+    "zh-Hans": "所以，尽管公园在4月关闭过，",
+    "en": "So despite the park being closed in April,"
+  },
+  {
+    "id": 288,
+    "start": 1163.666,
+    "end": 1167.933,
+    "zh-Hans": "我们有两条记录证实：到了7月，它又重新开放了。",
+    "en": "we have two accounts confirming it was back open in July."
+  },
+  {
+    "id": 289,
+    "start": 1167.933,
+    "end": 1170.433,
+    "zh-Hans": "八个月后，也就是2014年3月，",
+    "en": "Eight months later in March of 2014,"
+  },
+  {
+    "id": 290,
+    "start": 1170.433,
+    "end": 1174.2,
+    "zh-Hans": "“俄勒冈徒步者”论坛的一位用户提到了这座公园。",
+    "en": "the park was mentioned by a user in the Oregon Hikers forums."
+  },
+  {
+    "id": 291,
+    "start": 1174.2,
+    "end": 1180.3,
+    "zh-Hans": "他说：“我家附近的科尔卡渡口公园还关着。”",
+    "en": "He said, quote: \"The local park by my house, Coalca Landing, is still closed.\""
+  },
+  {
+    "id": 292,
+    "start": 1180.3,
+    "end": 1185.933,
+    "zh-Hans": "“联邦政府停摆时，他们就把它关了；\n现在仍然关着，门上还是同一块告示。”",
+    "en": "\"They closed it for the federal shutdown. It's still closed with the same sign on the\ngate.\""
+  },
+  {
+    "id": 293,
+    "start": 1185.933,
+    "end": 1188.6,
+    "zh-Hans": "他说的是联邦政府停摆事件，",
+    "en": "He was referring to the shutdown of the federal government"
+  },
+  {
+    "id": 294,
+    "start": 1188.6,
+    "end": 1192.8,
+    "zh-Hans": "发生在2013年10月，持续了大约两周。",
+    "en": "that lasted for about two weeks in October of 2013."
+  },
+  {
+    "id": 295,
+    "start": 1192.8,
+    "end": 1197.5,
+    "zh-Hans": "那段时间，全美的国家公园都临时关闭了。",
+    "en": "National Parks across the country were temporarily closed during this time."
+  },
+  {
+    "id": 296,
+    "start": 1197.5,
+    "end": 1203.066,
+    "zh-Hans": "但据我所知，联邦政府停摆不会影响由地方管理的公园。",
+    "en": "But to the best of my knowledge, federal shutdowns don't impact locally managed parks."
+  },
+  {
+    "id": 297,
+    "start": 1203.066,
+    "end": 1207.033,
+    "zh-Hans": "我确实认为科尔卡渡口大约也是在那时关闭的，",
+    "en": "I actually do think Coalca Landing closed at around that same time,"
+  },
+  {
+    "id": 298,
+    "start": 1207.033,
+    "end": 1210.233,
+    "zh-Hans": "但我相信，这两件事并没有直接关联。",
+    "en": "but I believe the two events were unrelated."
+  },
+  {
+    "id": 299,
+    "start": 1210.233,
+    "end": 1212.133,
+    "zh-Hans": "那篇论坛帖子发出两周后，",
+    "en": "Two weeks after that forum post,"
+  },
+  {
+    "id": 300,
+    "start": 1212.133,
+    "end": 1216.933,
+    "zh-Hans": "ifish.net上的一位用户再次证实公园已经关闭。",
+    "en": "the park's closure was confirmed again by a forum user on ifish.net."
+  },
+  {
+    "id": 301,
+    "start": 1216.933,
+    "end": 1222.1,
+    "zh-Hans": "他说：“科尔卡公园／渡口关闭，何时重开另行通知。”",
+    "en": "Quote: \"Coalca Park/Landing is closed until further notice.\""
+  },
+  {
+    "id": 302,
+    "start": 1222.1,
+    "end": 1226.0,
+    "zh-Hans": "“今天早上刚开车经过，大门锁着。”",
+    "en": "\"Just drove by there this morning. Gate was locked up.\""
+  },
+  {
+    "id": 303,
+    "start": 1226.0,
+    "end": 1231.266,
+    "zh-Hans": "这很快引出了另一场讨论，另一位用户说：",
+    "en": "This soon spawned its own separate conversation, where another user said, quote:"
+  },
+  {
+    "id": 304,
+    "start": 1231.266,
+    "end": 1236.266,
+    "zh-Hans": "“我自己查过了，这座公园基本上已经永久关闭了。”",
+    "en": "\"Well, did the research myself and the park is closed basically for good.\""
+  },
+  {
+    "id": 305,
+    "start": 1236.266,
+    "end": 1239.5,
+    "zh-Hans": "把这些记录放在一起，乍看之下可能很难理解，",
+    "en": "So looking at this pattern, it might not immediately make sense"
+  },
+  {
+    "id": 306,
+    "start": 1239.5,
+    "end": 1242.4,
+    "zh-Hans": "公园为什么一会儿开放、一会儿关闭。",
+    "en": "why the park would flip between being open and closed."
+  },
+  {
+    "id": 307,
+    "start": 1242.4,
+    "end": 1244.466,
+    "zh-Hans": "但我的推测是这样的：",
+    "en": "But here's my theory."
+  },
+  {
+    "id": 308,
+    "start": 1244.466,
+    "end": 1248.3,
+    "zh-Hans": "停车场在2012年夏天开放，随后在",
+    "en": "The parking lot was open in the summer of 2012, and was then closed"
+  },
+  {
+    "id": 309,
+    "start": 1248.3,
+    "end": 1252.8,
+    "zh-Hans": "2012年末至2013年初的淡季关闭。",
+    "en": "during the off-season months from late 2012 to early 2013."
+  },
+  {
+    "id": 310,
+    "start": 1252.8,
+    "end": 1257.566,
+    "zh-Hans": "这一带其他公园，也有只在特定季节开放的步道和营地。",
+    "en": "Other parks in this area have trails and campsites that are only open seasonally."
+  },
+  {
+    "id": 311,
+    "start": 1257.566,
+    "end": 1261.566,
+    "zh-Hans": "科尔卡渡口可能也在某个时候采用了类似安排。",
+    "en": "It's possible this had been applied to Coalca Landing at some point."
+  },
+  {
+    "id": 312,
+    "start": 1261.566,
+    "end": 1264.6,
+    "zh-Hans": "如果是这样，公园大约会在5月重开，",
+    "en": "If so, the park would've reopened around May,"
+  },
+  {
+    "id": 313,
+    "start": 1264.6,
+    "end": 1267.6,
+    "zh-Hans": "然后到10月左右再次关闭。",
+    "en": "and then closed again by around October."
+  },
+  {
+    "id": 314,
+    "start": 1267.6,
+    "end": 1269.7,
+    "zh-Hans": "这些当然都有一些猜测的成分，",
+    "en": "This is all relying on a bit of guesswork,"
+  },
+  {
+    "id": 315,
+    "start": 1269.7,
+    "end": 1272.533,
+    "zh-Hans": "但我认为，这是一个说得通的解释。",
+    "en": "but I think it's a plausible explanation."
+  },
+  {
+    "id": 316,
+    "start": 1272.533,
+    "end": 1276.333,
+    "zh-Hans": "在那之后，我就没有找到更多关于公园的亲历记录了。",
+    "en": "I haven't found any personal accounts of the park after this point."
+  },
+  {
+    "id": 317,
+    "start": 1276.333,
+    "end": 1282.066,
+    "zh-Hans": "所以，我推测停车场大约在2013年10月永久关闭。",
+    "en": "So my theory is that the parking lot closed permanently around October of 2013."
+  },
+  {
+    "id": 318,
+    "start": 1289.1,
+    "end": 1293.166,
+    "zh-Hans": "仿佛这个故事还不够曲折：停车场关闭，",
+    "en": "As if this story wasn't convoluted enough, it seems the parking lot closure"
+  },
+  {
+    "id": 319,
+    "start": 1293.166,
+    "end": 1296.866,
+    "zh-Hans": "似乎还不意味着科尔卡渡口彻底结束。",
+    "en": "wasn't the final nail in the coffin for Coalca Landing."
+  },
+  {
+    "id": 320,
+    "start": 1296.866,
+    "end": 1301.666,
+    "zh-Hans": "有证据显示，公园实际上可能又继续开放了好几年。",
+    "en": "There's evidence that the park actually remained open, potentially for several years."
+  },
+  {
+    "id": 321,
+    "start": 1301.666,
+    "end": 1306.366,
+    "zh-Hans": "只不过从那时起，公众只能从河上进入。",
+    "en": "But from this point onward, it was only publicly accessible from the river."
+  },
+  {
+    "id": 322,
+    "start": 1306.366,
+    "end": 1308.333,
+    "zh-Hans": "先来比较一下这两张照片，",
+    "en": "Let's start by comparing these two photos"
+  },
+  {
+    "id": 323,
+    "start": 1308.333,
+    "end": 1312.566,
+    "zh-Hans": "分别拍于2011年和2016年，都是公园的主告示牌。",
+    "en": "of the park's main sign board from 2011 and 2016."
+  },
+  {
+    "id": 324,
+    "start": 1312.566,
+    "end": 1315.766,
+    "zh-Hans": "有些告示换了位置，但最显著的变化，",
+    "en": "A few things were moved around, but the most notable change"
+  },
+  {
+    "id": 325,
+    "start": 1315.766,
+    "end": 1319.7,
+    "zh-Hans": "是新增了一块“禁止机动车辆”的标志。",
+    "en": "was the addition of this \"motor vehicles prohibited\" sign."
+  },
+  {
+    "id": 326,
+    "start": 1319.7,
+    "end": 1321.933,
+    "zh-Hans": "这似乎证实，在这段时间内的某个时候，",
+    "en": "This seems to confirm that the park was converted"
+  },
+  {
+    "id": 327,
+    "start": 1321.933,
+    "end": 1325.966,
+    "zh-Hans": "公园改成了仅能从河上进入。",
+    "en": "to river access only at some point in this time frame."
+  },
+  {
+    "id": 328,
+    "start": 1325.966,
+    "end": 1330.7,
+    "zh-Hans": "另一张同样拍于2016年的谷歌街景，也支持这个判断：",
+    "en": "Supporting this idea is this Google Street View image, also from 2016,"
+  },
+  {
+    "id": 329,
+    "start": 1330.7,
+    "end": 1335.5,
+    "zh-Hans": "停车场上了锁，还开始出现杂草蔓生的迹象。",
+    "en": "where the parking lot is locked up and starting to show signs of overgrowth."
+  },
+  {
+    "id": 330,
+    "start": 1335.5,
+    "end": 1340.166,
+    "zh-Hans": "或许最有参考价值的一段记载，写于两年后的2018年。",
+    "en": "Perhaps the best account of this was writtena couple years later in 2018."
+  },
+  {
+    "id": 331,
+    "start": 1340.166,
+    "end": 1342.933,
+    "zh-Hans": "克拉克默斯县委托进行了一项研究，",
+    "en": "Clackamas County had contracted a study to analyze"
+  },
+  {
+    "id": 332,
+    "start": 1342.933,
+    "end": 1346.933,
+    "zh-Hans": "分析当地公园的使用情况，以及可以改善的地方。",
+    "en": "how its parks were being used and where improvements could be made."
+  },
+  {
+    "id": 333,
+    "start": 1346.933,
+    "end": 1349.2,
+    "zh-Hans": "研究最终形成的文件，更新了",
+    "en": "The resulting document gave status updates"
+  },
+  {
+    "id": 334,
+    "start": 1349.2,
+    "end": 1352.466,
+    "zh-Hans": "县境内几乎整段河流沿线的状况。",
+    "en": "on pretty much the entire river through the county"
+  },
+  {
+    "id": 335,
+    "start": 1352.466,
+    "end": 1358.266,
+    "zh-Hans": "关于科尔卡渡口，文件写道：“通往该区域的道路近期已关闭，",
+    "en": "For Coalca Landing specifically, it says: \"Recently the road to this area has been\nclosed"
+  },
+  {
+    "id": 336,
+    "start": 1358.266,
+    "end": 1362.466,
+    "zh-Hans": "因此只能乘船或步行到达这里。”",
+    "en": "and therefore the only access to this site is by boat or on foot."
+  },
+  {
+    "id": 337,
+    "start": 1362.466,
+    "end": 1365.733,
+    "zh-Hans": "“这虽然让用车顶运载的小艇无法在此下水或上岸，",
+    "en": "While this prevents car top boats from launching and taking out here,"
+  },
+  {
+    "id": 338,
+    "start": 1365.733,
+    "end": 1372.5,
+    "zh-Hans": "却增加了偏远露营、钓鱼、观赏自然与野餐的机会。”",
+    "en": "it does increase the opportunities for remote camping, fishing, nature viewing, and\npicnicking."
+  },
+  {
+    "id": 339,
+    "start": 1372.5,
+    "end": 1376.866,
+    "zh-Hans": "最后一条，也是原片调查时最新的线索，来自2021年。",
+    "en": "The final and most recent piece of information is from 2021."
+  },
+  {
+    "id": 340,
+    "start": 1376.866,
+    "end": 1381.2,
+    "zh-Hans": "一段房产经纪人发布的视频，提供了周边地区出色的航拍画面。",
+    "en": "A realtor's video shows some great drone footage of the surrounding area."
+  },
+  {
+    "id": 341,
+    "start": 1381.2,
+    "end": 1384.066,
+    "zh-Hans": "这是原片调查时能找到的最新公园影像，",
+    "en": "This is the most recent photography we have of the park,"
+  },
+  {
+    "id": 342,
+    "start": 1384.066,
+    "end": 1388.3,
+    "zh-Hans": "让我们清楚看到了当时停车场的样子。",
+    "en": "and it gives us a clear view of what the parking lot looks like today."
+  },
+  {
+    "id": 343,
+    "start": 1388.3,
+    "end": 1391.6,
+    "zh-Hans": "视频里还说了一句值得注意的话：",
+    "en": "The video also makes this interesting statement:"
+  },
+  {
+    "id": 344,
+    "start": 1391.6,
+    "end": 1397.133,
+    "zh-Hans": "“这处房产位于科尔卡渡口旁；\n那是一座不对公众开放的州立公园，",
+    "en": "\"This property is located by Coalca Landing, a state park that is closed to the public"
+  },
+  {
+    "id": 345,
+    "start": 1397.133,
+    "end": 1403.166,
+    "zh-Hans": "只能经由这处房产，或从河上进入。”",
+    "en": "and only available to be accessed by this property or by the river.\""
+  },
+  {
+    "id": 346,
+    "start": 1403.166,
+    "end": 1406.633,
+    "zh-Hans": "所以，这些迹象似乎表明：公园严格说来仍在开放。",
+    "en": "So the signs seem to point to the park technically being open,"
+  },
+  {
+    "id": 347,
+    "start": 1406.633,
+    "end": 1409.866,
+    "zh-Hans": "但有一块告示牌，却非常显眼地不见了。",
+    "en": "but there's one sign that's conspicuously missing."
+  },
+  {
+    "id": 348,
+    "start": 1409.866,
+    "end": 1414.7,
+    "zh-Hans": "从画面可以清楚看出，公园的主告示牌已经不在那里。",
+    "en": "In the footage we can clearly see the park's main sign board is no longer here."
+  },
+  {
+    "id": 349,
+    "start": 1414.7,
+    "end": 1418.633,
+    "zh-Hans": "早期照片显示，它原本位于停车场的西北角。",
+    "en": "Earlier photos placed on the northwest corner of the parking lot."
+  },
+  {
+    "id": 350,
+    "start": 1418.633,
+    "end": 1423.466,
+    "zh-Hans": "它被移除这件事，可能意味着公园已经完全关闭。",
+    "en": "But the fact that it's been removed could suggest the park is now closed entirely."
+  },
+  {
+    "id": 351,
+    "start": 1423.466,
+    "end": 1425.966,
+    "zh-Hans": "网上唯一正式提到这座公园的地方，",
+    "en": "The only official acknowledgment of the park online"
+  },
+  {
+    "id": 352,
+    "start": 1425.966,
+    "end": 1428.8,
+    "zh-Hans": "是威拉米特河水道游径网站。",
+    "en": "is on the Willamette River Trail website."
+  },
+  {
+    "id": 353,
+    "start": 1428.8,
+    "end": 1432.066,
+    "zh-Hans": "这个页面没有提供我们尚不知道的新信息。",
+    "en": "This page doesn't tell us anything we don't already know."
+  },
+  {
+    "id": 354,
+    "start": 1432.066,
+    "end": 1436.333,
+    "zh-Hans": "不过，公园仍被列在网站上，似乎又说明它还在开放。",
+    "en": "But the fact that the park is shown here would suggest that's still open."
+  },
+  {
+    "id": 355,
+    "start": 1436.333,
+    "end": 1442.2,
+    "zh-Hans": "但另一方面，页面还说车辆可以进入，而这早已多年不符合事实。",
+    "en": "Then again, it also says the park has vehicle access, which hasn't been true for\nseveral years."
+  },
+  {
+    "id": 356,
+    "start": 1442.2,
+    "end": 1448.366,
+    "zh-Hans": "面对这些互相矛盾的记录，我决定终于该把情况问清楚了。",
+    "en": "Given all these conflicting accounts, I decided it was finally time to set the record\nstraight."
+  },
+  {
+    "id": 357,
+    "start": 1455.0,
+    "end": 1458.966,
+    "zh-Hans": "我联系了“威拉米特护河者”这个非营利组织，",
+    "en": "I reached out to the folks at Willamette Riverkeeper, a nonprofit group"
+  },
+  {
+    "id": 358,
+    "start": 1458.966,
+    "end": 1463.6,
+    "zh-Hans": "他们参与照管河流及其周边的生态环境。",
+    "en": "that serves as one of the caretakers of the river and its surrounding habitats."
+  },
+  {
+    "id": 359,
+    "start": 1463.6,
+    "end": 1466.466,
+    "zh-Hans": "我请他们帮忙确认，公众是否仍可",
+    "en": "I asked if they could clarify whether Coalca Landing is still"
+  },
+  {
+    "id": 360,
+    "start": 1466.466,
+    "end": 1470.966,
+    "zh-Hans": "从河上进入科尔卡渡口，还是公园已经完全关闭。",
+    "en": "publicly accessible from the river, or whether it's closed entirely."
+  },
+  {
+    "id": 361,
+    "start": 1470.966,
+    "end": 1476.9,
+    "zh-Hans": "我也询问，是否有机会到公园做志愿工作，协助修复。",
+    "en": "I also asked if there might be any opportunity to volunteer at the park to help\nrehabilitate it."
+  },
+  {
+    "id": 362,
+    "start": 1476.9,
+    "end": 1483.166,
+    "zh-Hans": "针对这些问题，威拉米特护河者向州公园与休闲部门核实了答案。",
+    "en": "In response to my questions, Willamette Riverkeeper verified the answers with Oregon\nParks & Recreation."
+  },
+  {
+    "id": 363,
+    "start": 1483.166,
+    "end": 1487.5,
+    "zh-Hans": "他们的回复是：“这个地点确实已经关闭了。”",
+    "en": "They said, quote: \"The site is definitely closed.\""
+  },
+  {
+    "id": 364,
+    "start": 1487.5,
+    "end": 1489.866,
+    "zh-Hans": "“已经维持这样的状态好几年了。”",
+    "en": "\"It has been that way for a few years.\""
+  },
+  {
+    "id": 365,
+    "start": 1489.866,
+    "end": 1495.2,
+    "zh-Hans": "“由于它所处的位置，州公园与休闲部门一直很难管理这里。”",
+    "en": "\"It is one of those sites that Oregon Parks & Rec had a hard time managing given its\nlocation.\""
+  },
+  {
+    "id": 366,
+    "start": 1495.2,
+    "end": 1498.633,
+    "zh-Hans": "“此外，通往河边的坡道也比较陡。”",
+    "en": "\"Also, the river access was relatively steep.\""
+  },
+  {
+    "id": 367,
+    "start": 1498.633,
+    "end": 1503.766,
+    "zh-Hans": "“据说那里还发生过一些违法活动，所以他们决定就此关闭。”",
+    "en": "\"Apparently there were some illegal activities occurring there, and they decided to\ncall it good.\""
+  },
+  {
+    "id": 368,
+    "start": 1503.766,
+    "end": 1507.566,
+    "zh-Hans": "这些细节确实让整个情况变得更清楚，",
+    "en": "These details definitely shed some new light on the whole situation,"
+  },
+  {
+    "id": 369,
+    "start": 1507.566,
+    "end": 1510.933,
+    "zh-Hans": "不过，也并不让人太意外。",
+    "en": "but at the same time, they're not too surprising."
+  },
+  {
+    "id": 370,
+    "start": 1510.933,
+    "end": 1514.233,
+    "zh-Hans": "我们知道，公园的位置相当隐蔽，",
+    "en": "We know the park was fairly well hidden, and as a result,"
+  },
+  {
+    "id": 371,
+    "start": 1514.233,
+    "end": 1517.766,
+    "zh-Hans": "因此，它似乎多年来一直游客稀少。",
+    "en": "it seems to have suffered from low attendance for years."
+  },
+  {
+    "id": 372,
+    "start": 1517.766,
+    "end": 1521.966,
+    "zh-Hans": "这个位置最终还带来了另一个问题。",
+    "en": "The location eventually became a problem for another reason, too."
+  },
+  {
+    "id": 373,
+    "start": 1521.966,
+    "end": 1525.3,
+    "zh-Hans": "我前面提到过的一篇2014年论坛帖子，",
+    "en": "One of the forum posts from 2014 that I mentioned earlier"
+  },
+  {
+    "id": 374,
+    "start": 1525.3,
+    "end": 1528.1,
+    "zh-Hans": "还补充了这样一句话：",
+    "en": "made the additional comment that, quote:"
+  },
+  {
+    "id": 375,
+    "start": 1528.1,
+    "end": 1533.066,
+    "zh-Hans": "“据说，跨越铁轨的那条道路，严格来说从来就没有合法手续。”",
+    "en": "\"Apparently the road crossing over the train tracks was never technically legal.\""
+  },
+  {
+    "id": 376,
+    "start": 1533.066,
+    "end": 1535.733,
+    "zh-Hans": "如果这是真的，我其实并不会感到意外，",
+    "en": "I actually wouldn't be surprised if this were true,"
+  },
+  {
+    "id": 377,
+    "start": 1535.733,
+    "end": 1540.066,
+    "zh-Hans": "因为停车场入口基本上就是一条私人车道的一部分。",
+    "en": "as the entrance to the parking lot is basically part of a private driveway."
+  },
+  {
+    "id": 378,
+    "start": 1540.066,
+    "end": 1542.833,
+    "zh-Hans": "唯一的解决办法，可能是重新修建一条",
+    "en": "The only way to remedy this would be to build a completely"
+  },
+  {
+    "id": 379,
+    "start": 1542.833,
+    "end": 1545.866,
+    "zh-Hans": "独立的车道，跨越铁轨。",
+    "en": "new separate driveway across the railroad tracks,"
+  },
+  {
+    "id": 380,
+    "start": 1545.866,
+    "end": 1550.1,
+    "zh-Hans": "但仅从成本角度看，这样做恐怕也很难说得过去。",
+    "en": "which from a cost perspective alone is probably not justifiable."
+  },
+  {
+    "id": 381,
+    "start": 1550.1,
+    "end": 1553.966,
+    "zh-Hans": "其实，我一直怀疑科尔卡渡口面临经费问题，",
+    "en": "I've actually always assumed that Coalca Landing had some funding issues,"
+  },
+  {
+    "id": 382,
+    "start": 1553.966,
+    "end": 1556.966,
+    "zh-Hans": "而我的研究也显示，这种猜测有一定道理。",
+    "en": "and that seems plausible from my research."
+  },
+  {
+    "id": 383,
+    "start": 1556.966,
+    "end": 1561.166,
+    "zh-Hans": "例如，Cyclotram曾这样写道：",
+    "en": "For example, Cyclotram makes the comment that, quote:"
+  },
+  {
+    "id": 384,
+    "start": 1561.166,
+    "end": 1565.3,
+    "zh-Hans": "“自从1970年代末最初的热情消退后，",
+    "en": "\"The entire Greenway system has been in a sort of political and financial limbo"
+  },
+  {
+    "id": 385,
+    "start": 1565.3,
+    "end": 1570.533,
+    "zh-Hans": "整个绿道体系在政治和财政上，\n就一直处于某种悬而未决的状态。”",
+    "en": "ever since the initial burst of enthusiasm faded in the late 1970s.\""
+  },
+  {
+    "id": 386,
+    "start": 1570.533,
+    "end": 1574.833,
+    "zh-Hans": "俄勒冈州公园与休闲部门过去甚至也曾表示：",
+    "en": "Oregon Parks & Rec has even said itself in the past, quote:"
+  },
+  {
+    "id": 387,
+    "start": 1574.833,
+    "end": 1577.233,
+    "zh-Hans": "“威拉米特河沿线的许多公园，",
+    "en": "\"Many parks that exist along the Willamette River"
+  },
+  {
+    "id": 388,
+    "start": 1577.233,
+    "end": 1581.2,
+    "zh-Hans": "由于缺乏资金来提供出入设施",
+    "en": "cannot adequately respond to growing recreational needs because of a lack"
+  },
+  {
+    "id": 389,
+    "start": 1581.2,
+    "end": 1585.8,
+    "zh-Hans": "以及日常运营监管，无法充分满足日益增长的休闲需求。”",
+    "en": "of funding to provide access facilities and operational supervision.\""
+  },
+  {
+    "id": 390,
+    "start": 1585.8,
+    "end": 1591.466,
+    "zh-Hans": "所以，可以推测，经费不足让公园难以得到严密监管。",
+    "en": "So presumably, due to a lack of funding, the park couldn't be monitored very closely."
+  },
+  {
+    "id": 391,
+    "start": 1591.466,
+    "end": 1594.633,
+    "zh-Hans": "这很可能带来了不幸的后果，例如破坏公物",
+    "en": "This probably led to the unfortunate side effect of vandalism"
+  },
+  {
+    "id": 392,
+    "start": 1594.633,
+    "end": 1597.666,
+    "zh-Hans": "或其他违法活动。",
+    "en": "or other illegal activities taking place."
+  },
+  {
+    "id": 393,
+    "start": 1597.666,
+    "end": 1603.166,
+    "zh-Hans": "除此之外，听起来就连从河上进入，也相当不方便。",
+    "en": "And on top of all this, it sounds like even the river access was fairly inconvenient."
+  },
+  {
+    "id": 394,
+    "start": 1603.166,
+    "end": 1606.866,
+    "zh-Hans": "拖着船走上一条又陡又窄的小径，实在不算理想。",
+    "en": "Lugging your boat up a steep and narrow trail isn't ideal."
+  },
+  {
+    "id": 395,
+    "start": 1606.866,
+    "end": 1612.533,
+    "zh-Hans": "而且据说，多年来船只掀起的尾浪，也让沙滩逐渐退化。",
+    "en": "And the sand beach itself has also reportedly been degraded over the years due to boat\nwakes."
+  },
+  {
+    "id": 396,
+    "start": 1612.533,
+    "end": 1616.1,
+    "zh-Hans": "这可能让人们更不愿意从河上进入公园，",
+    "en": "So this probably discouraged people from accessing the park by the river,"
+  },
+  {
+    "id": 397,
+    "start": 1616.1,
+    "end": 1620.0,
+    "zh-Hans": "偏偏那时这实际上已经是唯一的进入途径。",
+    "en": "which had really become the only way to get there in the first place."
+  },
+  {
+    "id": 398,
+    "start": 1620.0,
+    "end": 1622.033,
+    "zh-Hans": "此外，就在几英里范围内，",
+    "en": "Also, just within a few miles"
+  },
+  {
+    "id": 399,
+    "start": 1622.033,
+    "end": 1626.0,
+    "zh-Hans": "还有另外三座公共公园，拥有完善的下船坡道。",
+    "en": "you have three other public parks equipped with full boat ramps."
+  },
+  {
+    "id": 400,
+    "start": 1626.0,
+    "end": 1628.3,
+    "zh-Hans": "大多数人恐怕都会觉得，",
+    "en": "Most people probably just figured it was easier"
+  },
+  {
+    "id": 401,
+    "start": 1628.3,
+    "end": 1631.5,
+    "zh-Hans": "干脆去那些地方更加方便。",
+    "en": "to go to one of those spots instead."
+  },
+  {
+    "id": 402,
+    "start": 1631.5,
+    "end": 1633.8,
+    "zh-Hans": "把这些因素放在一起看，",
+    "en": "So with all these factors considered together,"
+  },
+  {
+    "id": 403,
+    "start": 1633.8,
+    "end": 1637.5,
+    "zh-Hans": "科尔卡渡口为什么关闭，就更说得通了。",
+    "en": "Coalca Landing's closure starts to make a lot more sense."
+  },
+  {
+    "id": 404,
+    "start": 1637.5,
+    "end": 1641.933,
+    "zh-Hans": "而事情的复杂程度，也远远超出了我最初的想象。",
+    "en": "And it certainly paints a much more complex picture than I ever imagined."
+  },
+  {
+    "id": 405,
+    "start": 1651.366,
+    "end": 1654.2,
+    "zh-Hans": "科尔卡渡口关闭，确实令人惋惜，",
+    "en": "The closure of Coalca Landing is unfortunate,"
+  },
+  {
+    "id": 406,
+    "start": 1654.2,
+    "end": 1657.533,
+    "zh-Hans": "但我不认为这是谁的失败。",
+    "en": "but I don't see it as a failure on anyone's part."
+  },
+  {
+    "id": 407,
+    "start": 1657.533,
+    "end": 1661.866,
+    "zh-Hans": "这种事情从来都没有表面看起来那么简单。",
+    "en": "These situations are never as simple as they appear on the surface."
+  },
+  {
+    "id": 408,
+    "start": 1661.866,
+    "end": 1664.466,
+    "zh-Hans": "尽管种种因素都对它不利，",
+    "en": "But even with all the factors working against it,"
+  },
+  {
+    "id": 409,
+    "start": 1664.466,
+    "end": 1668.966,
+    "zh-Hans": "科尔卡渡口仍有可能在将来某一天重新开放。",
+    "en": "Coalca Landing could potentially make a comeback someday in the future."
+  },
+  {
+    "id": 410,
+    "start": 1668.966,
+    "end": 1673.6,
+    "zh-Hans": "在我与威拉米特护河者的通信中，他们告诉我：",
+    "en": "In my correspondence with Willamette Riverkeeper, they told me, quote:"
+  },
+  {
+    "id": 411,
+    "start": 1673.6,
+    "end": 1678.966,
+    "zh-Hans": "“州公园与休闲部门未来可能会重开这里，但没有提出时间表。”",
+    "en": "\"At some point Oregon Parks & Rec may reopen it, but no timeline suggested.\""
+  },
+  {
+    "id": 412,
+    "start": 1678.966,
+    "end": 1682.1,
+    "zh-Hans": "威拉米特护河者的网站上也写道：",
+    "en": "Willamette River Keeper's website also says:"
+  },
+  {
+    "id": 413,
+    "start": 1682.1,
+    "end": 1685.6,
+    "zh-Hans": "“经过多年任由这些地块衰败的状况后，",
+    "en": "\"Today there is active interest by Oregon Parks & Rec in increasing"
+  },
+  {
+    "id": 414,
+    "start": 1685.6,
+    "end": 1690.733,
+    "zh-Hans": "州公园与休闲部门如今正积极考虑加强对这些土地的管理。”",
+    "en": "the management of these properties, after many years of letting these properties\nlanguish.\""
+  },
+  {
+    "id": 415,
+    "start": 1690.733,
+    "end": 1695.366,
+    "zh-Hans": "这最终会为科尔卡渡口带来什么，我们还得拭目以待。",
+    "en": "Whatever this ends up meaning for Coalca Landing, we'll have to wait and see."
+  },
+  {
+    "id": 416,
+    "start": 1695.366,
+    "end": 1697.766,
+    "zh-Hans": "但即使它再也不向公众开放，",
+    "en": "But even if it never reopens to the public,"
+  },
+  {
+    "id": 417,
+    "start": 1697.766,
+    "end": 1701.1,
+    "zh-Hans": "它仍然在履行一项有意义的使命。",
+    "en": "it'll still be fulfilling a noble purpose."
+  },
+  {
+    "id": 418,
+    "start": 1701.1,
+    "end": 1706.466,
+    "zh-Hans": "这些公园存在的初衷，就是保护河流的自然景观与生态环境。",
+    "en": "The whole point of these parks is to preserve the natural beauty and habitat of the\nriver."
+  },
+  {
+    "id": 419,
+    "start": 1706.466,
+    "end": 1708.9,
+    "zh-Hans": "随着大自然不断重新接管这座公园，",
+    "en": "And as nature continues to reclaim the park,"
+  },
+  {
+    "id": 420,
+    "start": 1708.9,
+    "end": 1714.133,
+    "zh-Hans": "它现在可能比过去一百多年来的任何时候，都更接近自然状态。",
+    "en": "it's probably closer to its natural state now than it's been in over 100 years."
+  },
+  {
+    "id": 421,
+    "start": 1714.133,
+    "end": 1718.866,
+    "zh-Hans": "至少，我认为我们可以从这一点得到些许安慰。",
+    "en": "So if nothing else, I think we can take some solace in that."
+  }
+]

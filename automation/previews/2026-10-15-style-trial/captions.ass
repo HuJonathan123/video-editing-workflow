@@ -1,0 +1,42 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Title,Arial,66,&H00FFFFFF,&H00FFFFFF,&H00100C09,&H90000000,1,0,0,0,100,100,0,0,1,3,1,8,60,60,120,1
+Style: TitleZH,Heiti TC,42,&H00D8FF72,&H00FFFFFF,&H00100C09,&H90000000,1,0,0,0,100,100,1,0,1,2,1,8,60,60,205,1
+Style: Caption,Arial,62,&H00FFFFFF,&H00FFFFFF,&H00000000,&H90000000,1,0,0,0,100,100,0,0,1,4,2,2,60,60,300,1
+Style: Chinese,Heiti TC,48,&H005CEAFF,&H00FFFFFF,&H00000000,&H90000000,1,0,0,0,100,100,0,0,1,3,1,2,60,60,215,1
+Style: Brand,Arial,48,&H00FFFFFF,&H00FFFFFF,&H00100C09,&H90000000,1,0,0,0,100,100,1,0,1,2,1,5,0,0,0,1
+Style: Label,Arial,29,&H00FFFFFF,&H00FFFFFF,&H00100C09,&H90000000,1,0,0,0,100,100,2,0,1,1,0,7,0,0,0,1
+Style: Credit,Arial,25,&H00B9ABA2,&H00FFFFFF,&H00100C09,&H90000000,0,0,0,0,100,100,0,0,1,1,0,5,0,0,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 3,0:00:07.74,0:00:09.74,Caption,,0,0,0,,{\fscx108\fscy108\t(0,100,\fscx100\fscy100)}Oh my days!
+Dialogue: 3,0:00:09.74,0:00:12.08,Caption,,0,0,0,,{\fscx108\fscy108\t(0,100,\fscx100\fscy100)}[shouting]
+Dialogue: 3,0:00:15.92,0:00:17.26,Caption,,0,0,0,,{\fscx108\fscy108\t(0,100,\fscx100\fscy100)}Let's go!
+Dialogue: 3,0:00:17.26,0:00:18.10,Caption,,0,0,0,,{\fscx108\fscy108\t(0,100,\fscx100\fscy100)}Come on!
+Dialogue: 3,0:00:07.74,0:00:09.74,Chinese,,0,0,0,,我的天啊！
+Dialogue: 3,0:00:09.74,0:00:12.08,Chinese,,0,0,0,,［喊叫聲］
+Dialogue: 3,0:00:15.92,0:00:17.26,Chinese,,0,0,0,,太好了！
+Dialogue: 3,0:00:17.26,0:00:18.10,Chinese,,0,0,0,,來吧！
+Dialogue: 1,0:00:00.00,0:00:02.40,Title,,0,0,0,,{\fscx108\fscy108\t(0,100,\fscx100\fscy100)}4–4. STOPPAGE TIME.
+Dialogue: 1,0:00:00.00,0:00:02.40,TitleZH,,0,0,0,,四比四，補時最後一搏。
+Dialogue: 1,0:00:02.40,0:00:07.00,Title,,0,0,0,,{\fscx108\fscy108\t(0,100,\fscx100\fscy100)}ONE LAST ATTACK.
+Dialogue: 1,0:00:02.40,0:00:07.00,TitleZH,,0,0,0,,最後一波攻勢。
+Dialogue: 1,0:00:09.30,0:00:12.70,Title,,0,0,0,,{\fscx108\fscy108\t(0,100,\fscx100\fscy100)}THE WINNER.
+Dialogue: 1,0:00:09.30,0:00:12.70,TitleZH,,0,0,0,,補時絕殺！
+Dialogue: 1,0:00:12.70,0:00:14.10,Title,,0,0,0,,{\fscx108\fscy108\t(0,100,\fscx100\fscy100)}4–4  →  5–4
+Dialogue: 1,0:00:12.70,0:00:14.10,TitleZH,,0,0,0,,反超比分。
+Dialogue: 1,0:00:14.10,0:00:15.92,Title,,0,0,0,,{\fscx108\fscy108\t(0,100,\fscx100\fscy100)}SECONDS LEFT.
+Dialogue: 1,0:00:14.10,0:00:15.92,TitleZH,,0,0,0,,最後幾秒。
+Dialogue: 1,0:00:15.92,0:00:18.15,Title,,0,0,0,,{\fscx108\fscy108\t(0,100,\fscx100\fscy100)}FULL TIME.
+Dialogue: 1,0:00:15.92,0:00:18.15,TitleZH,,0,0,0,,完場，拿下勝利。
+Dialogue: 1,0:00:18.15,0:00:18.80,Title,,0,0,0,,{\fscx108\fscy108\t(0,100,\fscx100\fscy100)}WHAT A FINISH.
+Dialogue: 1,0:00:18.15,0:00:18.80,TitleZH,,0,0,0,,這個收尾太狠了。
+Dialogue: 4,0:00:00.00,0:00:18.80,Brand,,0,0,0,,{\pos(540,295)}hujohnclip_
+Dialogue: 1,0:00:00.00,0:00:18.80,Label,,0,0,0,,{\pos(38,985)\c&H00D8FF72&}SPEED
+Dialogue: 1,0:00:00.00,0:00:18.80,Label,,0,0,0,,{\pos(727,1010)}EZE
+Dialogue: 1,0:00:00.00,0:00:18.80,Credit,,0,0,0,,{\pos(540,1785)}SOURCE: ISHOWSPEED  ·  SPEED VS. EZE

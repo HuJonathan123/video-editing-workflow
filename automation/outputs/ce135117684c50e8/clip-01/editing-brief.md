@@ -1,0 +1,1 @@
+Apply learning.json opening experiment: begin at the specific stoppage-time attack. No unrelated setup, preserve the scored goal and final winner indicator. Original audio is quiet during short female introduction, and remains present afterward. Bilingual hook and captions. Source marker is limited to one viewer / 12 comment likes; not a retention hotspot.

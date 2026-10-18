@@ -1,0 +1,43 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: EN,Arial Black,82,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,1,0,0,0,100,100,-1,0,1,7,3,5,0,0,0,1
+Style: ZH,Heiti TC,63,&H0000EAFF,&H00FFFFFF,&H00000000,&H80000000,1,0,0,0,100,100,1,0,1,5,2,5,0,0,0,1
+Style: Watermark,Arial,46,&HA6FFFFFF,&HA6FFFFFF,&HD0000000,&HE0000000,1,0,0,0,100,100,1,0,1,1,0,5,0,0,0,1
+Style: Credit,Arial,25,&H50FFFFFF,&H00FFFFFF,&H80000000,&HA0000000,0,0,0,0,100,100,1,0,1,1,0,5,0,0,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 3,0:00:00.00,0:00:01.55,EN,,0,0,0,,{\pos(540,730)\frz-2\fscx116\fscy116\t(0,110,\fscx100\fscy100\frz0)}I'M SO HAPPY
+Dialogue: 3,0:00:00.00,0:00:01.55,ZH,,0,0,0,,{\pos(540,855)\frz2\fscx116\fscy116\t(0,110,\fscx100\fscy100\frz0)}真的太開心了
+Dialogue: 3,0:00:01.55,0:00:04.00,EN,,0,0,0,,{\pos(540,730)\frz-2\fscx116\fscy116\t(0,110,\fscx100\fscy100\frz0)}TO PURCHASE\NTHIS CAR!
+Dialogue: 3,0:00:01.55,0:00:04.00,ZH,,0,0,0,,{\pos(540,855)\frz2\fscx116\fscy116\t(0,110,\fscx100\fscy100\frz0)}終於買到這部車！
+Dialogue: 3,0:00:04.00,0:00:07.20,EN,,0,0,0,,{\pos(540,730)\frz-2\fscx116\fscy116\t(0,110,\fscx100\fscy100\frz0)}THREE… TWO… ONE!
+Dialogue: 3,0:00:04.00,0:00:07.20,ZH,,0,0,0,,{\pos(540,855)\frz2\fscx116\fscy116\t(0,110,\fscx100\fscy100\frz0)}三…二…一！
+Dialogue: 3,0:00:08.16,0:00:11.24,EN,,0,0,0,,{\pos(540,730)\frz-2\fscx116\fscy116\t(0,110,\fscx100\fscy100\frz0)}{\c&H005C4CFF&}OH MY GOD!
+Dialogue: 3,0:00:08.16,0:00:11.24,ZH,,0,0,0,,{\pos(540,855)\frz2\fscx116\fscy116\t(0,110,\fscx100\fscy100\frz0)}我的天啊！
+Dialogue: 3,0:00:11.24,0:00:13.46,EN,,0,0,0,,{\pos(540,730)\frz-2\fscx116\fscy116\t(0,110,\fscx100\fscy100\frz0)}[LAUGHING]
+Dialogue: 3,0:00:11.24,0:00:13.46,ZH,,0,0,0,,{\pos(540,855)\frz2\fscx116\fscy116\t(0,110,\fscx100\fscy100\frz0)}［笑聲］
+Dialogue: 3,0:00:13.46,0:00:16.42,EN,,0,0,0,,{\pos(540,730)\frz-2\fscx116\fscy116\t(0,110,\fscx100\fscy100\frz0)}HOW DO YOU\NDRIVE THIS THING?
+Dialogue: 3,0:00:13.46,0:00:16.42,ZH,,0,0,0,,{\pos(540,855)\frz2\fscx116\fscy116\t(0,110,\fscx100\fscy100\frz0)}這部車到底怎麼開？
+Dialogue: 3,0:00:16.42,0:00:18.34,EN,,0,0,0,,{\pos(540,730)\frz-2\fscx116\fscy116\t(0,110,\fscx100\fscy100\frz0)}REALLY\NCAREFULLY.
+Dialogue: 3,0:00:16.42,0:00:18.34,ZH,,0,0,0,,{\pos(540,855)\frz2\fscx116\fscy116\t(0,110,\fscx100\fscy100\frz0)}要非常、小心。
+Dialogue: 3,0:00:18.34,0:00:21.46,EN,,0,0,0,,{\pos(540,730)\frz-2\fscx116\fscy116\t(0,110,\fscx100\fscy100\frz0)}NO BUMPS. NO HILLS.
+Dialogue: 3,0:00:18.34,0:00:21.46,ZH,,0,0,0,,{\pos(540,855)\frz2\fscx116\fscy116\t(0,110,\fscx100\fscy100\frz0)}不能過顛簸路，也不能上斜。
+Dialogue: 3,0:00:21.66,0:00:23.26,EN,,0,0,0,,{\pos(540,730)\frz-2\fscx116\fscy116\t(0,110,\fscx100\fscy100\frz0)}NO BUMPS\NOR HILLS?
+Dialogue: 3,0:00:21.66,0:00:23.26,ZH,,0,0,0,,{\pos(540,855)\frz2\fscx116\fscy116\t(0,110,\fscx100\fscy100\frz0)}顛簸、斜路都不行？
+Dialogue: 3,0:00:23.26,0:00:25.10,EN,,0,0,0,,{\pos(540,730)\frz-2\fscx116\fscy116\t(0,110,\fscx100\fscy100\frz0)}NO SHARP TURNING.
+Dialogue: 3,0:00:23.26,0:00:25.10,ZH,,0,0,0,,{\pos(540,855)\frz2\fscx116\fscy116\t(0,110,\fscx100\fscy100\frz0)}不能急轉彎。
+Dialogue: 3,0:00:25.10,0:00:26.58,EN,,0,0,0,,{\pos(540,730)\frz-2\fscx116\fscy116\t(0,110,\fscx100\fscy100\frz0)}85 MILES AN HOUR.
+Dialogue: 3,0:00:25.10,0:00:26.58,ZH,,0,0,0,,{\pos(540,855)\frz2\fscx116\fscy116\t(0,110,\fscx100\fscy100\frz0)}時速八十五英里。
+Dialogue: 3,0:00:26.58,0:00:29.06,EN,,0,0,0,,{\pos(540,730)\frz-2\fscx116\fscy116\t(0,110,\fscx100\fscy100\frz0)}{\c&H005C4CFF&}NO EMERGENCY\NBRAKE.
+Dialogue: 3,0:00:26.58,0:00:29.06,ZH,,0,0,0,,{\pos(540,855)\frz2\fscx116\fscy116\t(0,110,\fscx100\fscy100\frz0)}而且沒有手煞車。
+Dialogue: 3,0:00:29.06,0:00:30.54,EN,,0,0,0,,{\pos(540,730)\frz-2\fscx116\fscy116\t(0,110,\fscx100\fscy100\frz0)}{\c&H005C4CFF&}OH S***.
+Dialogue: 3,0:00:29.06,0:00:30.54,ZH,,0,0,0,,{\pos(540,855)\frz2\fscx116\fscy116\t(0,110,\fscx100\fscy100\frz0)}哇，糟了。
+Dialogue: 3,0:00:30.54,0:00:31.24,EN,,0,0,0,,{\pos(540,730)\frz-2\fscx116\fscy116\t(0,110,\fscx100\fscy100\frz0)}{\c&H005C4CFF&}*NO HANDBRAKE?!*
+Dialogue: 3,0:00:30.54,0:00:31.24,ZH,,0,0,0,,{\pos(540,855)\frz2\fscx116\fscy116\t(0,110,\fscx100\fscy100\frz0)}＊沒有手煞車？！＊
+Dialogue: 5,0:00:00.00,0:00:31.24,Watermark,,0,0,0,,{\pos(540,1040)}hujohnclip_
+Dialogue: 4,0:00:00.00,0:00:31.24,Credit,,0,0,0,,{\pos(540,1810)}SOURCE: KAI CENAT LIVE · NEW CAR REVEAL

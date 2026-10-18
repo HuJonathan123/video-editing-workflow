@@ -1,0 +1,38 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Dialogue,Heiti SC,48,&H00FFFFFF,&H00FFFFFF,&H00101010,&H80000000,0,0,0,0,100,100,0,0,1,2.8,0.6,2,90,90,66,1
+Style: Note,Heiti SC,30,&H00FFFFFF,&H00FFFFFF,&H00101010,&H80000000,0,0,0,0,100,100,0,0,1,2,0,7,45,45,35,1
+Style: Screen,Heiti SC,40,&H00FFFFFF,&H00FFFFFF,&H00101010,&H80000000,0,0,0,0,100,100,0,0,1,2.5,0,8,50,50,40,1
+Style: Watermark,Arial,30,&HA6FFFFFF,&HA6FFFFFF,&HA6000000,&HFF000000,0,0,0,0,100,100,0,0,1,0.6,0,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 3,0:00:00.00,0:00:02.40,Dialogue,,0,0,0,,在俄勒冈州的威拉米特河畔，
+Dialogue: 3,0:00:02.40,0:00:05.50,Dialogue,,0,0,0,,河道里程30.7英里处的树林间，
+Dialogue: 3,0:00:05.50,0:00:08.77,Dialogue,,0,0,0,,藏着一处被遗忘的旧日遗迹。
+Dialogue: 3,0:00:08.77,0:00:10.73,Dialogue,,0,0,0,,这里就是科尔卡渡口（Coalca Landing），
+Dialogue: 3,0:00:10.73,0:00:14.90,Dialogue,,0,0,0,,一片已被弃置多年的小型自然保护地。
+Dialogue: 3,0:00:14.90,0:00:17.37,Dialogue,,0,0,0,,自从知道这座公园的存在，
+Dialogue: 3,0:00:17.37,0:00:21.03,Dialogue,,0,0,0,,我就一直想查清它何时关闭，又为何关闭。
+Dialogue: 3,0:00:21.03,0:00:23.20,Dialogue,,0,0,0,,相关资料一直很难找，
+Dialogue: 3,0:00:23.20,0:00:26.30,Dialogue,,0,0,0,,但我终于拼凑出了足够的线索，
+Dialogue: 3,0:00:26.30,0:00:29.87,Dialogue,,0,0,0,,让我们大致了解这里究竟发生了什么。
+Dialogue: 3,0:00:41.73,0:00:44.13,Dialogue,,0,0,0,,几年前，我在查看谷歌地图，
+Dialogue: 3,0:00:44.13,0:00:46.50,Dialogue,,0,0,0,,看的是波特兰都会区一带，
+Dialogue: 3,0:00:46.50,0:00:50.03,Dialogue,,0,0,0,,具体是坎比与俄勒冈城之间的区域。
+Dialogue: 3,0:00:50.03,0:00:55.37,Dialogue,,0,0,0,,俄勒冈州99E公路沿着河流，\N在两座城市之间延伸约7英里。
+Dialogue: 3,0:00:55.37,0:00:59.83,Dialogue,,0,0,0,,沿途风景虽好，却没什么特别的去处。
+Dialogue: 0,0:00:00.00,0:00:59.83,Watermark,,0,0,0,,{\pos(960,540)}hujohnclip_
+Dialogue: 1,0:00:00.00,0:00:06.00,Note,,0,0,0,,世界遗忘角落 01 · 样片\N原片：Peter Dibble｜2021年调查记录
+Dialogue: 2,0:00:21.40,0:00:24.70,Screen,,0,0,0,,{\an7\pos(1400,360)\fs32}旧入口告示\N仅供日间使用\N开放时间7:00–21:00\N禁止生火、露营
+Dialogue: 2,0:00:31.40,0:00:38.10,Screen,,0,0,0,,{\an8\pos(960,640)\fs46}解开科尔卡渡口之谜
+Dialogue: 2,0:00:41.73,0:00:44.13,Screen,,0,0,0,,{\an7\pos(70,100)\fs36}波特兰都会区
+Dialogue: 2,0:00:44.13,0:00:50.03,Screen,,0,0,0,,{\an7\pos(70,100)\fs36}调查区域：坎比—俄勒冈城
+Dialogue: 2,0:00:50.03,0:00:55.37,Screen,,0,0,0,,{\an7\pos(70,100)\fs36}红线：俄勒冈州99E公路

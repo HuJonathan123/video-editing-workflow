@@ -1,0 +1,781 @@
+{
+  "ce0b279a6e94cbac3893": {
+    "clip_folder": "/Users/jonathanhu/Documents/ChatGPT/剪片/automation/outputs/f5034ba4aa72ea09/clip-01",
+    "source_video_id": "RJzspH1rAbc",
+    "ranges": [
+      [
+        3281.36,
+        3289.6
+      ],
+      [
+        3297.44,
+        3338.24
+      ]
+    ],
+    "event": "speed-vr-choir-headset-removal",
+    "video_sha256": "4f25d90770c53fcb3619c1314fc2a6ce46dc88fd4abea08d25640da603e33614",
+    "state": "committed",
+    "created_at": "2026-10-14T16:09:37.025790+00:00",
+    "platforms": {
+      "youtube": {
+        "status": "published",
+        "id": "n5r5m8Ll2kE",
+        "url": "https://www.youtube.com/shorts/n5r5m8Ll2kE",
+        "publish_at": "2026-10-15T00:10:00+08:00",
+        "verified_at": "2026-10-15T16:03:37.177110+08:00"
+      },
+      "tiktok": {
+        "status": "published",
+        "updated_at": "2026-10-14T16:19:50.447470+00:00",
+        "id": "7696558444777671950",
+        "url": "https://www.tiktok.com/@hujohnclip_/video/7696558444777671950",
+        "publish_at": "2026-10-15T00:17:00+08:00"
+      }
+    }
+  },
+  "3ebf8be715f93fb5ef68": {
+    "clip_folder": "/Users/jonathanhu/Documents/ChatGPT/剪片/automation/outputs/1af8ceea74d8b38c/clip-01",
+    "source_video_id": "RJzspH1rAbc",
+    "ranges": [
+      [
+        5941.84,
+        5959.36
+      ]
+    ],
+    "event": "speed-paid-hate-one-line-response",
+    "video_sha256": "73160ea1e7616240575ca6a70753e8f0cef7058676ee8e964a598d119dbb1962",
+    "state": "committed",
+    "created_at": "2026-10-14T16:09:37.033918+00:00",
+    "platforms": {
+      "youtube": {
+        "status": "published",
+        "id": "i7nsrgQxJiI",
+        "url": "https://www.youtube.com/shorts/i7nsrgQxJiI",
+        "publish_at": "2026-10-15T06:10:00+08:00",
+        "verified_at": "2026-10-15T16:03:37.177110+08:00"
+      },
+      "tiktok": {
+        "status": "published",
+        "updated_at": "2026-10-14T16:22:19.418166+00:00",
+        "id": "7696559309588532494",
+        "url": "https://www.tiktok.com/@hujohnclip_/video/7696559309588532494",
+        "publish_at": "2026-10-15T00:20:00+08:00"
+      }
+    }
+  },
+  "483d8452977ffeb18246": {
+    "clip_folder": "/Users/jonathanhu/Documents/ChatGPT/剪片/automation/outputs/ce135117684c50e8/clip-01",
+    "source_video_id": "l8MO4SLaLU8",
+    "ranges": [
+      [
+        5206.0,
+        5245.0
+      ]
+    ],
+    "event": "speed-eze-fc-stoppage-time-5-4-winner",
+    "video_sha256": "b944b4c64776785e025ac1346dbf2a8be1bc71974a69a5cd2533a23f4202300f",
+    "state": "committed",
+    "created_at": "2026-10-15T01:18:11.865050+00:00",
+    "platforms": {
+      "youtube": {
+        "status": "published",
+        "updated_at": "2026-10-15T01:20:59.014443+00:00",
+        "metricool_post_id": 396414897,
+        "metricool_post_uuid": "3781569229606896096",
+        "publish_at": "2026-10-15T09:20:00+08:00",
+        "id": "UHzMCcDkIho",
+        "url": "https://www.youtube.com/shorts/UHzMCcDkIho",
+        "verified_at": "2026-10-15T16:03:37.177110+08:00"
+      },
+      "tiktok": {
+        "status": "published",
+        "updated_at": "2026-10-15T01:22:14.972508+00:00",
+        "metricool_post_id": 396414897,
+        "metricool_post_uuid": "3781569229606896096",
+        "publish_at": "2026-10-15T09:20:00+08:00",
+        "id": "7696698273263815950",
+        "url": "https://www.tiktok.com/@hujohnclip_/video/7696698273263815950"
+      }
+    }
+  },
+  "7a01801df337ff2425e4": {
+    "clip_folder": "/Users/jonathanhu/Documents/ChatGPT/剪片/automation/outputs/cc03184bd196ed33/clip-01",
+    "source_video_id": "MBod0tK46Js",
+    "ranges": [
+      [
+        4078.0,
+        4136.0
+      ]
+    ],
+    "event": "speed-kvara-santai-language-question",
+    "video_sha256": "c02c3bf85302a5addfc939fd1f219569117d314db437cffbb6d72a1a6d4a4aea",
+    "state": "committed",
+    "created_at": "2026-10-15T08:18:13.948771+00:00",
+    "platforms": {
+      "youtube": {
+        "status": "published",
+        "updated_at": "2026-10-15T08:22:28.167512+00:00",
+        "metricool_post_id": 396605788,
+        "metricool_post_uuid": "8772292309331364155",
+        "publish_at": "2026-10-15T16:20:00+08:00",
+        "id": "WNZ5rWmdcuY",
+        "url": "https://www.youtube.com/shorts/WNZ5rWmdcuY"
+      },
+      "tiktok": {
+        "status": "published",
+        "updated_at": "2026-10-15T08:22:28.202160+00:00",
+        "metricool_post_id": 396605788,
+        "metricool_post_uuid": "8772292309331364155",
+        "publish_at": "2026-10-15T16:20:00+08:00",
+        "id": "7696806158949977357",
+        "url": "https://www.tiktok.com/@hujohnclip_/video/7696806158949977357"
+      }
+    }
+  },
+  "659f693d6b5cde1f51dd": {
+    "clip_folder": "/Users/jonathanhu/Documents/ChatGPT/剪片/automation/outputs/kai-outlast-style-approved-20261015/clip-01",
+    "source_video_id": "tsyYZd8oXs4",
+    "ranges": [
+      [
+        1478.8,
+        1481.0
+      ],
+      [
+        1485.2,
+        1488.7
+      ],
+      [
+        1488.7,
+        1492.2
+      ],
+      [
+        1494.4,
+        1496.4
+      ],
+      [
+        1511.0,
+        1515.4
+      ]
+    ],
+    "event": "kai-outlast-library-door-scare-setup-shifted",
+    "video_sha256": "418c55fd9f741ecd579d63335f63ded05d6d61854cc9d5e3f8540c523601e7eb",
+    "state": "committed",
+    "created_at": "2026-10-16T00:02:35.386210+00:00",
+    "platforms": {
+      "youtube": {
+        "status": "published",
+        "updated_at": "2026-10-16T01:03:34.619442+00:00",
+        "publish_at": "2026-10-16T09:00:00+08:00",
+        "scheduler_status": "published",
+        "scheduler_post_id": 397306773,
+        "provider_status": "PUBLISHED",
+        "note": "Existing 09:00 schedule verified published; do not resubmit.",
+        "id": "MxOYeZ04RHE",
+        "url": "https://www.youtube.com/shorts/MxOYeZ04RHE"
+      },
+      "tiktok": {
+        "status": "published",
+        "updated_at": "2026-10-16T01:04:19.548448+00:00",
+        "publish_at": "2026-10-16T09:00:00+08:00",
+        "scheduler_status": "published",
+        "scheduler_post_id": 397306773,
+        "provider_status": "PUBLISHED",
+        "note": "Existing 09:00 schedule verified published; do not resubmit.",
+        "id": "7697064784277015822",
+        "url": "https://www.tiktok.com/@hujohnclip_/video/7697064784277015822"
+      },
+      "bilibili": {
+        "status": "failed",
+        "updated_at": "2026-10-16T06:48:33.354476+00:00"
+      }
+    },
+    "scheduler": {
+      "name": "metricool",
+      "status": "published",
+      "post_id": 397306773,
+      "post_uuid": "2481052310770241210",
+      "publish_at": "2026-10-16T09:00:00+08:00",
+      "verified_at": "2026-10-16T09:04:19.583576+08:00",
+      "planner_url": "https://app.metricool.com/planner/calendar?blogId=7402647&openWithPostUuid=2481052310770241210"
+    }
+  },
+  "512249158958c7458dab": {
+    "clip_folder": "/Users/jonathanhu/Documents/ChatGPT/剪片/automation/outputs/speed-palmer-no-more-clips-20261016/clip-01",
+    "source_video_id": "L6S9Vb3RLy4",
+    "ranges": [
+      [
+        5532.02,
+        5534.13
+      ],
+      [
+        5593.55,
+        5596.4
+      ],
+      [
+        5606.15,
+        5612.0
+      ],
+      [
+        5612.0,
+        5618.3
+      ],
+      [
+        5622.35,
+        5625.05
+      ],
+      [
+        5661.7,
+        5663.5
+      ]
+    ],
+    "event": "speed-palmer-no-more-clips-controller-reaction-3-9",
+    "video_sha256": "0ea2ca95506279260d07ad286fad6dacb731dc6d0bdeb2ca6f27eb92418d7ed1",
+    "state": "committed",
+    "created_at": "2026-10-16T08:20:58.616400+00:00",
+    "platforms": {
+      "youtube": {
+        "status": "published",
+        "updated_at": "2026-10-16T08:24:47.413257+00:00",
+        "id": "ZD5k6LKdyWw",
+        "url": "https://www.youtube.com/shorts/ZD5k6LKdyWw",
+        "publish_at": "2026-10-16T16:24:00+08:00"
+      },
+      "tiktok": {
+        "status": "published",
+        "updated_at": "2026-10-16T08:26:36.107299+00:00",
+        "id": "7697178298182389006",
+        "url": "https://www.tiktok.com/@hujohnclip_/video/7697178298182389006",
+        "publish_at": "2026-10-16T16:24:00+08:00"
+      },
+      "bilibili": {
+        "status": "published",
+        "updated_at": "2026-10-17T01:08:16.374814+00:00",
+        "id": "BV1gcJ86XEyU",
+        "url": "https://www.bilibili.com/video/BV1gcJ86XEyU"
+      }
+    },
+    "scheduler": {
+      "name": "metricool",
+      "post_id": 397521893,
+      "post_uuid": "-1080821142823285353",
+      "publish_at": "2026-10-16T16:24:00+08:00",
+      "status": "published",
+      "planner_url": "https://app.metricool.com/planner/calendar?blogId=7402647&openWithPostUuid=-1080821142823285353",
+      "verified_at": "2026-10-16T16:26:36.150343+08:00"
+    },
+    "pending_platforms": []
+  },
+  "d8296bd3dde16dcc69c8": {
+    "clip_folder": "/Users/jonathanhu/Documents/ChatGPT/剪片/automation/outputs/kai-narrow-car-reveal-20261017/clip-01",
+    "source_video_id": "Od9g7XfjiHg",
+    "ranges": [
+      [
+        1638.22,
+        1642.22
+      ],
+      [
+        1670.24,
+        1679.7
+      ],
+      [
+        1699.4,
+        1707.6
+      ],
+      [
+        1708.72,
+        1713.64
+      ],
+      [
+        1714.76,
+        1718.72
+      ]
+    ],
+    "event": "kai-new-narrow-car-reveal-no-emergency-brake",
+    "video_sha256": "9f04ceee1ad3a868b88909ce7d2887b86c4c98afde048dcd0b6635751f9aa5ad",
+    "state": "committed",
+    "created_at": "2026-10-16T17:38:07.367645+00:00",
+    "platforms": {
+      "youtube": {
+        "status": "published",
+        "updated_at": "2026-10-16T17:41:28.945563+00:00",
+        "id": "0Ay5K-hYuQY",
+        "url": "https://www.youtube.com/shorts/0Ay5K-hYuQY"
+      },
+      "bilibili": {
+        "status": "published",
+        "updated_at": "2026-10-16T17:42:43.355006+00:00",
+        "id": "BV1pBJb6BE8H",
+        "url": "https://www.bilibili.com/video/BV1pBJb6BE8H"
+      },
+      "tiktok": {
+        "status": "published",
+        "updated_at": "2026-10-16T17:43:29.837189+00:00",
+        "id": "7697322230396488974",
+        "url": "https://www.tiktok.com/@hujohnclip_/video/7697322230396488974"
+      }
+    },
+    "pending_platforms": [],
+    "verified_all_platforms_at": "2026-10-16T17:43:29.867883+00:00"
+  },
+  "39e1726e9906e4cce86b": {
+    "clip_folder": "/Users/jonathanhu/Documents/ChatGPT/剪片/automation/outputs/kai-bike-brake-bill-20261017/clip-01",
+    "source_video_id": "Od9g7XfjiHg",
+    "ranges": [
+      [
+        13890.2,
+        13897.8
+      ],
+      [
+        13897.8,
+        13907.1
+      ],
+      [
+        13908.65,
+        13912.0
+      ],
+      [
+        13940.65,
+        13950.32
+      ]
+    ],
+    "event": "kai-bike-test-tipover-brake-lever-payment",
+    "video_sha256": "c7a4ff4e97ce09e0cd687b5d5ef85d5f3f5f5cb3203d27b2abec33e96a0cb3d7",
+    "state": "committed",
+    "created_at": "2026-10-17T01:20:01.686286+00:00",
+    "platforms": {
+      "youtube": {
+        "status": "published",
+        "updated_at": "2026-10-17T01:26:23.847808+00:00",
+        "id": "6yTB7uV0yQU",
+        "url": "https://www.youtube.com/shorts/6yTB7uV0yQU",
+        "publish_at": "2026-10-17T09:21:59+08:00"
+      },
+      "bilibili": {
+        "status": "published",
+        "updated_at": "2026-10-17T01:26:23.883487+00:00",
+        "id": "BV16SJY62EYN",
+        "url": "https://www.bilibili.com/video/BV16SJY62EYN",
+        "publish_at": "2026-10-17T09:23:09+08:00"
+      },
+      "tiktok": {
+        "status": "published",
+        "updated_at": "2026-10-17T01:28:45.710877+00:00",
+        "id": "7697441979944242445",
+        "url": "https://www.tiktok.com/@hujohnclip_/video/7697441979944242445",
+        "publish_at": "2026-10-17T09:26:00+08:00"
+      }
+    },
+    "scheduler": {
+      "name": "metricool_tiktok_only",
+      "post_id": 398249725,
+      "post_uuid": "-3930728632331451384",
+      "publish_at": "2026-10-17T09:26:00+08:00",
+      "status": "published",
+      "planner_url": "https://app.metricool.com/planner/calendar?blogId=7402647&openWithPostUuid=-3930728632331451384",
+      "verified_at": "2026-10-17T09:28:45.641104+08:00"
+    },
+    "pending_platforms": [],
+    "verified_all_platforms_at": "2026-10-17T09:28:45.641104+08:00"
+  },
+  "7c506190ef789a7ae8ec": {
+    "clip_folder": "/Users/jonathanhu/Documents/ChatGPT/剪片/automation/variety/XHIqdEfCi4s/ep01",
+    "source_video_id": "XHIqdEfCi4s",
+    "ranges": [
+      [
+        0.0,
+        1197.663
+      ]
+    ],
+    "event": "kpop-variety-XHIqdEfCi4s-ep1",
+    "video_sha256": "795988cc5e10aba7b107c3eabe86435aa9528ec2f5d41f58360c39645e6de5e7",
+    "state": "committed",
+    "created_at": "2026-10-17T06:31:43.383097+00:00",
+    "platforms": {
+      "bilibili": {
+        "status": "published",
+        "updated_at": "2026-10-17T08:06:16.985822+00:00",
+        "id": "BV1mdJe6hEDh",
+        "url": "https://www.bilibili.com/video/BV1mdJe6hEDh",
+        "archive_state": 0
+      }
+    }
+  },
+  "13bcbb59f794e82e0dde": {
+    "clip_folder": "/Users/jonathanhu/Documents/ChatGPT/剪片/automation/outputs/speed-cole-pause-goal-20261017/clip-01",
+    "source_video_id": "L6S9Vb3RLy4",
+    "ranges": [
+      [
+        2779.0,
+        2790.4
+      ],
+      [
+        2800.2,
+        2806.85
+      ],
+      [
+        2812.2,
+        2819.4
+      ],
+      [
+        2821.45,
+        2825.2
+      ],
+      [
+        2837.8,
+        2843.45
+      ]
+    ],
+    "event": "speed-cole-trick-goal-pause-and-lock-in",
+    "video_sha256": "9542804d4ddec803ca53580b6e3edfacf2a9c3d1aa7e622218066907fd765bba",
+    "state": "committed",
+    "created_at": "2026-10-17T08:07:51.837196+00:00",
+    "platforms": {
+      "youtube": {
+        "status": "published",
+        "updated_at": "2026-10-17T09:04:44.570396+00:00",
+        "revision": "black-kinetic-v2",
+        "id": "0IfYhNT2Z_Y",
+        "url": "https://www.youtube.com/shorts/0IfYhNT2Z_Y",
+        "publish_at": "2026-10-17T09:03:41+00:00"
+      },
+      "tiktok": {
+        "status": "published",
+        "updated_at": "2026-10-17T09:06:56.146037+00:00",
+        "publish_at": "2026-10-17T17:05:00+08:00",
+        "id": "7697560108900879630",
+        "metricool_post_id": 398395686,
+        "metricool_post_uuid": "-439637288725622926",
+        "revision": "black-kinetic-v2",
+        "url": "https://www.tiktok.com/@hujohnclip_/video/7697560108900879630"
+      }
+    },
+    "superseded_versions": [
+      {
+        "video_sha256": "6953f6e979e342ab793772b3f6ab59d423bf17d87dd429e24b36cb27e8af88d6",
+        "youtube": {
+          "state": "superseded_unlisted",
+          "tool": "social-auto-upload",
+          "video_sha256": "6953f6e979e342ab793772b3f6ab59d423bf17d87dd429e24b36cb27e8af88d6",
+          "publication_history_key": "13bcbb59f794e82e0dde",
+          "started_at": "2026-10-17T08:56:49.771834+00:00",
+          "published_verified": true,
+          "cli_returncode": 0,
+          "response_at": "2026-10-17T08:57:40.658610+00:00",
+          "raw_receipt": "/Users/jonathanhu/Documents/ChatGPT/剪片/automation/outputs/speed-cole-pause-goal-20261017/clip-01/youtube-social-auto-upload-receipt.log",
+          "youtube_video_id": "Xr17zjSMc_M",
+          "youtube_url": "https://www.youtube.com/shorts/Xr17zjSMc_M",
+          "studio_visibility": "公開",
+          "channel_id": "UCbsxIbg9Y2h7BO1vcB3ZxUQ",
+          "verified_at": "2026-10-17T09:00:42.360036+00:00",
+          "visibility": "unlisted",
+          "unlisted_verified": true,
+          "unlisted_verified_at": "2026-10-17T09:02:52.379080+00:00",
+          "user_requested_replacement": true
+        },
+        "reason": "User requested black background, expressive captions and smaller Chinese; old version unlisted before replacement."
+      }
+    ],
+    "active_revision_folder": "/Users/jonathanhu/Documents/ChatGPT/剪片/automation/outputs/speed-cole-pause-goal-20261017/clip-01/revision-black-kinetic-v2"
+  },
+  "effd028e4bc04a1dcbfa": {
+    "clip_folder": "/Users/jonathanhu/Documents/ChatGPT/剪片/automation/variety/XHIqdEfCi4s/ep02",
+    "source_video_id": "XHIqdEfCi4s",
+    "ranges": [
+      [
+        1197.663,
+        2397.317
+      ]
+    ],
+    "event": "kpop-variety-XHIqdEfCi4s-ep2",
+    "video_sha256": "d824bbf84b07646dbd92daed5d9af26abb7ec648b8ffdfce64e071ed8996f1fe",
+    "state": "committed",
+    "created_at": "2026-10-17T08:50:47.474161+00:00",
+    "platforms": {
+      "bilibili": {
+        "status": "published",
+        "publish_at": "2026-10-17T17:00:00+08:00",
+        "updated_at": "2026-10-17T11:59:25.148410+00:00",
+        "id": "BV1XNJe6iE1E",
+        "url": "https://www.bilibili.com/video/BV1XNJe6iE1E",
+        "platform_dtime": 0,
+        "archive_state": 0
+      }
+    }
+  },
+  "d802338f14bbb81205f5": {
+    "clip_folder": "/Users/jonathanhu/Documents/ChatGPT/剪片/automation/variety/XHIqdEfCi4s/ep03",
+    "source_video_id": "XHIqdEfCi4s",
+    "ranges": [
+      [
+        2397.317,
+        3594.225
+      ]
+    ],
+    "event": "kpop-variety-XHIqdEfCi4s-ep3",
+    "video_sha256": "7d1245e7e1600342e300f14658174867a081c8b2baa15b13a0666d37379d5723",
+    "state": "committed",
+    "created_at": "2026-10-17T21:57:44.954177+00:00",
+    "platforms": {
+      "bilibili": {
+        "status": "failed",
+        "publish_at": null,
+        "updated_at": "2026-10-18T02:55:31.824759+00:00",
+        "id": "BV1aiJz6SEXJ",
+        "url": "https://www.bilibili.com/video/BV1aiJz6SEXJ",
+        "platform_dtime": 0,
+        "archive_state": -2,
+        "no_automatic_reupload": true,
+        "current_revision_sha256": "29a23cceceb98b336c7b95c284f973e0adcef4017c9048fe7b9aceb6ac3ae634",
+        "current_cid": 42835250363,
+        "rejection_reasons": [
+          "版权原因，该视频不予审核通过，建议增加创作程度",
+          "版权原因，该视频不予审核通过，涉及传播分享盗版资源"
+        ]
+      }
+    },
+    "original_video_sha256": "40ac2bdd31fc5f3d3a9d86a4261c20cb1f191e7a5749805518683cf3458c3291",
+    "revisions": [
+      {
+        "submitted_at": "2026-10-18T01:48:09.749670+00:00",
+        "bvid": "BV1aiJz6SEXJ",
+        "cid": 42834136039,
+        "video_sha256": "29a23cceceb98b336c7b95c284f973e0adcef4017c9048fe7b9aceb6ac3ae634",
+        "source_ranges_kept": [
+          [
+            2397.317,
+            2943.917
+          ]
+        ],
+        "source_ranges_omitted": [
+          [
+            2943.917,
+            3594.225
+          ]
+        ],
+        "status": "rejected",
+        "user_explicitly_requested": true,
+        "asset_folder": "/Users/jonathanhu/Documents/ChatGPT/剪片/automation/variety/XHIqdEfCi4s/ep03/revision-muted-no-radio-star",
+        "rejection_reason": "版权原因，该视频不予审核通过，建议增加创作程度",
+        "violation_time": "P1(00:00:00-00:09:06)",
+        "verified_at": "2026-10-18T02:24:55.581189+00:00"
+      },
+      {
+        "submitted_at": "2026-10-18T02:44:49.006859+00:00",
+        "bvid": "BV1aiJz6SEXJ",
+        "cid": 42835250363,
+        "video_sha256": "7d1245e7e1600342e300f14658174867a081c8b2baa15b13a0666d37379d5723",
+        "asset_folder": "/Users/jonathanhu/Documents/ChatGPT/剪片/automation/variety/XHIqdEfCi4s/ep03/revision-muted-no-radio-star/append-music-11min",
+        "status": "rejected",
+        "user_explicitly_requested": true,
+        "appended_music_seconds": 660,
+        "total_duration_seconds": 1214.717,
+        "problem_detail": [
+          {
+            "type": "archive",
+            "reject_reason": "版权原因，该视频不予审核通过，建议增加创作程度",
+            "reject_reason_url": "https://www.bilibili.com/blackboard/help.html#/?qid=370&pid=368",
+            "modify_advise": "您的视频因使用版权内容的原片未通过审核，建议只引用较短片段或通过遮挡画面等方式避免原片使用，同时建议增加具有原创性的解说、点评、创意剪辑等（仅添加背景音乐、字幕或贴纸等不属于有效创作）。如您是版权方或已获授权，请提交材料证明进行申诉。",
+            "problem_description": "禁止发布侵犯著作权人权益的内容，包括但不限于： ①未经著作权人许可，传播、贩卖其已公开或尚未公开的作品； ②冒充著作权人和/或其他相关权益方； ③搬运著作权人禁止转载的内容或搬运站内长期活跃的创作者内容。",
+            "problem_description_title": "关于著作权",
+            "reject_reason_id": 2920402,
+            "picture_data": [],
+            "reject_video_explain": {
+              "title": "版权知识科普",
+              "link": {
+                "web": "https://space.bilibili.com/178362496/lists/2636696?type=season",
+                "app": "https://space.bilibili.com/178362496/lists/2636696?type=season"
+              }
+            },
+            "index": 0,
+            "violation_time": "",
+            "violation_position": ""
+          },
+          {
+            "type": "archive",
+            "reject_reason": "版权原因，该视频不予审核通过，涉及传播分享盗版资源",
+            "reject_reason_url": "https://www.bilibili.com/blackboard/help.html#/?qid=370&pid=368",
+            "modify_advise": "请勿发布版权内容的正片、搬运正片内容、盗摄电影、发布盗版资源链接或者传播/分享盗版资源等内容，建议更换创作方向",
+            "problem_description": "禁止发布侵犯著作权人权益的内容，包括但不限于： ①未经著作权人许可，传播、贩卖其已公开或尚未公开的作品； ②冒充著作权人和/或其他相关权益方； ③搬运著作权人禁止转载的内容或搬运站内长期活跃的创作者内容。",
+            "problem_description_title": "关于著作权",
+            "reject_reason_id": 2920157,
+            "picture_data": [],
+            "reject_video_explain": {
+              "title": "版权知识科普",
+              "link": {
+                "web": "https://space.bilibili.com/178362496/lists/2636696?type=season",
+                "app": "https://space.bilibili.com/178362496/lists/2636696?type=season"
+              }
+            },
+            "index": 0,
+            "violation_time": "",
+            "violation_position": "内容全程"
+          }
+        ],
+        "verified_at": "2026-10-18T02:55:31.824775+00:00"
+      }
+    ]
+  },
+  "c07cf883386c7ba17d4d": {
+    "clip_folder": "/Users/jonathanhu/Documents/ChatGPT/剪片/automation/outputs/jynxzi-real-player-question-20261018/clip-01",
+    "source_video_id": "0FUhvkc5zvk",
+    "ranges": [
+      [
+        1970.0,
+        1978.51
+      ],
+      [
+        2007.5,
+        2022.6
+      ],
+      [
+        2032.8,
+        2035.6
+      ]
+    ],
+    "event": "jynxzi-fortnite-real-player-eliminated-ai-question",
+    "video_sha256": "8013d9e0f1d2947e13cc09233382a9c38f44160d930090436ae209b3c8ed6d9c",
+    "state": "committed",
+    "created_at": "2026-10-18T01:11:25.006374+00:00",
+    "platforms": {
+      "youtube": {
+        "status": "published",
+        "updated_at": "2026-10-18T01:13:38.647353+00:00",
+        "id": "rpTJRJ8uRZI",
+        "url": "https://www.youtube.com/shorts/rpTJRJ8uRZI",
+        "publish_at": "2026-10-18T01:13:02+00:00"
+      },
+      "tiktok": {
+        "status": "published",
+        "updated_at": "2026-10-18T01:16:27.573472+00:00",
+        "publish_at": "2026-10-18T09:14:00+08:00",
+        "id": "7697809979524304142",
+        "url": "https://www.tiktok.com/@hujohnclip_/video/7697809979524304142"
+      }
+    }
+  },
+  "6033d86c9d0fa9028240": {
+    "clip_folder": "/Users/jonathanhu/Documents/ChatGPT/剪片/automation/variety/XHIqdEfCi4s/ep03/revision-muted-no-radio-star/append-music-11min/new-video",
+    "source_video_id": "XHIqdEfCi4s",
+    "ranges": [
+      [
+        2397.317,
+        2943.917
+      ]
+    ],
+    "event": "kpop-variety-XHIqdEfCi4s-ep3-music-new-video-user-requested",
+    "video_sha256": "7d1245e7e1600342e300f14658174867a081c8b2baa15b13a0666d37379d5723",
+    "state": "committed",
+    "created_at": "2026-10-18T02:55:31.824781+00:00",
+    "previous_bvid_preserved": "BV1aiJz6SEXJ",
+    "explicit_duplicate_source_exception": "用户明确要求：发布成一个新的视频，不要重新投稿；新建独立BVID，不再更换原稿。",
+    "platforms": {
+      "bilibili": {
+        "status": "failed",
+        "publish_at": null,
+        "updated_at": "2026-10-18T03:00:27.004669+00:00",
+        "id": "BV1C1nT67EZV",
+        "url": "https://www.bilibili.com/video/BV1C1nT67EZV",
+        "archive_state": -2,
+        "current_cid": 42835574999,
+        "rejection_reasons": [
+          "版权原因，该视频不予审核通过，建议增加创作程度"
+        ],
+        "no_automatic_reupload": true
+      }
+    }
+  },
+  "6e374edd31cc447d2ff0": {
+    "clip_folder": "/Users/jonathanhu/Documents/ChatGPT/剪片/automation/outputs/kai-outlast-we-good-grab-20261018/clip-01",
+    "source_video_id": "tsyYZd8oXs4",
+    "ranges": [
+      [
+        2685.85,
+        2687.95
+      ],
+      [
+        2690.5,
+        2697.7
+      ],
+      [
+        2699.4,
+        2713.4
+      ],
+      [
+        2721.85,
+        2724.9
+      ],
+      [
+        2748.0,
+        2755.5
+      ]
+    ],
+    "event": "kai-outlast-we-good-wheelchair-grab-security-room",
+    "video_sha256": "99ebd9064054842156aae527b3ecbf754de5b400bc148473998f7d08b536eea0",
+    "state": "committed",
+    "created_at": "2026-10-18T08:16:54.824484+00:00",
+    "platforms": {
+      "youtube": {
+        "status": "published",
+        "updated_at": "2026-10-18T08:20:03.646268+00:00",
+        "id": "lHUpMTnHSxM",
+        "url": "https://www.youtube.com/shorts/lHUpMTnHSxM",
+        "publish_at": "2026-10-18T08:19:08+00:00"
+      },
+      "tiktok": {
+        "status": "published",
+        "updated_at": "2026-10-18T08:23:10.374612+00:00",
+        "publish_at": "2026-10-18T16:20:00+08:00",
+        "id": "7697919671382658317",
+        "url": "https://www.tiktok.com/@hujohnclip_/video/7697919671382658317"
+      }
+    }
+  },
+  "775bbaa58d7442c479ca": {
+    "clip_folder": "/Users/jonathanhu/Documents/ChatGPT/剪片/automation/world-forgotten/uRPu9_Nf1TU/ep01",
+    "source_video_id": "uRPu9_Nf1TU",
+    "ranges": [
+      [
+        0.0,
+        1748.648345
+      ]
+    ],
+    "event": "world-forgotten-uRPu9_Nf1TU-ep1",
+    "video_sha256": "d3bf0bfd72b6127f2c26a1b49b3c75c9254fc54027b5eab93da6ea18f1a6f367",
+    "state": "committed",
+    "created_at": "2026-10-18T09:16:48.155223+00:00",
+    "platforms": {
+      "bilibili": {
+        "status": "published",
+        "updated_at": "2026-10-18T11:59:54.479904+00:00",
+        "id": "BV1NanG6aEyX",
+        "url": "https://www.bilibili.com/video/BV1NanG6aEyX",
+        "archive_state": 0
+      }
+    }
+  },
+  "3348a5d537730c078d3d": {
+    "clip_folder": "/Users/jonathanhu/Documents/ChatGPT/剪片/automation/world-forgotten/MuqdoGzksTk/ep02",
+    "source_video_id": "MuqdoGzksTk",
+    "ranges": [
+      [
+        0.0,
+        3422.064036
+      ]
+    ],
+    "event": "world-forgotten-MuqdoGzksTk-ep2",
+    "video_sha256": "34e6e64413cfce5a46bd58edd138bac59d4ede39cbcc134b1c21d5783bf6d967",
+    "state": "committed",
+    "created_at": "2026-10-18T14:00:59.831797+00:00",
+    "platforms": {
+      "bilibili": {
+        "status": "submitting",
+        "updated_at": "2026-10-18T14:03:32.917558+00:00",
+        "publish_at": null,
+        "id": "BV1LvnV6JELj",
+        "url": "https://www.bilibili.com/video/BV1LvnV6JELj",
+        "archive_state": -30,
+        "current_cid": 42850780886
+      }
+    }
+  }
+}

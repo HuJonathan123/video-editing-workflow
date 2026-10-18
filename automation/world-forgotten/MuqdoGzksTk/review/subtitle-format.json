@@ -1,0 +1,16 @@
+{
+  "version": "2026-10-18-zh-above-en",
+  "languages": [
+    "zh-Hans",
+    "en"
+  ],
+  "order_top_to_bottom": [
+    "zh-Hans",
+    "en"
+  ],
+  "chinese_font_size_at_1080p": 48,
+  "english_font_size_at_1080p": 34,
+  "scope": "spoken_dialogue_only",
+  "screen_text_translation": false,
+  "caption_count": 6
+}

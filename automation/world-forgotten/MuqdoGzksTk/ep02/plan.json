@@ -1,0 +1,25 @@
+{
+  "episode": 2,
+  "source_video_id": "MuqdoGzksTk",
+  "start": 0,
+  "end": 3422.064036,
+  "timeline": [
+    {
+      "start": 0,
+      "end": 3422.064036
+    }
+  ],
+  "expected_caption_count": 799,
+  "branding_version": "2026-10-17-v2",
+  "subtitle_languages": [
+    "zh-Hans",
+    "en"
+  ],
+  "audio": "original",
+  "outro": "automation/variety/assets/outro-hujohnclip-serial.mp4",
+  "outro_duration_seconds": 8.066667,
+  "title_prefix": "［中文字幕］",
+  "publication_mode": "immediate_user_requested",
+  "translation_scope": "spoken_dialogue_only",
+  "translate_screen_text": false
+}

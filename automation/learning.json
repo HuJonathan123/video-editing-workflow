@@ -1,0 +1,429 @@
+{
+  "updated_on": "2026-10-18",
+  "baseline_status": "observing_not_same_age",
+  "evidence": {
+    "file": "automation/analytics/2026-10-18-1600-metricool.json",
+    "public_youtube_snapshot": "automation/analytics/2026-10-18-1600-snapshot.json",
+    "observation": "Jynxzi485/4 atabout7h; bike4210/66 atabout31h; car1577/28 atabout38h YouTube views/likes. TikTok new Jynxzi not synced, older goal128/3,bike112/1,car592/11; watch metrics unknown. Different ages, no causal style winner."
+  },
+  "active_improvements": [
+    "Choose a complete event supported by comment timestamps and independently check picture/audio.",
+    "Keep setup short, preserve payoff and clear bilingual subtitles."
+  ],
+  "next_experiment": {
+    "variable": "specific_original_hook_first2s_complete_objective_ending",
+    "actual_change": "2.1s original assurance directly to visible NPC; full grab/reaction; finish after actual SECURITY-room entry. Repeated assurance and navigation removed.",
+    "status": "published_awaiting_same_age_performance",
+    "clip_folder": "/Users/jonathanhu/Documents/ChatGPT/剪片/automation/outputs/kai-outlast-we-good-grab-20261018/clip-01",
+    "measurement_status": "Await same-age/retention data; short opener is a hypothesis, not proved improvement.",
+    "links": {
+      "youtube": "https://www.youtube.com/shorts/lHUpMTnHSxM",
+      "tiktok": "https://www.tiktok.com/@hujohnclip_/video/7697919671382658317"
+    }
+  },
+  "history": [
+    {
+      "run": "2026-10-15-0900",
+      "sample_size": 2,
+      "judgment": "observing",
+      "next_experiment": "Reach the specific event within 1–3 seconds without covering key source audio.",
+      "measurement_status": "awaiting_same_age_data",
+      "new_clip_folder": "/Users/jonathanhu/Documents/ChatGPT/剪片/automation/outputs/ce135117684c50e8/clip-01",
+      "duration_seconds": 39,
+      "source_video_id": "l8MO4SLaLU8",
+      "audience_signal": {
+        "accounts": 1,
+        "comments": 1,
+        "whole_comment_likes": 12
+      },
+      "analytics_followups_after": [
+        "2026-10-17T09:20:00+08:00",
+        "2026-10-22T09:20:00+08:00"
+      ],
+      "followup_48h": {
+        "file": "automation/analytics/2026-10-17-eze-48h-public.json",
+        "age_hours": 48.023,
+        "views": 1319,
+        "likes": 27,
+        "watch_metrics": "unknown"
+      }
+    },
+    {
+      "run": "2026-10-15-1600",
+      "sample_size": 3,
+      "judgment": "observing",
+      "hypothesis": "Keep the concrete event opener; remove repetitive reactions after payoff, while retaining a clear ending.",
+      "measurement_status": "awaiting_same_age_retention",
+      "selected_source_id": "MBod0tK46Js",
+      "selected_clip": "/Users/jonathanhu/Documents/ChatGPT/剪片/automation/outputs/cc03184bd196ed33/clip-01",
+      "audience_signal": {
+        "accounts": 30,
+        "comments": 30,
+        "whole_comment_likes": 388,
+        "sample_cap": 500
+      },
+      "analytics_followups_after": [
+        "2026-10-17T16:20:00+08:00",
+        "2026-10-22T16:20:00+08:00"
+      ],
+      "duration_seconds": 58,
+      "publication_state": "published_on_youtube_and_tiktok"
+    },
+    {
+      "run": "2026-10-16-1600",
+      "judgment": "observing",
+      "sample_size": 5,
+      "selected_source_id": "L6S9Vb3RLy4",
+      "selected_clip": "/Users/jonathanhu/Documents/ChatGPT/剪片/automation/outputs/speed-palmer-no-more-clips-20261016/clip-01",
+      "duration_seconds": 22.26,
+      "audience_signal": {
+        "comments": 4,
+        "independent_viewers": 4,
+        "whole_comment_likes": 30,
+        "allocated_comment_likes": 25.33,
+        "sample_cap": 500,
+        "actually_returned": 500
+      },
+      "hypothesis": "A specific source-speech opener and one complete escalating reaction may improve pacing; no proven effect without same-age retention.",
+      "measurement_status": "awaiting_same_age_watch_metrics",
+      "analytics_followups_after": [
+        "2026-10-18T16:24:00+08:00",
+        "2026-10-23T16:24:00+08:00"
+      ],
+      "publish_at": "2026-10-16T16:24:00+08:00",
+      "publication": {
+        "youtube": "published",
+        "tiktok": "published",
+        "bilibili": "blocked_before_submission"
+      },
+      "followup_48h": {
+        "file": "/Users/jonathanhu/Documents/ChatGPT/剪片/automation/analytics/2026-10-18-controller-48h-snapshot.json",
+        "captured_at": "2026-10-18T08:26:34.309655+00:00",
+        "youtube": {
+          "id": "ZD5k6LKdyWw",
+          "title": "Speed Said “No More Clips”… Then Lost 3–9",
+          "channel_id": "UCbsxIbg9Y2h7BO1vcB3ZxUQ",
+          "duration": 22,
+          "timestamp": 1792139087,
+          "availability": "public",
+          "view_count": 1298,
+          "like_count": 9,
+          "comment_count": null,
+          "published_at": "2026-10-16T08:24:47+00:00",
+          "age_hours": 48.0298,
+          "shares": null,
+          "average_watch_seconds": null,
+          "retention": null,
+          "playable_formats": 46
+        },
+        "tiktok": {
+          "id": "7697178298182389006",
+          "views": 121,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "average_watch_seconds": null,
+          "completion_rate": null,
+          "status": "available",
+          "connector_date": "20261016082421",
+          "duration_seconds": 22,
+          "age_hours_estimated": 48.037,
+          "date_basis": "Connector date interpreted asUTC, consistent with verified YouTube rows; native TikTok timestamp not independently confirmed."
+        }
+      }
+    },
+    {
+      "run": "manual-20261017-three-platform",
+      "judgment": "observing",
+      "sample_size": 6,
+      "selected_source_id": "Od9g7XfjiHg",
+      "selected_clip": "/Users/jonathanhu/Documents/ChatGPT/剪片/automation/outputs/kai-narrow-car-reveal-20261017/clip-01",
+      "duration_seconds": 31.24,
+      "audience_signal": {
+        "sample_cap": 500,
+        "returned": 109,
+        "independent_viewers": 2,
+        "whole_comment_likes": 2
+      },
+      "hypothesis": "Original short premise, a clear visual reveal and complete escalating warning payoff may improve understanding; unproven without comparable-age watch metrics.",
+      "measurement_status": "awaiting_same_age_watch_metrics",
+      "publication": {
+        "youtube": "published",
+        "tiktok": "published",
+        "bilibili": "published"
+      },
+      "analytics_followups_after": [
+        "2026-10-19T01:43:29.868034+08:00",
+        "2026-10-24T01:43:29.868034+08:00"
+      ]
+    },
+    {
+      "run": "2026-10-17-0900",
+      "sample_size": 7,
+      "judgment": "observing",
+      "selected_source_id": "Od9g7XfjiHg",
+      "selected_clip": "/Users/jonathanhu/Documents/ChatGPT/剪片/automation/outputs/kai-bike-brake-bill-20261017/clip-01",
+      "duration_seconds": 30.6,
+      "audience_signal": {
+        "marker": 13860,
+        "sample_cap": 500,
+        "returned": 126,
+        "independent_viewers": 1,
+        "whole_comment_likes": 0,
+        "interpretation": "Weak comment signal; actual context and complete visible payoff justified the selection."
+      },
+      "hypothesis": "Preserving a complete visible incident and specific aftermath may make the story easier to follow. Unproven without same-age watch data.",
+      "measurement_status": "awaiting_same_age_watch_metrics",
+      "tools": {
+        "youtube": "social-auto-upload",
+        "tiktok": "metricool",
+        "bilibili": "social-auto-upload"
+      },
+      "publication": {
+        "youtube": "published",
+        "tiktok": "published",
+        "bilibili": "published"
+      },
+      "links": {
+        "youtube": "https://www.youtube.com/shorts/6yTB7uV0yQU",
+        "tiktok": "https://www.tiktok.com/@hujohnclip_/video/7697441979944242445",
+        "bilibili": "https://www.bilibili.com/video/BV16SJY62EYN"
+      },
+      "publication_dates": {
+        "youtube": "2026-10-17T09:21:59+08:00",
+        "tiktok": "2026-10-17T09:26:00+08:00",
+        "bilibili": "2026-10-17T09:23:09+08:00"
+      },
+      "analytics_followups": {
+        "youtube": {
+          "48h": "2026-10-19T09:21:59+08:00",
+          "7d": "2026-10-24T09:21:59+08:00"
+        },
+        "tiktok": {
+          "48h": "2026-10-19T09:26:00+08:00",
+          "7d": "2026-10-24T09:26:00+08:00"
+        },
+        "bilibili": {
+          "48h": "2026-10-19T09:23:09+08:00",
+          "7d": "2026-10-24T09:23:09+08:00"
+        }
+      }
+    },
+    {
+      "run": "2026-10-17-1600",
+      "judgment": "observing",
+      "selected_clip": "/Users/jonathanhu/Documents/ChatGPT/剪片/automation/outputs/speed-cole-pause-goal-20261017/clip-01",
+      "source_video_id": "L6S9Vb3RLy4",
+      "duration_seconds": 35.15,
+      "audience_signal": {
+        "sample_cap": 500,
+        "returned": 500,
+        "marker2780": {
+          "accounts": 1,
+          "whole_comment_likes": 91,
+          "allocated_likes": 30.33
+        },
+        "marker2802": {
+          "accounts": 1,
+          "whole_comment_likes": 3,
+          "allocated_likes": 3
+        },
+        "note": "Distinct refresh clusters; do not merge with morning sample or duplicate multi-time whole likes."
+      },
+      "hypothesis": "Short concrete score stakes, visible goal and resolved response, with user-requested audible music/SFX; unproven.",
+      "publication": {
+        "youtube": "published",
+        "tiktok": "published"
+      },
+      "bilibili": "excluded",
+      "quality_block": "Prior pending clip explicitly resumed by user; subjective listening still not claimed.",
+      "actual_published_revision": "revision-black-kinetic-v2"
+    },
+    {
+      "run": "2026-10-18-0900",
+      "selected_clip": "/Users/jonathanhu/Documents/ChatGPT/剪片/automation/outputs/jynxzi-real-player-question-20261018/clip-01",
+      "selected_source_id": "0FUhvkc5zvk",
+      "duration_seconds": 26.91,
+      "judgment": "observing",
+      "hypothesis": "Complete real-player assertion, continuous visible elimination and one clear speculative question may be easier to follow than repeated complaints. Unproven without matched-age watch metrics.",
+      "primary_experiment": "tight_bilingual_glyph_spacing_shared_animation",
+      "actual_gap_px": 6,
+      "peak_gap_px": [
+        8.1,
+        9.3
+      ],
+      "audience_signal": {
+        "sample_cap": 500,
+        "returned": 45,
+        "timestamp_comments": 4,
+        "marker": 2009,
+        "independent_viewers": 1,
+        "whole_comment_likes": 10,
+        "allocated_likes": 10
+      },
+      "publication": {
+        "youtube": "published_public_playable",
+        "tiktok": "published"
+      },
+      "bilibili": "excluded",
+      "subjective_audio_listening_claimed": false,
+      "links": {
+        "youtube": "https://www.youtube.com/shorts/rpTJRJ8uRZI",
+        "tiktok": "https://www.tiktok.com/@hujohnclip_/video/7697809979524304142"
+      },
+      "analytics_followups": {
+        "youtube": {
+          "48h": "2026-10-20T01:13:02+00:00",
+          "7d": "2026-10-25T01:13:02+00:00",
+          "basis": "native_public_timestamp"
+        },
+        "tiktok": {
+          "48h": "2026-10-20T09:16:27.539603+08:00",
+          "7d": "2026-10-25T09:16:27.539603+08:00",
+          "basis": "conservative_after_first_verified_public_receipt"
+        }
+      },
+      "video_sha256": "8013d9e0f1d2947e13cc09233382a9c38f44160d930090436ae209b3c8ed6d9c"
+    },
+    {
+      "run": "2026-10-18-1600",
+      "selected_clip": "/Users/jonathanhu/Documents/ChatGPT/剪片/automation/outputs/kai-outlast-we-good-grab-20261018/clip-01",
+      "source_video_id": "tsyYZd8oXs4",
+      "duration_seconds": 34.35,
+      "judgment": "observing",
+      "hypothesis": "Concrete assurance within2.1s plus complete visible reversal and resumed objective may clarify the story; unproven without comparable watch data.",
+      "primary_experiment": "specific_original_hook_first2s_complete_objective_ending",
+      "audience_signal": {
+        "sample_cap": 500,
+        "returned": 151,
+        "marker": 2700,
+        "independent_viewers": 1,
+        "whole_comment_likes": 3,
+        "allocated_likes": 0.75
+      },
+      "publication": {
+        "youtube": "published_public_playable",
+        "tiktok": "published"
+      },
+      "subjective_audio_listening_claimed": false,
+      "bilibili": "excluded",
+      "links": {
+        "youtube": "https://www.youtube.com/shorts/lHUpMTnHSxM",
+        "tiktok": "https://www.tiktok.com/@hujohnclip_/video/7697919671382658317"
+      },
+      "analytics_followups": {
+        "youtube": {
+          "48h": "2026-10-20T08:19:08+00:00",
+          "7d": "2026-10-25T08:19:08+00:00",
+          "basis": "native_public_timestamp"
+        },
+        "tiktok": {
+          "48h": "2026-10-20T16:23:10.340742+08:00",
+          "7d": "2026-10-25T16:23:10.340742+08:00",
+          "basis": "conservative_after_first_verified_public_receipt"
+        }
+      },
+      "video_sha256": "99ebd9064054842156aae527b3ecbf754de5b400bc148473998f7d08b536eea0"
+    }
+  ],
+  "observed_features_of_current_highest_counter": {
+    "evidence": "automation/analytics/2026-10-18-0900-snapshot.json",
+    "youtube": {
+      "clip": "kai-bike-brake-bill-20261017",
+      "views": 3618,
+      "likes": 60,
+      "age_hours": 23.7,
+      "facts": [
+        "30.6s",
+        "Visible continuous physical mishap",
+        "Apology and specific repair/payment commitment provide an ending"
+      ]
+    },
+    "tiktok": {
+      "clip": "kai-narrow-car-reveal-20261017",
+      "views": 592,
+      "likes": 11,
+      "age_hours": 31.07,
+      "facts": [
+        "31.24s",
+        "Visible narrow-car reveal",
+        "Actual original speech and complete escalating warning"
+      ]
+    },
+    "interpretation": "Current cumulative counters only; differing ages/topics and unknown watch metrics prevent causal attribution."
+  },
+  "weak_clip_hypothesis": {
+    "clip": "speed-cole-pause-goal-20261017/revision-black-kinetic-v2",
+    "observation": "Current public replacement0IfYhNT2Z_Y has2 views at16.01h, likes unknown. Original white upload unlisted; replacement confounds any style comparison.",
+    "missing": [
+      "Shorts-feed exposure/impressions",
+      "Average view duration",
+      "Retention/completion"
+    ],
+    "hypothesis": "Clearer immediate event stakes and less repeated disbelief may help understanding, but low distribution or replacement effects cannot be separated.",
+    "current_action": "Use a wholly new source/event, keep actual real-player claim, continuous losing fight and one AI question; do not repost the old event. Tight bilingual spacing follows user feedback, not a proved performance fix."
+  },
+  "approved_style_baseline": {
+    "date": "2026-10-15",
+    "clip": "/Users/jonathanhu/Documents/ChatGPT/剪片/automation/outputs/kai-outlast-style-approved-20261015/clip-01",
+    "sha256": "418c55fd9f741ecd579d63335f63ded05d6d61854cc9d5e3f8540c523601e7eb",
+    "evidence_type": "explicit_user_positive_feedback",
+    "performance_status": "not_yet_measured",
+    "requirements": [
+      "in-picture central watermark at 35% opacity",
+      "kinetic large bilingual captions with colored emphasis",
+      "remove redundant source sections",
+      "genre-fit music and climax sync",
+      "brief shake/punch zoom and reaction close-up",
+      "clean freeze ending"
+    ]
+  },
+  "weak_content_hypothesis": "Choir TikTok59views/0likes at~40h versus Eze472/6 at~31h may reflect a less concrete conflict/payoff, but platform exposure differs and retention is missing. Shorten setup and remove repetition as an experiment, not proven diagnosis.",
+  "latest_user_audio_feedback": {
+    "received_on": "2026-10-17",
+    "effective_from": "next_new_clip",
+    "timezone": "Asia/Hong_Kong",
+    "source": "explicit_user_preference",
+    "feedback": "目前配樂太小聲、不明顯；新片增加爆炸、fah 類音效及更明顯配樂。",
+    "reference_url": "https://www.youtube.com/shorts/hrZbT5qUdaE",
+    "guidelines_file": "automation/audio-style.md",
+    "status": "actual_synthesis_mix_implemented_no_subjective_listening_claimed",
+    "performance_claim": "No retention or performance improvement established.",
+    "original_effective_from": "2026-10-18",
+    "effective_from_update": "User explicitly requested inclusion from the very next edit, overriding tomorrow-only activation."
+  },
+  "upcoming_audio_experiment": {
+    "variable": "audible_music_and_timed_reaction_sfx",
+    "effective_from": "next_new_clip",
+    "change": "Raise music presence, use lighter dialogue ducking, add timed comedic impact/reaction cues; verify actual final mix.",
+    "status": "implemented_previous_clip_and_current_clip_subjective_limits_recorded",
+    "review_requirement": "Actual listening plus loudness/peak checks; do not infer music audibility from whole-mix LUFS or ASR alone."
+  },
+  "latest_user_layout_feedback": {
+    "received_on": "2026-10-17",
+    "effective_from": "next_new_clip",
+    "source": "explicit_user_preference",
+    "reference_url": "https://www.youtube.com/shorts/kdbU15G3SCw",
+    "user_reference_image": "automation/research/layout-reference-kdbU15G3SCw/user-reference.jpg",
+    "guidelines_file": "automation/layout-style.md",
+    "requirements": [
+      "Black outer bands; content-dependent single/synchronous reaction layout",
+      "Top English topic and smaller Traditional Chinese",
+      "White bold English and colored words;135/155% group pop and rotation",
+      "Chinese38px,6px visible base gap below actual last English line, shared transforms",
+      "35% watermark inside actual central source image, original credit retained"
+    ],
+    "status": "black_and_tight_bilingual_group_implemented_new_clip",
+    "performance_status": "User preference; not established retention evidence.",
+    "latest_clarification": "Chinese follows actual glyph bottom through all animation phases, not static old ASS line-box spacing."
+  },
+  "pilot_validation": {
+    "published_distinct_events": 11,
+    "validation_range": [
+      12,
+      20
+    ],
+    "next_review_event_count": 12,
+    "note": "One event per scheduled run, not bulk templates. Same-age watch metrics remain unknown; assess available pilot evidence at12 and before exceeding20."
+  }
+}
